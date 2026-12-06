@@ -5,10 +5,16 @@ import asyncio
 import os
 import sys
 
-from apify import Actor
+# The collector is vendored next to this file (src/b2b_feed), so make src/
+# importable whether we are launched as `python -m src.main` or as a script.
+_PKG_DIR = os.path.dirname(os.path.abspath(__file__))
+if _PKG_DIR not in sys.path:
+    sys.path.insert(0, _PKG_DIR)
 
-from b2b_feed import config
-from b2b_feed.pipeline import run
+from apify import Actor  # noqa: E402
+
+from b2b_feed import config  # noqa: E402
+from b2b_feed.pipeline import run  # noqa: E402
 
 
 async def main() -> None:
@@ -53,6 +59,4 @@ async def main() -> None:
 
 
 if __name__ == "__main__":
-    # Ensure the vendored package is importable when run as a plain script
-    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     asyncio.run(main())
