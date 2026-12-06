@@ -4,7 +4,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta, timezone
 
 from .. import config
-from ..http import HttpError, get_json
+from ..http import HttpError, budget_left, get_json
 from ..model import Candidate
 from ..textutil import clean_html
 
@@ -18,6 +18,10 @@ def fetch(days: int = config.DEFAULT_WINDOW_DAYS, errors: list | None = None) ->
     seen: set[str] = set()
 
     for feed in config.LOBSTERS_FEEDS:
+        if budget_left() <= 3:
+            if errors is not None:
+                errors.append("lobsters: time budget reached")
+            break
         try:
             data = get_json(feed)
         except HttpError as e:

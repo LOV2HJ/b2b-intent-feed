@@ -20,6 +20,23 @@ BACKOFF = 2.0
 CACHE_DIR = os.environ.get("INTENTWIRE_CACHE", "cache")
 CACHE_TTL = int(os.environ.get("INTENTWIRE_CACHE_TTL", "0"))  # 0 = disabled
 
+# Shared wall-clock budget for one collection pass. Without it a slow or
+# throttling host can eat the whole Actor run before anything is pushed.
+_DEADLINE: float | None = None
+
+
+def set_deadline(seconds: float | None) -> None:
+    """Start a budget of `seconds` from now shared by every request (None/0 = off)."""
+    global _DEADLINE
+    _DEADLINE = None if not seconds or seconds <= 0 else time.monotonic() + float(seconds)
+
+
+def budget_left() -> float:
+    """Seconds left in the shared budget; `inf` when no budget is set."""
+    if _DEADLINE is None:
+        return float("inf")
+    return _DEADLINE - time.monotonic()
+
 
 def _cache_path(url: str) -> str:
     h = hashlib.sha256(url.encode("utf-8")).hexdigest()[:20]
@@ -64,8 +81,15 @@ def get_json(url: str, headers: dict | None = None, timeout: int = DEFAULT_TIMEO
     if headers:
         hdrs.update(headers)
 
+    left = budget_left()
+    if left <= 2:
+        raise HttpError("time budget exhausted")
+    timeout = max(5, min(timeout, int(left)))
+
     last_err = None
     for attempt in range(RETRIES):
+        if budget_left() <= 2:
+            raise HttpError(last_err or "time budget exhausted")
         try:
             req = urllib.request.Request(url, headers=hdrs)
             with urllib.request.urlopen(req, timeout=timeout) as resp:

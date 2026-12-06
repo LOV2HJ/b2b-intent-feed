@@ -10,7 +10,7 @@ import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 from .. import config
-from ..http import HttpError, get_json
+from ..http import HttpError, budget_left, get_json
 from ..model import Candidate
 
 API = "https://arctic-shift.photon-reddit.com/api/posts/search"
@@ -55,6 +55,10 @@ def fetch(days: int = config.DEFAULT_WINDOW_DAYS, errors: list | None = None) ->
     out: list[Candidate] = []
 
     for sub, niche in config.REDDIT_SUBREDDITS:
+        if budget_left() <= 3:
+            if errors is not None:
+                errors.append("reddit: time budget reached, remaining subreddits skipped")
+            break
         posts = _pull_window(sub, since)
         if posts is None:
             if errors is not None:

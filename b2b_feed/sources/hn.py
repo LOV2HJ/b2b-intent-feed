@@ -5,7 +5,7 @@ import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 from .. import config
-from ..http import HttpError, get_json
+from ..http import HttpError, budget_left, get_json
 from ..model import Candidate
 from ..textutil import clean_html
 
@@ -77,6 +77,10 @@ def fetch(days: int = config.DEFAULT_WINDOW_DAYS, errors: list | None = None) ->
         ("comment", config.HN_COMMENT_QUERIES, "comment", 2),
     ]:
         for q in queries:
+            if budget_left() <= 3:
+                if errors is not None:
+                    errors.append("hn: time budget reached, remaining queries skipped")
+                return out
             try:
                 for hit in _search(q, tags, since, pages):
                     add(hit, kind)

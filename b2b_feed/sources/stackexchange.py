@@ -5,7 +5,7 @@ import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 from .. import config
-from ..http import HttpError, get_json
+from ..http import HttpError, budget_left, get_json
 from ..model import Candidate
 from ..textutil import clean_html
 
@@ -20,6 +20,10 @@ def fetch(days: int = config.DEFAULT_WINDOW_DAYS, errors: list | None = None) ->
 
     for site in config.STACKEXCHANGE_SITES:
         for q in config.STACKEXCHANGE_QUERIES:
+            if budget_left() <= 3:
+                if errors is not None:
+                    errors.append("stackexchange: time budget reached")
+                return [c for c in out if c.url]
             params = {
                 "order": "desc",
                 "sort": "creation",

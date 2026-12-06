@@ -5,6 +5,11 @@
   "description": "Scored daily feed of public B2B buying-intent posts from Hacker News, Reddit and Lobsters. Filter by niche and minimum intent score; pipe straight into Clay, n8n, Make or your CRM.",
   "version": "1.0",
   "buildTag": "latest",
+  "defaultRunOptions": {
+    "build": "latest",
+    "memoryMbytes": 1024,
+    "timeoutSecs": 1200
+  },
   "meta": {
     "templateId": "python-start"
   },

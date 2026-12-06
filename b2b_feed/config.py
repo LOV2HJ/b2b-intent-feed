@@ -10,6 +10,8 @@ VERSION = "1.0.0"
 DEFAULT_WINDOW_DAYS = 7
 MAX_LEADS = 250          # cap kept in data/latest_leads.json
 SAMPLE_SIZE = 10         # free public sample
+MAX_FETCH_WORKERS = 4    # sources fetched in parallel (one host per worker)
+BUDGET_SECONDS = 600     # shared fetch budget; keeps a slow host from eating the run
 
 # --------------------------------------------------------------------------------------
 # Intent phrases, weighted in three tiers. (tier_score, phrases)

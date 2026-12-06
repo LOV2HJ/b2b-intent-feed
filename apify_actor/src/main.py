@@ -4,6 +4,7 @@ from __future__ import annotations
 import asyncio
 import os
 import sys
+from datetime import datetime, timezone
 
 # The collector is vendored next to this file (src/b2b_feed), so make src/
 # importable whether we are launched as `python -m src.main` or as a script.
@@ -15,6 +16,25 @@ from apify import Actor  # noqa: E402
 
 from b2b_feed import config  # noqa: E402
 from b2b_feed.pipeline import run  # noqa: E402
+
+RESERVE_SECONDS = 45  # keep enough time to push the dataset and finish cleanly
+
+
+def _time_budget() -> int:
+    """Seconds the collectors may use: env override, else the platform run timeout."""
+    raw = os.environ.get("INTENTWIRE_BUDGET_SECONDS", "").strip()
+    if raw.isdigit() and int(raw) > 0:
+        return int(raw)
+    timeout_at = os.environ.get("ACTOR_TIMEOUT_AT", "").strip()
+    if timeout_at:
+        try:
+            end = datetime.fromisoformat(timeout_at.replace("Z", "+00:00"))
+            left = int((end - datetime.now(timezone.utc)).total_seconds()) - RESERVE_SECONDS
+            if left > 60:
+                return min(left, config.BUDGET_SECONDS)
+        except ValueError:
+            pass
+    return config.BUDGET_SECONDS
 
 
 async def main() -> None:
@@ -28,10 +48,14 @@ async def main() -> None:
         max_items = int(actor_input.get("maxItems", 100))
         max_age = int(actor_input.get("maxAgeHours", 0))
 
+        budget = _time_budget()
         Actor.log.info(f"Collecting IntentWire leads: window={days}d min_score={min_score} "
-                       f"sources={sources or 'all'} niches={niches or 'all'}")
+                       f"sources={sources or 'all'} niches={niches or 'all'} budget={budget}s")
 
-        result = await asyncio.to_thread(run, days, sources, min_score, config.MAX_LEADS)
+        result = await asyncio.to_thread(
+            run, days, sources, min_score, config.MAX_LEADS,
+            budget_seconds=budget, log=Actor.log.info,
+        )
 
         leads = result["leads"]
         if niches:
@@ -47,7 +71,9 @@ async def main() -> None:
         stats["returned"] = len(leads)
         stats["generated_at"] = result["generated_at"]
         stats["sources_status"] = [
-            {"id": s["id"], "status": s["status"], "candidates": s["candidates"]} for s in result["sources"]
+            {"id": s["id"], "status": s["status"], "candidates": s["candidates"],
+             "seconds": s["seconds"], "errors": s["errors"]}
+            for s in result["sources"]
         ]
         await Actor.set_value("STATS", stats)
 
