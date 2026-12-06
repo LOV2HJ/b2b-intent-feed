@@ -1,1 +1,4 @@
 apify>=2.0,<3.0
+# crawlee 0.6.x (pulled in by apify 2.x) breaks on pydantic >= 2.11/2.12
+# ("cannot specify both default and default_factory" in crawlee._types.HttpHeaders)
+pydantic<2.11
