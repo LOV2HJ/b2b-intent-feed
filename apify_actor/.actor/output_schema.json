@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output schema of IntentWire — B2B Buying Intent Feed",
+  "description": "Scored B2B buying-intent leads in the default dataset, plus the run statistics record.",
+  "properties": {
+    "leads": {
+      "title": "Intent leads",
+      "description": "One item per lead: intent_score, title, url, source, channel, niche, competitors, intent_phrases, budget/urgency signals, age_hours, excerpt.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "stats": {
+      "title": "Run stats",
+      "description": "Scanned posts, rejection funnel, niche/source distribution and score min/median/max for the run.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/STATS"
+    }
+  }
+}
