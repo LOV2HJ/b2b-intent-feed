@@ -1,23 +1,23 @@
 {
   "brand": "IntentWire",
   "version": "1.0.0",
-  "generated_at": "2026-12-06T09:45:05Z",
+  "generated_at": "2026-12-06T10:21:04Z",
   "window_days": 3,
   "min_score": 50,
   "sources": [
     {
       "id": "hn",
       "label": "Hacker News",
-      "candidates": 184,
-      "seconds": 11.4,
+      "candidates": 182,
+      "seconds": 7.9,
       "status": "ok",
       "errors": []
     },
     {
       "id": "reddit",
       "label": "Reddit",
-      "candidates": 2816,
-      "seconds": 202.5,
+      "candidates": 2852,
+      "seconds": 237.9,
       "status": "ok",
       "errors": []
     },
@@ -25,25 +25,25 @@
       "id": "lobsters",
       "label": "Lobsters",
       "candidates": 33,
-      "seconds": 0.5,
+      "seconds": 0.8,
       "status": "ok",
       "errors": []
     }
   ],
   "stats": {
-    "raw_candidates": 3033,
-    "intent_candidates": 13,
-    "leads": 13,
+    "raw_candidates": 3067,
+    "intent_candidates": 12,
+    "leads": 12,
     "below_threshold": 3,
     "duplicates_removed": 0,
     "rejected": {
-      "no_intent": 2299,
-      "self_promo": 274,
-      "removed": 173,
-      "job_post": 112,
-      "comment_digression": 41,
+      "no_intent": 2333,
+      "self_promo": 278,
+      "removed": 170,
+      "job_post": 111,
       "not_an_ask": 40,
-      "no_software_context": 30,
+      "comment_digression": 40,
+      "no_software_context": 32,
       "weak_context": 14,
       "content_marketing": 14,
       "no_context": 7,
@@ -54,17 +54,17 @@
     "by_niche": {
       "ai-automation": 1,
       "devtools-infra": 1,
-      "sales-marketing-crm": 7,
+      "sales-marketing-crm": 6,
       "saas-ops": 4
     },
     "by_source": {
-      "reddit": 12,
+      "reddit": 11,
       "hn": 1
     },
     "score_min": 52,
     "score_median": 63,
     "score_max": 82,
-    "avg_score": 62.3
+    "avg_score": 61.8
   },
   "leads": [
     {
@@ -77,7 +77,7 @@
       "channel": "SaaS",
       "author": "Safe-Owl-1236",
       "created_at": "2026-12-05T16:27:09Z",
-      "age_hours": 17.4,
+      "age_hours": 18.0,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
@@ -95,36 +95,7 @@
       "points": 2,
       "comments": 12,
       "excerpt": "I'm a solo founder running an AI image and video generation SaaS, with most of my customers coming from international markets.\n\nI've been struggling to find a reliable payment gateway for my business:",
-      "collected_at": "2026-12-06T09:45:05Z"
-    },
-    {
-      "id": "9a09df4e2de4",
-      "intent_score": 68,
-      "title": "If You Were Setting Up an Email Outreach System From Scratch, Which Tools Would You Choose?",
-      "url": "https://www.reddit.com/r/automation/comments/1ybqckq/if_you_were_setting_up_an_email_outreach_system/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "automation",
-      "author": "EmetInteractive",
-      "created_at": "2026-12-03T10:02:26Z",
-      "age_hours": 71.8,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "Outreach",
-        "Instantly",
-        "Lemlist"
-      ],
-      "intent_phrases": [
-        "which tool"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 11,
-      "comments": 18,
-      "excerpt": "Building an email outreach system involves more than connecting a few inboxes and scheduling messages. You also have to think about how replies are handled, how follow-ups are organized, and what happens when deliverability starts becoming an issue.",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "c4c08b22a85c",
@@ -136,7 +107,7 @@
       "channel": "smallbusiness",
       "author": "Prize_Scientist_6720",
       "created_at": "2026-12-05T11:51:20Z",
-      "age_hours": 22.0,
+      "age_hours": 22.6,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -152,7 +123,7 @@
       "points": 0,
       "comments": 1,
       "excerpt": "Hi everyone! I'm researching how small online sellers manage things when they sell on more than one platform (for example Shopify + Etsy, Shopify + WooCommerce, or Shopify + eBay).",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "64b66778d6e5",
@@ -164,7 +135,7 @@
       "channel": "devops",
       "author": "Fun-Adhesiveness-362",
       "created_at": "2026-12-04T14:52:13Z",
-      "age_hours": 42.9,
+      "age_hours": 43.5,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [
@@ -180,7 +151,7 @@
       "points": 9,
       "comments": 19,
       "excerpt": "Hi everyone! We're reviewing hosting options for our products. What are you using for production apps that’s reliable and doesn't take much time to maintain?",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "7ee6f3900bf8",
@@ -192,7 +163,7 @@
       "channel": "Wordpress",
       "author": "Constant-Art-553",
       "created_at": "2026-12-05T19:46:25Z",
-      "age_hours": 14.0,
+      "age_hours": 14.6,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -208,7 +179,7 @@
       "points": 0,
       "comments": 3,
       "excerpt": "Hey everyone,\n\nI run art classes with multiple batches and different schedules. I'm looking for a WordPress plugin that could make managing everything a bit easier.",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "3c0883f5e249",
@@ -220,7 +191,7 @@
       "channel": "Wordpress",
       "author": "TallSatisfaction9982",
       "created_at": "2026-12-04T10:33:15Z",
-      "age_hours": 47.3,
+      "age_hours": 47.9,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -236,7 +207,7 @@
       "points": 7,
       "comments": 80,
       "excerpt": "I'm looking for advice from people who have dealt with serious WordPress compromises, especially incidents involving persistent backdoors and server-level access.\n\nI manage several WordPress websites hosted on an Ubuntu VPS running CloudPanel, with Cloudflare in front.",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "b8f1b6ecd4c2",
@@ -248,7 +219,7 @@
       "channel": "SEO",
       "author": "Shadowofasunderedsta",
       "created_at": "2026-12-03T19:11:25Z",
-      "age_hours": 62.6,
+      "age_hours": 63.2,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -266,7 +237,7 @@
       "points": 6,
       "comments": 26,
       "excerpt": "Evening fellas, \n\nI'm looking to speed up my reporting using ChatGPT or one of the other LLMs. However, I'm having trouble finding a trustworthy connector for my company's GSC and GA4 data.",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "ddb9277fcd7a",
@@ -278,7 +249,7 @@
       "channel": "ecommerce",
       "author": "Sudden_Brush_3820",
       "created_at": "2026-12-03T13:42:39Z",
-      "age_hours": 68.1,
+      "age_hours": 68.7,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -294,7 +265,7 @@
       "points": 19,
       "comments": 59,
       "excerpt": "We're an e-commerce brand selling sauna products. We started selling on shopify about a year ago, and total sales over the last 365 days were 175k. A couple of months ago we made some major changes to our shop, and sales started to increase.",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "18c8552284bd",
@@ -306,7 +277,7 @@
       "channel": "ecommerce",
       "author": "Accomplice_Lynx",
       "created_at": "2026-12-04T12:28:41Z",
-      "age_hours": 45.3,
+      "age_hours": 45.9,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
@@ -319,7 +290,7 @@
       "points": 12,
       "comments": 37,
       "excerpt": "Ive been seeing AI SEO pushed hard in small biz facebook groups and kt sounds like the usual marketing grift dressed up for people who dont know better. 3 self proclaimed AI SEO specialists reached out this month and their pitches were all the same.",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "c80056869176",
@@ -331,7 +302,7 @@
       "channel": "story",
       "author": "jaredwiener",
       "created_at": "2026-12-03T20:34:03Z",
-      "age_hours": 61.2,
+      "age_hours": 61.8,
       "niche": "ai-automation",
       "niche_label": "AI & Automation",
       "competitors": [
@@ -348,7 +319,7 @@
       "points": 12,
       "comments": 20,
       "excerpt": "I've been a happy Cursor user for a while now, though I find the Grok models that it keeps pushing on me to be less helpful. Now that it is rebranded as Grok Build, I suspect things won't get better, and am looking for an alternative.",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "3e37ca6a6e56",
@@ -360,7 +331,7 @@
       "channel": "Wordpress",
       "author": "Rob_Art",
       "created_at": "2026-12-05T07:39:25Z",
-      "age_hours": 26.2,
+      "age_hours": 26.8,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -375,7 +346,7 @@
       "points": 1,
       "comments": 12,
       "excerpt": "I maintain a handful of free plugins on [WordPress.org](http://WordPress.org), a few with paid Pro versions. Growth so far has come from the plugin directory itself, plus slowly building search traffic from a blog.",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "60112a57a951",
@@ -387,7 +358,7 @@
       "channel": "humanresources",
       "author": "Cholesterolicious",
       "created_at": "2026-12-03T12:24:23Z",
-      "age_hours": 69.4,
+      "age_hours": 70.0,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
@@ -400,7 +371,7 @@
       "points": 3,
       "comments": 8,
       "excerpt": "Hello! I'm HR of one at a 90 person company. Every hire is me copying the offer template, filling it in, chasing the signature, then emailing IT and payroll separately. Not really ready for a big HRIS yet...",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     },
     {
       "id": "348da8c2fa37",
@@ -412,7 +383,7 @@
       "channel": "humanresources",
       "author": "MinimalistMama24",
       "created_at": "2026-12-04T13:19:30Z",
-      "age_hours": 44.5,
+      "age_hours": 45.1,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
@@ -425,7 +396,7 @@
       "points": 7,
       "comments": 26,
       "excerpt": "My leadership is interested in using a gift platform, where we allot employees a dollar amount and the employees can select their own items. I’ve looked at a few but all have mixed reviews. \n\nDoes anyone have recommendations for a platform like this? \n\nBased in the US.",
-      "collected_at": "2026-12-06T09:45:05Z"
+      "collected_at": "2026-12-06T10:21:04Z"
     }
   ]
 }
