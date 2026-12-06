@@ -1,0 +1,103 @@
+name: daily-intent-feed
+
+# Refreshes the IntentWire feed and republishes GitHub Pages every morning.
+# Runs on GitHub-hosted minutes only — no servers, no tokens, no paid APIs.
+
+on:
+  schedule:
+    - cron: "10 21 * * *"   # 06:10 KST — daily 3-day freshness window
+    - cron: "15 21 * * 0"   # Sunday 06:15 KST — full 7-day sweep
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Look-back window in days"
+        required: false
+        default: "7"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-intent-feed
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install test dependencies
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m pytest -q
+
+      - name: Collect leads
+        env:
+          INTENTWIRE_BUY_URL: ${{ vars.INTENTWIRE_BUY_URL }}
+          INTENTWIRE_APIFY_URL: ${{ vars.INTENTWIRE_APIFY_URL }}
+          INTENTWIRE_PRICE_BASIC: ${{ vars.INTENTWIRE_PRICE_BASIC }}
+          INTENTWIRE_PRICE_PRO: ${{ vars.INTENTWIRE_PRICE_PRO }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "15 21 * * 0" ]; then DAYS=7;
+          elif [ -n "${{ inputs.days }}" ]; then DAYS="${{ inputs.days }}";
+          else DAYS=3; fi
+          echo "collecting with a ${DAYS}-day window"
+          python collector.py --days "${DAYS}" --min-score 50
+
+      - name: Verify artifacts
+        run: python scripts/check_health.py
+
+      - name: Ensure the Apify Actor copy is in sync
+        run: python scripts/build_actor.py --check
+
+      - name: Commit and push
+        run: |
+          git config user.name "intentwire-bot"
+          git config user.email "intentwire-bot@users.noreply.github.com"
+          git add data docs
+          if git diff --cached --quiet; then
+            echo "no changes to publish"
+            exit 0
+          fi
+          LEADS=$(python -c "import json;print(json.load(open('data/latest_leads.json'))['stats']['leads'])")
+          git commit -m "data: daily refresh $(date -u +%F) (${LEADS} leads)"
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              echo "pushed on attempt ${attempt}"
+              exit 0
+            fi
+            echo "push failed (attempt ${attempt}), retrying in 30s"
+            sleep 30
+          done
+          echo "push failed after 5 attempts"
+          exit 1
+
+      - name: Job summary
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, pathlib
+          p = pathlib.Path("data/latest_leads.json")
+          if not p.exists():
+              print("no data file produced"); raise SystemExit
+          d = json.loads(p.read_text())
+          s = d["stats"]
+          print(f"### IntentWire refresh — {d['generated_at']}")
+          print(f"- **{s['leads']} leads** from {s['raw_candidates']} scanned posts "
+                f"(avg score {s['avg_score']}, max {s['score_max']})")
+          print(f"- niches: {s['by_niche']}")
+          print(f"- sources: {s['by_source']}")
+          print("\n| score | niche | title |")
+          print("| --- | --- | --- |")
+          for lead in d["leads"][:5]:
+              title = lead["title"].replace("|", "\\|")[:70]
+              print(f"| {lead['intent_score']} | {lead['niche_label']} | [{title}]({lead['url']}) |")
+          PY

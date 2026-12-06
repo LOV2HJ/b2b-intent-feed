@@ -136,11 +136,17 @@ Per-source status, candidate counts and errors are recorded every run in `data/l
 
 ### One-time setup (needs you)
 
-1. Create an empty **public** repo `b2b-intent-feed` under `@LOV2HJ`.
-2. `git remote add origin … && git push -u origin main`.
-3. `Settings → Pages → Source: Deploy from a branch → Branch: main / docs`.
-4. `Settings → Secrets and variables → Actions → Variables`: add `INTENTWIRE_BUY_URL` (Apify listing URL) once the Actor is published.
-5. `Actions → daily-intent-feed → Run workflow` for the first green run.
+1. Create an empty **public** repo `b2b-intent-feed` under `@LOV2HJ`. — done
+2. `git remote add origin … && git push -u origin main`. — done
+3. `Settings → Pages → Source: Deploy from a branch → Branch: main / docs`. — **pending**
+4. Install the workflow: open [`ci/daily-intent-feed.yml`](ci/daily-intent-feed.yml) → `Raw` → copy, then
+   `Add file → Create new file` → name it `.github/workflows/daily-intent-feed.yml` → paste → commit.
+   (The Pickle GitHub App used for the push has `contents: write` but no `workflows` permission, so GitHub
+   refuses to let it create the workflow file itself.)
+5. `Settings → Secrets and variables → Actions → Variables`: add `INTENTWIRE_BUY_URL` (Apify listing URL) once the Actor is published.
+6. `Actions → daily-intent-feed → Run workflow` for the first green run.
+
+`ci/daily-intent-feed.yml` is the same file as the installed workflow; keep them in sync (or delete `ci/` once installed).
 
 ## 7. Renting it out
 
