@@ -10,10 +10,10 @@ from xml.sax.saxutils import escape as xml_escape
 
 from . import config
 
-BUY_URL = os.environ.get("INTENTWIRE_BUY_URL", "https://apify.com/store?search=intent")
-APIFY_URL = os.environ.get("INTENTWIRE_APIFY_URL", "https://apify.com/store?search=intent")
-PRICE_BASIC = os.environ.get("INTENTWIRE_PRICE_BASIC", "19")
-PRICE_PRO = os.environ.get("INTENTWIRE_PRICE_PRO", "29")
+BUY_URL = os.environ.get("INTENTWIRE_BUY_URL") or "https://apify.com/store?search=intent"
+APIFY_URL = os.environ.get("INTENTWIRE_APIFY_URL") or "https://apify.com/store?search=intent"
+PRICE_BASIC = os.environ.get("INTENTWIRE_PRICE_BASIC") or "19"
+PRICE_PRO = os.environ.get("INTENTWIRE_PRICE_PRO") or "29"
 
 TEMPLATE_DIR = os.path.join(os.path.dirname(__file__), "templates")
 

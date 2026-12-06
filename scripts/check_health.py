@@ -82,12 +82,12 @@ def main(data_dir: str = "data", docs_dir: str = "docs") -> int:
 
     # sample + RSS + landing page agree with the data
     docs = Path(docs_dir)
+    expected = min(config.SAMPLE_SIZE, len(leads))
     sample_path = docs / "sample.json"
     if not sample_path.exists():
         fail("docs/sample.json missing")
     else:
         sample = json.loads(sample_path.read_text())
-        expected = min(config.SAMPLE_SIZE, len(leads))
         if sample.get("sample_size") != expected or len(sample.get("leads", [])) != expected:
             fail(f"sample has {len(sample.get('leads', []))} leads, expected {expected}")
         if sample.get("total_leads") != len(leads):
