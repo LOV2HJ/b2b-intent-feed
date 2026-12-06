@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IntentWire — B2B buying-intent signals, refreshed daily</title>
+<meta name="description" content="A daily feed of public posts where companies ask for tools, compare vendors and plan to switch. Scored, de-spammed and tagged by niche. Free sample, full feed from $19/month.">
+<link rel="canonical" href="https://lov2hj.github.io/b2b-intent-feed/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IntentWire — B2B buying-intent signals, refreshed daily">
+<meta property="og:description" content="{{LEAD_COUNT}} scored buying-intent leads captured in the last {{WINDOW_DAYS}} days from Hacker News, Reddit and Stack Exchange.">
+<meta property="og:url" content="https://lov2hj.github.io/b2b-intent-feed/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="IntentWire free sample (RSS)" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%2379f2c2'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%2379f2c2' stroke-opacity='.55' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='%2379f2c2' stroke-opacity='.25' stroke-width='2'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Product","name":"IntentWire B2B Intent Feed",
+"description":"Daily scored feed of public B2B buying-intent posts from Hacker News, Reddit and Stack Exchange.",
+"brand":{"@type":"Brand","name":"IntentWire"},
+"offers":[{"@type":"Offer","name":"Basic","price":"19","priceCurrency":"USD"},
+{"@type":"Offer","name":"Pro","price":"29","priceCurrency":"USD"}]}
+</script>
+<style>
+  :root{
+    --bg:#080d16; --panel:#0e1626; --panel2:#121d30; --line:#1e2b42;
+    --ink:#e8eef8; --muted:#93a3bd; --dim:#64748b;
+    --accent:#79f2c2; --accent2:#7cc6ff; --warn:#ffcf7a; --pink:#ff9bc4;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(8,13,22,.86);backdrop-filter:blur(10px);z-index:20}
+  .nav{display:flex;align-items:center;gap:18px;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+  .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(121,242,194,.16)}
+  .nav .spacer{flex:1}
+  .nav a.small{color:var(--muted);font-size:14px}
+  .btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:650;font-size:15px;border:1px solid transparent;white-space:nowrap}
+  .btn-primary{background:var(--accent);color:#04120c}
+  .btn-primary:hover{text-decoration:none;filter:brightness(1.06)}
+  .btn-ghost{border-color:var(--line);color:var(--ink);background:var(--panel)}
+  .btn-ghost:hover{text-decoration:none;border-color:#2c3f60}
+  .hero{padding:72px 0 40px;background:radial-gradient(900px 380px at 15% -10%,rgba(121,242,194,.12),transparent 60%),radial-gradient(700px 320px at 90% 0%,rgba(124,198,255,.10),transparent 55%)}
+  .kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+  h1{font-size:clamp(34px,5.4vw,58px);line-height:1.04;letter-spacing:-.03em;margin:0 0 18px;max-width:820px}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{font-size:clamp(16px,2.1vw,19.5px);color:var(--muted);max-width:680px;margin:0 0 28px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .micro{font-size:13px;color:var(--dim);margin-top:14px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:44px 0 0}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .stat b{display:block;font-size:26px;letter-spacing:-.02em;line-height:1.15}
+  .stat span{font-size:12.5px;color:var(--dim)}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(24px,3.2vw,33px);letter-spacing:-.02em;margin:0 0 10px}
+  .sub{color:var(--muted);margin:0 0 30px;max-width:720px}
+  .live{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--panel)}
+  .pulse{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:p 2s infinite}
+  @keyframes p{0%,100%{opacity:1}50%{opacity:.25}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .lead{display:grid;grid-template-columns:54px 1fr;gap:0;border-bottom:1px solid var(--line)}
+  .lead:last-child{border-bottom:none}
+  .score{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px 0;border-right:1px solid var(--line);background:var(--panel2)}
+  .score b{font-size:17px;font-family:var(--mono)}
+  .score span{font-size:9.5px;letter-spacing:.1em;color:var(--dim)}
+  .body{padding:14px 18px}
+  .body h3{margin:0 0 6px;font-size:15.5px;font-weight:600;line-height:1.35}
+  .body h3 a{color:var(--ink)}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--dim)}
+  .tag{font-family:var(--mono);font-size:11px;padding:2.5px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:#0b1424}
+  .tag.niche{color:var(--accent2);border-color:#1d3c58}
+  .tag.comp{color:var(--warn);border-color:#3b3320}
+  .tag.src{color:var(--muted)}
+  .tablefoot{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:14px 18px;background:var(--panel2);border-top:1px solid var(--line);flex-wrap:wrap}
+  .tablefoot p{margin:0;font-size:13px;color:var(--dim)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .feat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .feat h3{margin:0 0 8px;font-size:16px}
+  .feat p{margin:0;color:var(--muted);font-size:14.2px}
+  .feat .n{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:10px}
+  .bars{display:grid;gap:12px;margin-top:6px}
+  .bar{display:grid;grid-template-columns:190px 1fr 46px;gap:12px;align-items:center;font-size:13.5px;color:var(--muted)}
+  .track{height:9px;background:#101a2b;border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+  .fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:999px}
+  .bar b{text-align:right;font-family:var(--mono);color:var(--ink);font-weight:500}
+  .price{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .plan{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+  .plan.hot{border-color:#2b6b58;box-shadow:0 0 0 1px rgba(121,242,194,.18),0 18px 50px -30px rgba(121,242,194,.6)}
+  .plan h3{margin:0 0 4px;font-size:17px}
+  .plan .amt{font-size:34px;letter-spacing:-.03em;margin:10px 0 2px}
+  .plan .amt small{font-size:13px;color:var(--dim);letter-spacing:0}
+  .plan ul{list-style:none;padding:0;margin:16px 0 22px;font-size:14px;color:var(--muted);display:grid;gap:9px}
+  .plan li::before{content:"→";color:var(--accent);margin-right:9px;font-family:var(--mono)}
+  .plan .btn{margin-top:auto;text-align:center}
+  .badge{font-family:var(--mono);font-size:11px;color:#04120c;background:var(--accent);padding:2px 8px;border-radius:999px;margin-left:8px}
+  pre{background:#0a1220;border:1px solid var(--line);border-radius:12px;padding:16px;overflow:auto;font-family:var(--mono);font-size:12.5px;color:#bcd0ea}
+  .two{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}
+  details{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--panel);margin-bottom:10px}
+  summary{cursor:pointer;font-weight:600;font-size:15px}
+  details p{color:var(--muted);font-size:14.2px;margin:10px 0 0}
+  footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--dim);font-size:13px}
+  footer a{color:var(--muted)}
+  .frow{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  @media(max-width:820px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .price{grid-template-columns:1fr}
+    .two{grid-template-columns:1fr}
+    .bar{grid-template-columns:130px 1fr 40px}
+    .nav a.small{display:none}
+  }
+  @media(max-width:520px){
+    .lead{grid-template-columns:44px 1fr}
+    .body{padding:12px 14px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="dot"></span>IntentWire</div>
+    <div class="spacer"></div>
+    <a class="small" href="#sample">Live sample</a>
+    <a class="small" href="#how">How it works</a>
+    <a class="small" href="#pricing">Pricing</a>
+    <a class="btn btn-primary" href="{{BUY_URL}}" rel="noopener">Get the full feed</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">Daily B2B intent feed · {{WINDOW_DAYS}}-day window</div>
+    <h1>Find the companies that are <em>already shopping</em> — before your competitors do.</h1>
+    <p class="lede">Every day we scan Hacker News, Reddit and Lobsters for public posts where someone asks for a tool, compares vendors or plans to switch. Each one is scored, de-spammed and tagged, so your pipeline starts with people who raised their hand.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="{{BUY_URL}}" rel="noopener">Start with the full feed — ${{PRICE_BASIC}}/mo</a>
+      <a class="btn btn-ghost" href="sample.json">Download free sample JSON</a>
+    </div>
+    <p class="micro">No login. No credit card scrape. Public posts only. Updated {{UPDATED_HUMAN}}.</p>
+
+    <div class="stats">
+      <div class="stat"><b>{{LEAD_COUNT}}</b><span>scored leads in the last {{WINDOW_DAYS}} days</span></div>
+      <div class="stat"><b>{{TOTAL_RAW}}</b><span>public posts scanned</span></div>
+      <div class="stat"><b>{{AVG_SCORE}}</b><span>average intent score</span></div>
+      <div class="stat"><b>{{SOURCE_COUNT}}</b><span>live sources, refreshed daily</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="sample">
+  <div class="wrap">
+    <div class="live"><span class="pulse"></span> LIVE SAMPLE · newest {{SAMPLE_COUNT}} of {{LEAD_COUNT}} · updated {{UPDATED_ISO}}</div>
+    <h2 style="margin-top:18px">What a lead looks like</h2>
+    <p class="sub">Real leads from this week's run. The free sample shows the {{SAMPLE_COUNT}} newest; subscribers get the full set with excerpts, budget and team-size signals, plus CSV and webhook delivery.</p>
+    <div class="card">
+      {{TOP_ROWS}}
+      <div class="tablefoot">
+        <p>Showing {{SAMPLE_COUNT}} of {{LEAD_COUNT}} leads · full feed includes CSV, JSON and webhooks.</p>
+        <a class="btn btn-primary" href="{{BUY_URL}}" rel="noopener">Unlock all {{LEAD_COUNT}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How the score is built</h2>
+    <p class="sub">A deterministic model, not a vibe check. Every lead carries the components, so you can see why it ranked.</p>
+    <div class="grid">
+      <div class="feat"><div class="n">01 · TRIGGER · 40</div><h3>Buying language</h3><p>"alternative to", "switching from", "currently evaluating", "looking for a tool" — weighted by how close the phrase sits to an actual purchase decision.</p></div>
+      <div class="feat"><div class="n">02 · CLARITY · 15</div><h3>Real need, real questions</h3><p>Question marks, first-person company language ("we need", "our team") and enough context to reply to.</p></div>
+      <div class="feat"><div class="n">03 · PRODUCT · 15</div><h3>Named incumbents</h3><p>Which competitor they mention — HubSpot, Salesforce, Notion, Zapier, Datadog and 240 more — tells you what you are displacing.</p></div>
+      <div class="feat"><div class="n">04 · COMMERCE · 15</div><h3>Budget, size, urgency</h3><p>Signals like "$200/mo", "team of 12", "before launch" and "this quarter" are extracted verbatim into their own fields.</p></div>
+      <div class="feat"><div class="n">05 · FRESHNESS · 10</div><h3>Speed to reply</h3><p>Anything under 24 hours scores highest. The feed refreshes daily, so you reach people while the thread is warm.</p></div>
+      <div class="feat"><div class="n">06 · CLEAN-UP</div><h3>Spam, promos and jobs removed</h3><p>Show HN launches, "I built", hiring posts, listicles, link farms and freebie hunters are filtered before scoring — not after you read them.</p></div>
+    </div>
+
+    <div class="two" style="margin-top:34px">
+      <div>
+        <h3 style="margin:0 0 12px;font-size:18px">This week's distribution</h3>
+        <div class="bars">{{NICHE_BARS}}</div>
+        <p class="micro">Categories: AI &amp; Automation · DevTools &amp; Infrastructure · Sales, Marketing &amp; CRM · SaaS &amp; Business Ops.</p>
+        <p class="micro" style="margin-top:16px">Sources live this run:<br>{{SOURCE_LIST}}</p>
+      </div>
+      <div>
+        <h3 style="margin:0 0 12px;font-size:18px">Lead schema</h3>
+<pre>{
+  "id": "9f3c1a7b2e40",
+  "intent_score": 86,
+  "title": "Alternative to HubSpot for a 12-person team?",
+  "url": "https://news.ycombinator.com/item?id=...",
+  "source": "hn",
+  "channel": "comment",
+  "created_at": "2026-12-06T02:11:00Z",
+  "niche": "sales-marketing-crm",
+  "competitors": ["HubSpot"],
+  "intent_phrases": ["alternative to"],
+  "budget_signal": "$300/mo",
+  "team_size_signal": "team of 12",
+  "urgency_signal": "this quarter",
+  "excerpt": "..."
+}</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Pricing</h2>
+    <p class="sub">One feed, three ways in. Cancel any time — every plan is month to month.</p>
+    <div class="price">
+      <div class="plan">
+        <h3>Free sample</h3>
+        <div class="amt">$0</div>
+        <ul><li>10 newest leads (JSON + RSS)</li><li>Daily refresh</li><li>Attribution required</li></ul>
+        <a class="btn btn-ghost" href="sample.json">Download JSON</a>
+      </div>
+      <div class="plan hot">
+        <h3>Basic<span class="badge">POPULAR</span></h3>
+        <div class="amt">${{PRICE_BASIC}}<small>/month</small></div>
+        <ul><li>Full feed, every lead</li><li>CSV + JSON + RSS</li><li>Daily refresh, 7-day window</li><li>Score components &amp; signals</li></ul>
+        <a class="btn btn-primary" href="{{BUY_URL}}" rel="noopener">Subscribe</a>
+      </div>
+      <div class="plan">
+        <h3>Pro</h3>
+        <div class="amt">${{PRICE_PRO}}<small>/month</small></div>
+        <ul><li>Everything in Basic</li><li>Apify Actor: run it on demand, set your own schedule and webhook</li><li>Niche + minimum-score filters</li><li>Commercial-use licence</li></ul>
+        <a class="btn btn-ghost" href="{{APIFY_URL}}" rel="noopener">Open on Apify</a>
+      </div>
+    </div>
+    <p class="micro" style="margin-top:18px">Running on Apify instead? The Actor returns the same schema as a dataset item, so you can pipe it straight into Clay, n8n, Make or your CRM.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <p class="sub">Straight answers before you pay.</p>
+    <details><summary>Where does the data come from?</summary><p>Public posts on Hacker News (Algolia Search API), Reddit (public archive via the Arctic Shift mirror) and Lobsters. No private messages, no scraping behind a login, no purchased contact lists. X is not included because it no longer allows public reads without an account; Stack Exchange is wired in but opt-in because its public API returned no in-window questions.</p></details>
+    <details><summary>How fresh is it?</summary><p>The pipeline runs once a day at 21:10 UTC (06:10 KST) and publishes a rolling {{WINDOW_DAYS}}-day window. Each lead carries its original timestamp and age in hours, so you can filter to the last 24 hours if you want first-mover speed.</p></details>
+    <details><summary>Will I get the same leads as everyone else?</summary><p>The free sample is public and identical for everyone. Paid plans get the full ranked set, and Pro lets you narrow it by niche and minimum score, which is where most teams find their edge.</p></details>
+    <details><summary>Can I resell or republish it?</summary><p>Not on the Basic plan. Use it inside your own team, agency or product outreach. Reselling or republishing the dataset needs the Pro commercial licence.</p></details>
+    <details><summary>How do I get removed?</summary><p>We only index public posts that the author already published. If you want a specific item dropped from the published feed, open an issue in the repository and it is removed within one daily cycle.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="frow">
+      <div>
+        <strong style="color:var(--ink)">IntentWire</strong> · {{TAGLINE}}<br>
+        Generated {{UPDATED_ISO}} · {{LEAD_COUNT}} leads · {{TOTAL_RAW}} posts scanned
+      </div>
+      <div style="text-align:right">
+        <a href="sample.json">sample.json</a> · <a href="feed.xml">feed.xml</a> · <a href="llms.txt">llms.txt</a> · <a href="legal.html">Terms &amp; privacy</a><br>
+        <span>Public data only · no personal contact info stored</span>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

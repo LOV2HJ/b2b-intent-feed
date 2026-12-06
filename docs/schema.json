@@ -1,0 +1,118 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IntentWire lead",
+  "type": "object",
+  "required": [
+    "id",
+    "intent_score",
+    "title",
+    "url",
+    "source",
+    "created_at",
+    "niche"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "intent_score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "title": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "hn",
+        "reddit",
+        "stackexchange",
+        "lobsters"
+      ]
+    },
+    "source_label": {
+      "type": "string"
+    },
+    "channel": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "author": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "age_hours": {
+      "type": "number"
+    },
+    "niche": {
+      "type": "string",
+      "enum": [
+        "ai-automation",
+        "devtools-infra",
+        "sales-marketing-crm",
+        "saas-ops"
+      ]
+    },
+    "niche_label": {
+      "type": "string"
+    },
+    "competitors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "intent_phrases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "budget_signal": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "team_size_signal": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "urgency_signal": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "points": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "comments": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "excerpt": {
+      "type": "string"
+    },
+    "collected_at": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lov2hj.github.io/b2b-intent-feed/sitemap.xml

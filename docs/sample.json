@@ -1,0 +1,302 @@
+{
+  "brand": "IntentWire",
+  "generated_at": "2026-12-06T07:18:17Z",
+  "window_days": 7,
+  "total_leads": 29,
+  "sample_size": 10,
+  "license": "Free sample. Attribution required. Full feed: https://apify.com/store?search=intent",
+  "stats": {
+    "by_niche": {
+      "ai-automation": 4,
+      "devtools-infra": 3,
+      "sales-marketing-crm": 9,
+      "saas-ops": 13
+    },
+    "by_source": {
+      "reddit": 27,
+      "hn": 2
+    },
+    "avg_score": 60.4
+  },
+  "leads": [
+    {
+      "id": "6cb6193e7ac7",
+      "intent_score": 82,
+      "title": "What Payment Gateway Are You Using? I'm Desperate for Alternatives",
+      "url": "https://www.reddit.com/r/SaaS/comments/1ydlsaj/what_payment_gateway_are_you_using_im_desperate/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "SaaS",
+      "author": "Safe-Owl-1236",
+      "created_at": "2026-12-05T16:27:09Z",
+      "age_hours": 14.9,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [
+        "Stripe",
+        "Paddle"
+      ],
+      "intent_phrases": [
+        "desperate for alternatives",
+        "anyone recommend",
+        "can anyone recommend"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 2,
+      "comments": 12,
+      "excerpt": "I'm a solo founder running an AI image and video generation SaaS, with most of my customers coming from international markets.\n\nI've been struggling to find a reliable payment gateway for my business:",
+      "collected_at": "2026-12-06T07:18:17Z"
+    },
+    {
+      "id": "e7b0b8bd2139",
+      "intent_score": 69,
+      "title": "(I will not promote) What alternatives to Stripe are startups actually using?",
+      "url": "https://www.reddit.com/r/startups/comments/1yb8b4o/i_will_not_promote_what_alternatives_to_stripe/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "startups",
+      "author": "Thomas_Martin74",
+      "created_at": "2026-12-02T19:36:41Z",
+      "age_hours": 83.8,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [
+        "Stripe",
+        "Paddle"
+      ],
+      "intent_phrases": [
+        "alternatives to"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 1,
+      "excerpt": "I've been looking into payments and billing solutions for startups, and the same concerns seem to come up around  taxes, regional availability, account restrictions, and billing complexity.",
+      "collected_at": "2026-12-06T07:18:17Z"
+    },
+    {
+      "id": "d88964b21c45",
+      "intent_score": 69,
+      "title": "Alternative to MS Project?",
+      "url": "https://www.reddit.com/r/projectmanagement/comments/1y96kvf/alternative_to_ms_project/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "projectmanagement",
+      "author": "alltagsradler",
+      "created_at": "2026-11-30T12:09:16Z",
+      "age_hours": 139.2,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "alternative to",
+        "looking for a tool"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 10,
+      "comments": 29,
+      "excerpt": "I am looking for a tool for creating Gantt charts. Something slim would be great, no big enterprise solution. If possible something inexpensive or free, maybe OpenSource?\n\nOnline would also be an option if there is a way to export results. What tools do you use?",
+      "collected_at": "2026-12-06T07:18:17Z"
+    },
+    {
+      "id": "9a09df4e2de4",
+      "intent_score": 68,
+      "title": "If You Were Setting Up an Email Outreach System From Scratch, Which Tools Would You Choose?",
+      "url": "https://www.reddit.com/r/automation/comments/1ybqckq/if_you_were_setting_up_an_email_outreach_system/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "automation",
+      "author": "EmetInteractive",
+      "created_at": "2026-12-03T10:02:26Z",
+      "age_hours": 69.3,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Outreach",
+        "Instantly",
+        "Lemlist"
+      ],
+      "intent_phrases": [
+        "which tool"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 11,
+      "comments": 18,
+      "excerpt": "Building an email outreach system involves more than connecting a few inboxes and scheduling messages. You also have to think about how replies are handled, how follow-ups are organized, and what happens when deliverability starts becoming an issue.",
+      "collected_at": "2026-12-06T07:18:17Z"
+    },
+    {
+      "id": "c4c08b22a85c",
+      "intent_score": 66,
+      "title": "Sellers on more than one platform: how do you keep stock and profit in sync?",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1ydg0uy/sellers_on_more_than_one_platform_how_do_you_keep/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "smallbusiness",
+      "author": "Prize_Scientist_6720",
+      "created_at": "2026-12-05T11:51:20Z",
+      "age_hours": 19.5,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Shopify",
+        "WooCommerce"
+      ],
+      "intent_phrases": [
+        "which platform"
+      ],
+      "budget_signal": "pay for",
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 0,
+      "comments": 1,
+      "excerpt": "Hi everyone! I'm researching how small online sellers manage things when they sell on more than one platform (for example Shopify + Etsy, Shopify + WooCommerce, or Shopify + eBay).",
+      "collected_at": "2026-12-06T07:18:17Z"
+    },
+    {
+      "id": "64b66778d6e5",
+      "intent_score": 65,
+      "title": "Small teams: what hosting setup would you choose going into 2027?",
+      "url": "https://www.reddit.com/r/devops/comments/1ycq2xw/small_teams_what_hosting_setup_would_you_choose/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "devops",
+      "author": "Fun-Adhesiveness-362",
+      "created_at": "2026-12-04T14:52:13Z",
+      "age_hours": 40.5,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [
+        "Docker",
+        "Kubernetes"
+      ],
+      "intent_phrases": [
+        "what are you using for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 9,
+      "comments": 19,
+      "excerpt": "Hi everyone! We're reviewing hosting options for our products. What are you using for production apps that’s reliable and doesn't take much time to maintain?",
+      "collected_at": "2026-12-06T07:18:17Z"
+    },
+    {
+      "id": "4a0afb8156d3",
+      "intent_score": 65,
+      "title": "Advice buying local AI machine",
+      "url": "https://news.ycombinator.com/item?id=50708743",
+      "source": "hn",
+      "source_label": "Hacker News",
+      "channel": "story",
+      "author": "jay_kyburz",
+      "created_at": "2026-12-01T00:09:02Z",
+      "age_hours": 127.2,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "want to replace"
+      ],
+      "budget_signal": "price range",
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 13,
+      "comments": 15,
+      "excerpt": "Does anybody know of a community I can join and learn about local AI hardware? I'm considering spending 10 - 15k on a box that can run local models. I'd like to know what you can get in that price range.",
+      "collected_at": "2026-12-06T07:18:17Z"
+    },
+    {
+      "id": "4f4bb44931d3",
+      "intent_score": 63,
+      "title": "Which tools in your launch stack are worth paying for?",
+      "url": "https://www.reddit.com/r/SaaS/comments/1ycusne/which_tools_in_your_launch_stack_are_worth_paying/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "SaaS",
+      "author": "Soggy_Ad6270",
+      "created_at": "2026-12-04T17:59:25Z",
+      "age_hours": 37.4,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "which tool",
+        "worth paying for",
+        "what do you use for"
+      ],
+      "budget_signal": "pay for",
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 3,
+      "comments": 3,
+      "excerpt": "Hi, Trying to understand how people handle this, not building or selling anything yet ... if you've launched a product or side project:  \nwhat do you use for signup forms or waitlists?..,how do you collect feature requests or feedback?and do you collect testimonials, and how?",
+      "collected_at": "2026-12-06T07:18:17Z"
+    },
+    {
+      "id": "3c0883f5e249",
+      "intent_score": 63,
+      "title": "My WordPress sites were compromised with multiple backdoors and remote command execution — would you rebuild the VPS or move away from WordPress",
+      "url": "https://www.reddit.com/r/Wordpress/comments/1ycl0kx/my_wordpress_sites_were_compromised_with_multiple/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "Wordpress",
+      "author": "TallSatisfaction9982",
+      "created_at": "2026-12-04T10:33:15Z",
+      "age_hours": 44.8,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Cloudflare",
+        "WordPress"
+      ],
+      "intent_phrases": [
+        "move away from"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 7,
+      "comments": 80,
+      "excerpt": "I'm looking for advice from people who have dealt with serious WordPress compromises, especially incidents involving persistent backdoors and server-level access.\n\nI manage several WordPress websites hosted on an Ubuntu VPS running CloudPanel, with Cloudflare in front.",
+      "collected_at": "2026-12-06T07:18:17Z"
+    },
+    {
+      "id": "b8f1b6ecd4c2",
+      "intent_score": 63,
+      "title": "GA4/GSC Connector for LLMs?",
+      "url": "https://www.reddit.com/r/SEO/comments/1yc2kwl/ga4gsc_connector_for_llms/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "SEO",
+      "author": "Shadowofasunderedsta",
+      "created_at": "2026-12-03T19:11:25Z",
+      "age_hours": 60.2,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "ChatGPT",
+        "Semrush"
+      ],
+      "intent_phrases": [
+        "any recommendations",
+        "recommendations for",
+        "move away from"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 6,
+      "comments": 26,
+      "excerpt": "Evening fellas, \n\nI'm looking to speed up my reporting using ChatGPT or one of the other LLMs. However, I'm having trouble finding a trustworthy connector for my company's GSC and GA4 data.",
+      "collected_at": "2026-12-06T07:18:17Z"
+    }
+  ]
+}

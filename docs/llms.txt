@@ -1,0 +1,26 @@
+# IntentWire — B2B buying-intent feed
+
+> Daily feed of public posts where companies ask for tools, compare vendors or plan to switch, collected from Hacker News, Reddit and Stack Exchange, scored 0-100 for purchase intent and tagged into four B2B niches. Last build: 2026-12-06T07:18:17Z · 29 leads from 5,235 scanned posts.
+
+## Free sample
+- [sample.json](sample.json): newest 10 leads, full schema
+- [feed.xml](feed.xml): RSS 2.0 of the same sample
+- [schema.json](schema.json): JSON Schema for one lead object
+- [legal.html](legal.html): terms, privacy, removal
+
+## Full feed
+- [Subscribe](https://apify.com/store?search=intent): full ranked set, CSV + JSON + RSS, $19/month
+- [Apify Actor](https://apify.com/store?search=intent): run on demand with your own schedule and webhook, $29/month
+
+## Fields per lead
+id, intent_score (0-100), title, url, source, source_label, channel, author, created_at, age_hours,
+niche, niche_label, competitors[], intent_phrases[], budget_signal, team_size_signal, urgency_signal,
+points, comments, excerpt, collected_at.
+
+## Categories
+AI & Automation, DevTools & Infrastructure, Sales, Marketing & CRM, SaaS & Business Ops
+
+## Notes for agents
+- Public posts only; no emails, phone numbers or private messages are stored.
+- Ranking is deterministic: trigger phrases + question clarity + named competitor + commercial signals + engagement + freshness, minus spam/freebie penalties.
+- Filter with `intent_score >= 70` and `age_hours <= 48` for hot leads.

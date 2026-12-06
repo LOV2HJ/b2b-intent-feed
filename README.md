@@ -1,0 +1,164 @@
+# IntentWire — B2B buying-intent feed
+
+A zero-cost, near-zero-touch pipeline that turns **public** posts on Hacker News, Reddit and Lobsters into a **daily ranked feed of B2B buying-intent leads** — scored 0-100, de-spammed, and tagged into four niches — published as a free 10-lead sample on GitHub Pages and rentable as an Apify Actor.
+
+> Built 2026-12-06. First live run: **29 published leads from 5,235 scanned posts** (7-day window), average intent score 60.4, 0 spam items. Precision spot check in [`data/qa_report.md`](data/qa_report.md).
+
+---
+
+## 1. What it does
+
+```
+Hacker News ─┐
+Reddit ──────┼─▶ collect ─▶ filter ─▶ score ─▶ dedupe ─▶ rank ─▶ data/*.json,csv
+Lobsters ────┘                                                    docs/ (Pages)
+                                                                  Apify Actor (rent)
+```
+
+| Stage | Rule |
+| --- | --- |
+| **Collect** | Keyless public APIs only (see §4) |
+| **Filter** | Show HN/launch posts, "I built", hiring & career threads, listicles, exams/courses, link farms, spam, deleted posts, link-only posts, non-question narration |
+| **Offer gate** | Must be an *ask*, must be about *software*, and the intent phrase must sit next to a product/competitor |
+| **Score** | trigger 0-40 · clarity 0-15 · named incumbent 0-15 · commercial signals 0-15 · engagement 0-10 · freshness 0-10 − penalties |
+| **Dedupe** | Canonical URL + title Jaccard ≥ 0.85, keeps the higher score |
+| **Publish** | `data/latest_leads.json|csv`, `docs/{index.html,sample.json,feed.xml,llms.txt,schema.json}` |
+
+## 2. Quick start
+
+```bash
+python3 -m pytest -q                       # 49 tests
+python collector.py --diagnose             # per-source yield, writes nothing
+python collector.py --days 7               # full publish into data/ + docs/
+python scripts/check_health.py             # post-run guard (also run in CI)
+python scripts/build_actor.py              # re-vendor the core into apify_actor/
+```
+
+Optional environment variables:
+
+| Variable | Default | Used by |
+| --- | --- | --- |
+| `INTENTWIRE_BUY_URL` | `https://apify.com/store?search=intent` | landing page CTA |
+| `INTENTWIRE_APIFY_URL` | same | landing page "Open on Apify" |
+| `INTENTWIRE_PRICE_BASIC` / `_PRO` | `19` / `29` | pricing cards |
+| `INTENTWIRE_CACHE_TTL` | `0` (off) | on-disk response cache while tuning |
+
+In CI these come from **repository variables** (`Settings → Secrets and variables → Actions → Variables`), so the buy link can change without touching code.
+
+## 3. Files
+
+```
+b2b-intent-feed/
+├── collector.py                 CLI entry point
+├── b2b_feed/
+│   ├── config.py                phrases, competitors, niches, subreddits, exclusions
+│   ├── http.py                  stdlib HTTP with retry + optional cache
+│   ├── model.py                 Candidate / Lead
+│   ├── textutil.py              HTML strip, canonical URL, token similarity
+│   ├── filters.py               intent + spam/promo/job gates (precision core)
+│   ├── scoring.py               score, competitors, niche, commercial signals
+│   ├── dedupe.py                cross-post collapsing
+│   ├── pipeline.py              fetch → filter → score → dedupe → rank
+│   ├── export.py                JSON/CSV/RSS/llms.txt/landing renderer
+│   ├── sources/                 hn.py · reddit.py · stackexchange.py · lobsters.py
+│   └── templates/landing.html   landing page template (no JS build step)
+├── data/latest_leads.json       full feed + stats + per-source status
+├── data/latest_leads.csv        Excel/Sheets friendly
+├── data/qa_report.md            manual precision review of the first run
+├── docs/                        GitHub Pages: landing, sample.json, feed.xml, llms.txt,
+│                                schema.json, legal.html
+├── apify_actor/                 ready-to-upload Actor (.actor/, src/, Dockerfile, README)
+├── scripts/build_actor.py       vendor core into the Actor + --check drift test
+├── scripts/check_health.py      publish guard (freshness, schema, sample/RSS agreement)
+├── tests/                       49 tests: filters, scoring, dedupe, export, pipeline, actor
+└── .github/workflows/daily-intent-feed.yml
+```
+
+## 4. Sources: what was tested and what was adopted
+
+Every endpoint was probed live from this environment on 2026-12-06 before being used.
+
+| Source | Endpoint | Result | Decision |
+| --- | --- | --- | --- |
+| Hacker News | `hn.algolia.com/api/v1/search_by_date` | HTTP 200, keyless | **adopted** (stories, Ask HN, comments) |
+| Reddit | `arctic-shift.photon-reddit.com/api/posts/search` | HTTP 200, keyless mirror | **adopted** (48 subreddits) |
+| Reddit (native) | `reddit.com/...json`, `api.reddit.com`, `*.rss` | HTTP 403 "Blocked" / 429 | rejected — datacenter traffic blocked |
+| Reddit (pullpush) | `api.pullpush.io` | HTTP 403 | rejected |
+| Lobsters | `lobste.rs/newest.json`, `hottest.json` | HTTP 200 | **adopted** (devtools stories) |
+| Stack Exchange | `api.stackexchange.com/2.3/search/advanced` | HTTP 200 but newest indexed question = 2025-10 → **0 in-window items** | implemented, **opt-in only** |
+| GitHub Search | `api.github.com/search/issues` | HTTP 200, 430 recent "alternative to" hits, but PRs/bug reports ("Blur as an alternative to pixelation") | rejected — precision too low for a paid feed |
+| X / Twitter | `x.com`, `api.twitter.com` | login wall, no public read | rejected — never scrape behind a login |
+| Product Hunt / StackShare / IndieHackers | HTML/RSS | launch feeds = self-promo, 429 on StackShare | rejected |
+
+Per-source status, candidate counts and errors are recorded every run in `data/latest_leads.json → sources[]`.
+
+## 5. Output schema
+
+`docs/schema.json` is the machine-readable version. One lead:
+
+```json
+{
+  "id": "9f3c1a7b2e40",
+  "intent_score": 82,
+  "title": "What Payment Gateway Are You Using? I'm Desperate for Alternatives",
+  "url": "https://www.reddit.com/r/SaaS/comments/...",
+  "source": "reddit",
+  "source_label": "Reddit",
+  "channel": "SaaS",
+  "author": "…",
+  "created_at": "2026-12-06T…Z",
+  "age_hours": 14.9,
+  "niche": "saas-ops",
+  "niche_label": "SaaS & Business Ops",
+  "competitors": ["Stripe", "Paddle"],
+  "intent_phrases": ["desperate for alternatives", "anyone recommend"],
+  "budget_signal": null,
+  "team_size_signal": null,
+  "urgency_signal": null,
+  "points": 12,
+  "comments": 9,
+  "excerpt": "I'm a solo founder running an AI image and video generation SaaS…",
+  "collected_at": "2026-12-06T07:18:17Z"
+}
+```
+
+`data/latest_leads.json` wraps these in `{brand, version, generated_at, window_days, min_score, sources[], stats, leads[]}` where `stats` carries raw candidate counts, every rejection reason, niche/source distribution and score min/median/max — that is the audit trail for "did today's run actually work".
+
+## 6. Daily automation
+
+`.github/workflows/daily-intent-feed.yml`:
+
+- **21:10 UTC daily** (06:10 KST) → 3-day window, ~15-30 fresh leads
+- **21:15 UTC Sunday** → 7-day full sweep
+- `workflow_dispatch` with a `days` input
+- runs `pytest` → `collector.py` → `check_health.py` → `build_actor.py --check` → commit `data/` + `docs/` → push with 5 retries (GitHub 502s are common) → job summary with the top 5 leads
+- no secrets, no servers, GitHub-hosted minutes only
+
+### One-time setup (needs you)
+
+1. Create an empty **public** repo `b2b-intent-feed` under `@LOV2HJ`.
+2. `git remote add origin … && git push -u origin main`.
+3. `Settings → Pages → Source: Deploy from a branch → Branch: main / docs`.
+4. `Settings → Secrets and variables → Actions → Variables`: add `INTENTWIRE_BUY_URL` (Apify listing URL) once the Actor is published.
+5. `Actions → daily-intent-feed → Run workflow` for the first green run.
+
+## 7. Renting it out
+
+| Channel | What to do | Revenue |
+| --- | --- | --- |
+| **GitHub Pages sample** | free 10 leads + RSS + llms.txt → funnel | 0 |
+| **Apify Actor** | upload `apify_actor/` (`apify push` or the console "Source code → Upload"), set rental `$29/month` or pay-per-result `$0.30/lead` | primary |
+| **Direct subscription** | point `INTENTWIRE_BUY_URL` at the Apify listing; buyers self-serve | `$19-29/mo` |
+
+The Actor ships `.actor/actor.json` (dataset views), `.actor/input_schema.json` (days, minScore, niches, sources, maxItems, maxAgeHours), `Dockerfile` (`apify/actor-python:3.12`) and a Store-ready `README.md`. The collector core is stdlib-only, so the Actor has exactly one dependency (`apify`).
+
+## 8. Quality & limits
+
+- First-run manual review (all 29 published leads): **20 clearly relevant (69%)**, 6 borderline (21%), 3 false positives (10%), **0 spam** — see `data/qa_report.md`.
+- A paid feed at this precision is honest for "people raising their hand", but it is **not** a verified purchase order. Landing page and Actor README both say so.
+- Volume is source-bound: ~29 leads/week at min_score 50 today; raising recall (more subreddits, more query phrases) trades precision. `--diagnose` prints the exact rejection funnel so tuning is measurable.
+- Stack Exchange yields nothing in-window right now; GitHub/X are deliberately excluded for quality/privacy reasons.
+
+## 9. Privacy
+
+Only public fields are stored (post text, URL, public handle, timestamps, counts). No emails, phone numbers, DMs or location. Removed/deleted source posts drop out on the next run. Removal requests are honoured within one cycle (`docs/legal.html`).
