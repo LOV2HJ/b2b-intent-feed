@@ -2,7 +2,7 @@
 
 A zero-cost, near-zero-touch pipeline that turns **public** posts on Hacker News, Reddit and Lobsters into a **daily ranked feed of B2B buying-intent leads** — scored 0-100, de-spammed, and tagged into four niches — published as a free 10-lead sample on GitHub Pages and rentable as an Apify Actor.
 
-> Built 2026-12-06. First live run: **29 published leads from 5,235 scanned posts** (7-day window), average intent score 60.4, 0 spam items. Precision spot check in [`data/qa_report.md`](data/qa_report.md).
+> Built 2026-12-06. First live run: **29 published leads from 5,235 scanned posts** (7-day window), average intent score 60.4, 0 spam items. The daily 3-day window produced 12 leads the same day. Precision spot check in [`data/qa_report.md`](data/qa_report.md).
 
 ---
 
