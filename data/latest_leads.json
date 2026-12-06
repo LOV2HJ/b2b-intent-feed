@@ -1,70 +1,70 @@
 {
   "brand": "IntentWire",
   "version": "1.0.0",
-  "generated_at": "2026-12-06T07:18:17Z",
-  "window_days": 7,
+  "generated_at": "2026-12-06T09:45:05Z",
+  "window_days": 3,
   "min_score": 50,
   "sources": [
     {
       "id": "hn",
       "label": "Hacker News",
-      "candidates": 399,
-      "seconds": 8.2,
+      "candidates": 184,
+      "seconds": 11.4,
       "status": "ok",
       "errors": []
     },
     {
       "id": "reddit",
       "label": "Reddit",
-      "candidates": 4802,
-      "seconds": 210.9,
+      "candidates": 2816,
+      "seconds": 202.5,
       "status": "ok",
       "errors": []
     },
     {
       "id": "lobsters",
       "label": "Lobsters",
-      "candidates": 34,
-      "seconds": 0.0,
+      "candidates": 33,
+      "seconds": 0.5,
       "status": "ok",
       "errors": []
     }
   ],
   "stats": {
-    "raw_candidates": 5235,
-    "intent_candidates": 29,
-    "leads": 29,
-    "below_threshold": 11,
+    "raw_candidates": 3033,
+    "intent_candidates": 13,
+    "leads": 13,
+    "below_threshold": 3,
     "duplicates_removed": 0,
     "rejected": {
-      "no_intent": 4020,
-      "self_promo": 427,
-      "removed": 225,
-      "job_post": 218,
-      "comment_digression": 94,
-      "not_an_ask": 57,
-      "no_software_context": 49,
-      "content_marketing": 36,
-      "weak_context": 33,
-      "no_context": 15,
-      "link_farm": 11,
-      "spam": 7,
-      "too_thin": 3
+      "no_intent": 2299,
+      "self_promo": 274,
+      "removed": 173,
+      "job_post": 112,
+      "comment_digression": 41,
+      "not_an_ask": 40,
+      "no_software_context": 30,
+      "weak_context": 14,
+      "content_marketing": 14,
+      "no_context": 7,
+      "spam": 6,
+      "link_farm": 6,
+      "too_thin": 1
     },
     "by_niche": {
-      "ai-automation": 4,
-      "devtools-infra": 3,
-      "sales-marketing-crm": 9,
-      "saas-ops": 13
+      "ai-automation": 1,
+      "devtools-infra": 1,
+      "sales-marketing-crm": 7,
+      "saas-ops": 4
     },
     "by_source": {
-      "reddit": 27,
-      "hn": 2
+      "reddit": 12,
+      "hn": 1
     },
-    "score_min": 50,
-    "score_median": 61,
+    "score_min": 52,
+    "score_median": 63,
     "score_max": 82,
-    "avg_score": 60.4
+    "avg_score": 62.3
   },
   "leads": [
     {
@@ -77,7 +77,7 @@
       "channel": "SaaS",
       "author": "Safe-Owl-1236",
       "created_at": "2026-12-05T16:27:09Z",
-      "age_hours": 14.9,
+      "age_hours": 17.4,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
@@ -95,61 +95,7 @@
       "points": 2,
       "comments": 12,
       "excerpt": "I'm a solo founder running an AI image and video generation SaaS, with most of my customers coming from international markets.\n\nI've been struggling to find a reliable payment gateway for my business:",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "e7b0b8bd2139",
-      "intent_score": 69,
-      "title": "(I will not promote) What alternatives to Stripe are startups actually using?",
-      "url": "https://www.reddit.com/r/startups/comments/1yb8b4o/i_will_not_promote_what_alternatives_to_stripe/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "startups",
-      "author": "Thomas_Martin74",
-      "created_at": "2026-12-02T19:36:41Z",
-      "age_hours": 83.8,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [
-        "Stripe",
-        "Paddle"
-      ],
-      "intent_phrases": [
-        "alternatives to"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 1,
-      "excerpt": "I've been looking into payments and billing solutions for startups, and the same concerns seem to come up around  taxes, regional availability, account restrictions, and billing complexity.",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "d88964b21c45",
-      "intent_score": 69,
-      "title": "Alternative to MS Project?",
-      "url": "https://www.reddit.com/r/projectmanagement/comments/1y96kvf/alternative_to_ms_project/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "projectmanagement",
-      "author": "alltagsradler",
-      "created_at": "2026-11-30T12:09:16Z",
-      "age_hours": 139.2,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "alternative to",
-        "looking for a tool"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 10,
-      "comments": 29,
-      "excerpt": "I am looking for a tool for creating Gantt charts. Something slim would be great, no big enterprise solution. If possible something inexpensive or free, maybe OpenSource?\n\nOnline would also be an option if there is a way to export results. What tools do you use?",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "9a09df4e2de4",
@@ -161,7 +107,7 @@
       "channel": "automation",
       "author": "EmetInteractive",
       "created_at": "2026-12-03T10:02:26Z",
-      "age_hours": 69.3,
+      "age_hours": 71.8,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -178,7 +124,7 @@
       "points": 11,
       "comments": 18,
       "excerpt": "Building an email outreach system involves more than connecting a few inboxes and scheduling messages. You also have to think about how replies are handled, how follow-ups are organized, and what happens when deliverability starts becoming an issue.",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "c4c08b22a85c",
@@ -190,7 +136,7 @@
       "channel": "smallbusiness",
       "author": "Prize_Scientist_6720",
       "created_at": "2026-12-05T11:51:20Z",
-      "age_hours": 19.5,
+      "age_hours": 22.0,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -206,7 +152,7 @@
       "points": 0,
       "comments": 1,
       "excerpt": "Hi everyone! I'm researching how small online sellers manage things when they sell on more than one platform (for example Shopify + Etsy, Shopify + WooCommerce, or Shopify + eBay).",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "64b66778d6e5",
@@ -218,7 +164,7 @@
       "channel": "devops",
       "author": "Fun-Adhesiveness-362",
       "created_at": "2026-12-04T14:52:13Z",
-      "age_hours": 40.5,
+      "age_hours": 42.9,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [
@@ -234,59 +180,35 @@
       "points": 9,
       "comments": 19,
       "excerpt": "Hi everyone! We're reviewing hosting options for our products. What are you using for production apps that’s reliable and doesn't take much time to maintain?",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
-      "id": "4a0afb8156d3",
-      "intent_score": 65,
-      "title": "Advice buying local AI machine",
-      "url": "https://news.ycombinator.com/item?id=50708743",
-      "source": "hn",
-      "source_label": "Hacker News",
-      "channel": "story",
-      "author": "jay_kyburz",
-      "created_at": "2026-12-01T00:09:02Z",
-      "age_hours": 127.2,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "want to replace"
-      ],
-      "budget_signal": "price range",
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 13,
-      "comments": 15,
-      "excerpt": "Does anybody know of a community I can join and learn about local AI hardware? I'm considering spending 10 - 15k on a box that can run local models. I'd like to know what you can get in that price range.",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "4f4bb44931d3",
-      "intent_score": 63,
-      "title": "Which tools in your launch stack are worth paying for?",
-      "url": "https://www.reddit.com/r/SaaS/comments/1ycusne/which_tools_in_your_launch_stack_are_worth_paying/",
+      "id": "7ee6f3900bf8",
+      "intent_score": 64,
+      "title": "Any recommendations for a plugin to manage art class schedules and student fees?",
+      "url": "https://www.reddit.com/r/Wordpress/comments/1ydqfjj/any_recommendations_for_a_plugin_to_manage_art/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "SaaS",
-      "author": "Soggy_Ad6270",
-      "created_at": "2026-12-04T17:59:25Z",
-      "age_hours": 37.4,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "which tool",
-        "worth paying for",
-        "what do you use for"
+      "channel": "Wordpress",
+      "author": "Constant-Art-553",
+      "created_at": "2026-12-05T19:46:25Z",
+      "age_hours": 14.0,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "WordPress"
       ],
-      "budget_signal": "pay for",
+      "intent_phrases": [
+        "any recommendations",
+        "recommendations for"
+      ],
+      "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 3,
+      "points": 0,
       "comments": 3,
-      "excerpt": "Hi, Trying to understand how people handle this, not building or selling anything yet ... if you've launched a product or side project:  \nwhat do you use for signup forms or waitlists?..,how do you collect feature requests or feedback?and do you collect testimonials, and how?",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "excerpt": "Hey everyone,\n\nI run art classes with multiple batches and different schedules. I'm looking for a WordPress plugin that could make managing everything a bit easier.",
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "3c0883f5e249",
@@ -298,7 +220,7 @@
       "channel": "Wordpress",
       "author": "TallSatisfaction9982",
       "created_at": "2026-12-04T10:33:15Z",
-      "age_hours": 44.8,
+      "age_hours": 47.3,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -314,7 +236,7 @@
       "points": 7,
       "comments": 80,
       "excerpt": "I'm looking for advice from people who have dealt with serious WordPress compromises, especially incidents involving persistent backdoors and server-level access.\n\nI manage several WordPress websites hosted on an Ubuntu VPS running CloudPanel, with Cloudflare in front.",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "b8f1b6ecd4c2",
@@ -326,7 +248,7 @@
       "channel": "SEO",
       "author": "Shadowofasunderedsta",
       "created_at": "2026-12-03T19:11:25Z",
-      "age_hours": 60.2,
+      "age_hours": 62.6,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -344,121 +266,7 @@
       "points": 6,
       "comments": 26,
       "excerpt": "Evening fellas, \n\nI'm looking to speed up my reporting using ChatGPT or one of the other LLMs. However, I'm having trouble finding a trustworthy connector for my company's GSC and GA4 data.",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "74fdd90cb0a7",
-      "intent_score": 63,
-      "title": "Which low code AI app builder is worth learning for B2B applications?",
-      "url": "https://www.reddit.com/r/lowcode/comments/1yaaivo/which_low_code_ai_app_builder_is_worth_learning/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "lowcode",
-      "author": "Ella_Matthews49",
-      "created_at": "2026-12-01T18:10:18Z",
-      "age_hours": 109.2,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
-      "competitors": [
-        "Cursor",
-        "Replit",
-        "Lovable"
-      ],
-      "intent_phrases": [
-        "which platform"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 11,
-      "excerpt": "My goal is to build functional B2B apps within the next few months and i'd rather focus on learning one platform properly.\n\nI've been looking into Lovable, Replit, Cursor, and Superblocks, particularly for building internal tools and business applications.",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "8e9bbd00dc29",
-      "intent_score": 62,
-      "title": "Small business owner, zero coding experience – which website builder gives the best-looking results?",
-      "url": "https://www.reddit.com/r/nocode/comments/1ybjdl3/small_business_owner_zero_coding_experience_which/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "nocode",
-      "author": "Nice-Maybe-2162",
-      "created_at": "2026-12-03T03:23:39Z",
-      "age_hours": 76.0,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
-      "competitors": [
-        "Claude",
-        "Wix"
-      ],
-      "intent_phrases": [
-        "which platform"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 2,
-      "comments": 43,
-      "excerpt": "Hi everyone! I want to build a website for my small business. I have no web design experience and I don't want to learn code – I'm looking for something easy, but with a result that looks professional.\n\nWhat I need:\n\n* Mobile-friendly\n* Free or cheap (under $\\[X\\]/month)",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "db61888c6bc2",
-      "intent_score": 62,
-      "title": "Free and opensource Notion alternative?",
-      "url": "https://www.reddit.com/r/Notion/comments/1yayweh/free_and_opensource_notion_alternative/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "Notion",
-      "author": "Diogoepronto",
-      "created_at": "2026-12-02T13:43:26Z",
-      "age_hours": 89.6,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [
-        "Notion"
-      ],
-      "intent_phrases": [
-        "alternative to"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 22,
-      "comments": 40,
-      "excerpt": "[https://www.betelgeuse.pro/](https://www.betelgeuse.pro/)\n\n  \nI just stumbled upon this app that seems to be basically Notion but free. Has anyone tried it?\n\n  \nAlso, is there any other FOSS alternative to Notion?",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "102f3e387fa9",
-      "intent_score": 62,
-      "title": "Best beginner-friendly agent readiness checker?",
-      "url": "https://www.reddit.com/r/lowcode/comments/1yamf2b/best_beginnerfriendly_agent_readiness_checker/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "lowcode",
-      "author": "dana-nolan9",
-      "created_at": "2026-12-02T02:18:14Z",
-      "age_hours": 101.1,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "GitHub",
-        "Vercel",
-        "Webflow",
-        "Shopify"
-      ],
-      "intent_phrases": [
-        "what would you recommend"
-      ],
-      "budget_signal": "budget",
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 0,
-      "excerpt": "What would you recommend for a small web team that’s never used an agent readiness tool? They still check everything by hand in a spreadsheet, so a simple interface would be ideal.",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "ddb9277fcd7a",
@@ -470,7 +278,7 @@
       "channel": "ecommerce",
       "author": "Sudden_Brush_3820",
       "created_at": "2026-12-03T13:42:39Z",
-      "age_hours": 65.7,
+      "age_hours": 68.1,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -486,7 +294,7 @@
       "points": 19,
       "comments": 59,
       "excerpt": "We're an e-commerce brand selling sauna products. We started selling on shopify about a year ago, and total sales over the last 365 days were 175k. A couple of months ago we made some major changes to our shop, and sales started to increase.",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "18c8552284bd",
@@ -498,7 +306,7 @@
       "channel": "ecommerce",
       "author": "Accomplice_Lynx",
       "created_at": "2026-12-04T12:28:41Z",
-      "age_hours": 42.9,
+      "age_hours": 45.3,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
@@ -511,7 +319,7 @@
       "points": 12,
       "comments": 37,
       "excerpt": "Ive been seeing AI SEO pushed hard in small biz facebook groups and kt sounds like the usual marketing grift dressed up for people who dont know better. 3 self proclaimed AI SEO specialists reached out this month and their pitches were all the same.",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "c80056869176",
@@ -523,7 +331,7 @@
       "channel": "story",
       "author": "jaredwiener",
       "created_at": "2026-12-03T20:34:03Z",
-      "age_hours": 58.8,
+      "age_hours": 61.2,
       "niche": "ai-automation",
       "niche_label": "AI & Automation",
       "competitors": [
@@ -540,91 +348,11 @@
       "points": 12,
       "comments": 20,
       "excerpt": "I've been a happy Cursor user for a while now, though I find the Grok models that it keeps pushing on me to be less helpful. Now that it is rebranded as Grok Build, I suspect things won't get better, and am looking for an alternative.",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "4d6374c55997",
-      "intent_score": 59,
-      "title": "What do you use for internal documentation?",
-      "url": "https://www.reddit.com/r/ProductManagement/comments/1ybbm0p/what_do_you_use_for_internal_documentation/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "ProductManagement",
-      "author": "cheddar_the_human",
-      "created_at": "2026-12-02T21:43:30Z",
-      "age_hours": 81.6,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "what do you use for"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 12,
-      "comments": 29,
-      "excerpt": "I recently joined a mid-sized company and am trying to figure out how to approach internal documentation.  \nThere's a lot of legacy information scattered around, random Visio diagrams, and bits and pieces of documentation with no real structure.",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "170d259aef7e",
-      "intent_score": 58,
-      "title": "What are the best tool for source control in hubspot",
-      "url": "https://www.reddit.com/r/hubspot/comments/1yanli7/what_are_the_best_tool_for_source_control_in/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "hubspot",
-      "author": "delcious_biscuit",
-      "created_at": "2026-12-02T03:14:00Z",
-      "age_hours": 100.1,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "HubSpot",
-        "Salesforce"
-      ],
-      "intent_phrases": [
-        "best tool for"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 3,
-      "comments": 5,
-      "excerpt": "HubSpot CLI cannot take a full snapshot or \"image\" of an entire HubSpot portal. Unlike Salesforce—where sf project retrieve can pull almost your entire org configuration (workflows, fields, page layouts, permissions) down as XML metadata—HubSpot does not expose most of its declar…",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "590322b72382",
-      "intent_score": 57,
-      "title": "PhantomBuster is great for one-off scrapes. What are you using for ongoing LinkedIn campaigns?",
-      "url": "https://www.reddit.com/r/automation/comments/1y8qwi5/phantombuster_is_great_for_oneoff_scrapes_what/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "automation",
-      "author": "LighthouseBro",
-      "created_at": "2026-11-29T22:06:51Z",
-      "age_hours": 153.3,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "Outreach"
-      ],
-      "intent_phrases": [
-        "what are you using for"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 1,
-      "excerpt": "I like PhantomBuster a lot for the quick jobs. Grab people who commented on a post, export a search, done. It covers other networks too, which is handy.\n\nIt gets awkward once the outreach is ongoing.",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "3e37ca6a6e56",
-      "intent_score": 56,
+      "intent_score": 54,
       "title": "Plugin developers: have paid social ads ever moved your WordPress.org installs or Pro sales?",
       "url": "https://www.reddit.com/r/Wordpress/comments/1ydc1pm/plugin_developers_have_paid_social_ads_ever_moved/",
       "source": "reddit",
@@ -632,7 +360,7 @@
       "channel": "Wordpress",
       "author": "Rob_Art",
       "created_at": "2026-12-05T07:39:25Z",
-      "age_hours": 23.7,
+      "age_hours": 26.2,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -647,34 +375,7 @@
       "points": 1,
       "comments": 12,
       "excerpt": "I maintain a handful of free plugins on [WordPress.org](http://WordPress.org), a few with paid Pro versions. Growth so far has come from the plugin directory itself, plus slowly building search traffic from a blog.",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "3c1021f34df9",
-      "intent_score": 56,
-      "title": "Recommendations for a third party security review of our AWS org?",
-      "url": "https://www.reddit.com/r/aws/comments/1y98930/recommendations_for_a_third_party_security_review/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "aws",
-      "author": "georgeyj",
-      "created_at": "2026-11-30T13:35:06Z",
-      "age_hours": 137.8,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "AWS"
-      ],
-      "intent_phrases": [
-        "recommendations for"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 6,
-      "comments": 11,
-      "excerpt": "We've grown to about 30 AWS accounts under Organizations and nobody has looked at the whole thing with fresh eyes since we set up Control Tower 2 years ago. SCPs, Identity Center, cross account roles, the usual sprawl.",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "60112a57a951",
@@ -686,7 +387,7 @@
       "channel": "humanresources",
       "author": "Cholesterolicious",
       "created_at": "2026-12-03T12:24:23Z",
-      "age_hours": 67.0,
+      "age_hours": 69.4,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
@@ -699,34 +400,7 @@
       "points": 3,
       "comments": 8,
       "excerpt": "Hello! I'm HR of one at a 90 person company. Every hire is me copying the offer template, filling it in, chasing the signature, then emailing IT and payroll separately. Not really ready for a big HRIS yet...",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "8841e79c794d",
-      "intent_score": 54,
-      "title": "Most mature open-source eCommerce system with a ready starter template?",
-      "url": "https://www.reddit.com/r/ecommerce/comments/1y9w3a0/most_mature_opensource_ecommerce_system_with_a/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "ecommerce",
-      "author": "artensonart98",
-      "created_at": "2026-12-01T06:30:57Z",
-      "age_hours": 120.9,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "Cloudflare"
-      ],
-      "intent_phrases": [
-        "what would you recommend"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 14,
-      "excerpt": "I'm looking for a battle-tested, open-source eCommerce backend that handles commerce and payment edge cases reliably, including successful, failed and pending payments, webhooks, reconciliation, background jobs, retries, order lifecycle, etc.",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     },
     {
       "id": "348da8c2fa37",
@@ -738,7 +412,7 @@
       "channel": "humanresources",
       "author": "MinimalistMama24",
       "created_at": "2026-12-04T13:19:30Z",
-      "age_hours": 42.0,
+      "age_hours": 44.5,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
@@ -751,108 +425,7 @@
       "points": 7,
       "comments": 26,
       "excerpt": "My leadership is interested in using a gift platform, where we allot employees a dollar amount and the employees can select their own items. I’ve looked at a few but all have mixed reviews. \n\nDoes anyone have recommendations for a platform like this? \n\nBased in the US.",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "44d4e88e9b66",
-      "intent_score": 52,
-      "title": "What are the best browser extensions that let you temporarily highlight on a page and it goes after right after you refresh the page, like as alternative to Everyway Read&Write but cheaper? I don't need text to speech or other features, I have seperate extentions for that already.",
-      "url": "https://www.reddit.com/r/productivity/comments/1yb7es7/what_are_the_best_browser_extensions_that_let_you/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "productivity",
-      "author": "monomeric-propelled9",
-      "created_at": "2026-12-02T19:02:43Z",
-      "age_hours": 84.3,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "alternative to"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 0,
-      "excerpt": "",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "6f3fc19b12fb",
-      "intent_score": 51,
-      "title": "2026 is almost over. Which automation tools actually paid off for you as an entrepreneur?",
-      "url": "https://www.reddit.com/r/Entrepreneur/comments/1y9y1gp/2026_is_almost_over_which_automation_tools/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "Entrepreneur",
-      "author": "dewharmony03",
-      "created_at": "2026-12-01T08:28:43Z",
-      "age_hours": 118.9,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
-      "competitors": [],
-      "intent_phrases": [
-        "which tool"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 100,
-      "comments": 109,
-      "excerpt": "I have been going back over this year and trying to work out which tools actually earned their spot. I signed up for a lot of automation stuff in 2026. Some of it saved me real hours every week.",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "211796985aa4",
-      "intent_score": 51,
-      "title": "Any suggestions for notes app?",
-      "url": "https://www.reddit.com/r/productivity/comments/1y96cre/any_suggestions_for_notes_app/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "productivity",
-      "author": "theofficialkamara",
-      "created_at": "2026-11-30T11:58:28Z",
-      "age_hours": 139.4,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "suggestions for",
-        "any suggestions"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 18,
-      "excerpt": "So I’ve been using a note taking app from the App Store but I need something better what is everyone else using?",
-      "collected_at": "2026-12-06T07:18:17Z"
-    },
-    {
-      "id": "9364e8aab0fe",
-      "intent_score": 50,
-      "title": "What are people actually using to run projects day to day?",
-      "url": "https://www.reddit.com/r/projectmanagement/comments/1y97aey/what_are_people_actually_using_to_run_projects/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "projectmanagement",
-      "author": "Loud-Donkey8569",
-      "created_at": "2026-11-30T12:48:28Z",
-      "age_hours": 138.6,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "which tool"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 30,
-      "comments": 49,
-      "excerpt": "I'm not sure if others have noticed this, but every time I try to research project management tools I end up buried under comparison articles, sponsored \"top 10\" lists and Reddit threads where half the replies are clearly from people who work for the company they're recommending.…",
-      "collected_at": "2026-12-06T07:18:17Z"
+      "collected_at": "2026-12-06T09:45:05Z"
     }
   ]
 }
