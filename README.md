@@ -134,17 +134,15 @@ Per-source status, candidate counts and errors are recorded every run in `data/l
 - runs `pytest` → `collector.py` → `check_health.py` → `build_actor.py --check` → commit `data/` + `docs/` → push with 5 retries (GitHub 502s are common) → job summary with the top 5 leads
 - no secrets, no servers, GitHub-hosted minutes only
 
-### One-time setup (needs you)
+### Setup status (2026-12-06)
 
-1. Create an empty **public** repo `b2b-intent-feed` under `@LOV2HJ`. — done
-2. `git remote add origin … && git push -u origin main`. — done
-3. `Settings → Pages → Source: Deploy from a branch → Branch: main / docs`. — **pending**
-4. Install the workflow: open [`ci/daily-intent-feed.yml`](ci/daily-intent-feed.yml) → `Raw` → copy, then
-   `Add file → Create new file` → name it `.github/workflows/daily-intent-feed.yml` → paste → commit.
-   (The Pickle GitHub App used for the push has `contents: write` but no `workflows` permission, so GitHub
-   refuses to let it create the workflow file itself.)
-5. `Settings → Secrets and variables → Actions → Variables`: add `INTENTWIRE_BUY_URL` (Apify listing URL) once the Actor is published.
-6. `Actions → daily-intent-feed → Run workflow` for the first green run.
+1. Public repo `b2b-intent-feed` under `@LOV2HJ`. — **done**
+2. `git remote add origin … && git push -u origin main`. — **done**
+3. `Settings → Pages → Source: Deploy from a branch → Branch: main / docs`. — **done** → https://lov2hj.github.io/b2b-intent-feed/
+4. Workflow `.github/workflows/daily-intent-feed.yml` installed (same file as `ci/`). — **done**
+5. Repository variables (`Settings → Secrets and variables → Actions → Variables`):
+   `INTENTWIRE_BUY_URL` and `INTENTWIRE_APIFY_URL` = `https://apify.com/jinsu84/b2b-intent-feed`. — **done**
+6. `Actions → daily-intent-feed → Run workflow`. — **done** (run #2 green, 4m17s; `docs/index.html` now points all CTAs at the listing)
 
 `ci/daily-intent-feed.yml` is the same file as the installed workflow; keep them in sync (or delete `ci/` once installed).
 
@@ -153,10 +151,16 @@ Per-source status, candidate counts and errors are recorded every run in `data/l
 | Channel | What to do | Revenue |
 | --- | --- | --- |
 | **GitHub Pages sample** | free 10 leads + RSS + llms.txt → funnel | 0 |
-| **Apify Actor** | upload `apify_actor/` (`apify push` or the console "Source code → Upload"), set rental `$29/month` or pay-per-result `$0.30/lead` | primary |
+| **Apify Actor** | **live: <https://apify.com/jinsu84/b2b-intent-feed>** — source is the `apify_actor/` folder of this repo, linked as the Actor's Git source (branch `main`, folder `apify_actor`); publishing a commit = click **Build** in the console | primary |
 | **Direct subscription** | point `INTENTWIRE_BUY_URL` at the Apify listing; buyers self-serve | `$19-29/mo` |
 
-The Actor ships `.actor/actor.json` (dataset views), `.actor/input_schema.json` (days, minScore, niches, sources, maxItems, maxAgeHours), `Dockerfile` (`apify/actor-python:3.12`) and a Store-ready `README.md`. The collector core is stdlib-only, so the Actor has exactly one dependency (`apify`).
+The Actor ships `.actor/actor.json` (dataset views, default run options), `.actor/input_schema.json` (days, minScore, niches, sources, maxItems, maxAgeHours), `.actor/output_schema.json` (required by the Store: `leads` + `stats`), `Dockerfile` (`apify/actor-python:3.12`) and a Store-ready `README.md`. The collector core is stdlib-only, so the Actor has exactly one dependency (`apify>=4.3`, which brings crawlee 1.x).
+
+### Actor runtime notes
+
+- Sources are fetched **in parallel** (`config.MAX_FETCH_WORKERS = 4`), so a slow host cannot starve the others.
+- A **shared time budget** caps collection: `INTENTWIRE_BUDGET_SECONDS` (default `config.BUDGET_SECONDS = 600`), or, on the Apify platform, the remaining run timeout minus 45 s — whichever is smaller. When the budget runs out the Actor stops fetching and still pushes what it has, so a run never ends with an empty dataset.
+- A 3-day window on the Apify platform takes ~4 min and costs ~$0.014 of platform usage (1 GB memory).
 
 ## 8. Quality & limits
 
