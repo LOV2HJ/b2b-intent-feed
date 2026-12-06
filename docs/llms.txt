@@ -10,7 +10,7 @@
 
 ## Full feed
 - [Subscribe](https://apify.com/jinsu84/b2b-intent-feed): full ranked set, CSV + JSON + RSS, $19/month
-- [Apify Actor](https://apify.com/store?search=intent): run on demand with your own schedule and webhook, $29/month
+- [Apify Actor](https://apify.com/jinsu84/b2b-intent-feed): run on demand with your own schedule and webhook, $29/month
 
 ## Fields per lead
 id, intent_score (0-100), title, url, source, source_label, channel, author, created_at, age_hours,
