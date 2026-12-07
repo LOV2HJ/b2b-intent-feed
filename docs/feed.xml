@@ -3,89 +3,71 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 12 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 10 leads.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 10:21:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:28:48 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[82] What Payment Gateway Are You Using? I'm Desperate for Alternatives</title>
+      <title>[81] What Payment Gateway Are You Using? I'm Desperate for Alternatives</title>
       <link>https://www.reddit.com/r/SaaS/comments/1ydlsaj/what_payment_gateway_are_you_using_im_desperate/</link>
       <guid isPermaLink="false">6cb6193e7ac7</guid>
       <pubDate>Sat, 05 Dec 2026 16:27:09 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 82/100 · SaaS &amp; Business Ops · competitors: Stripe, Paddle · 18.0h old. I'm a solo founder running an AI image and video generation SaaS, with most of my customers coming from international markets.
+      <description>Intent score 81/100 · SaaS &amp; Business Ops · competitors: Stripe, Paddle · 34.1h old. I'm a solo founder running an AI image and video generation SaaS, with most of my customers coming from international markets.
 
 I've been struggling to find a reliable payment gateway for my business:</description>
     </item>
     <item>
-      <title>[66] Sellers on more than one platform: how do you keep stock and profit in sync?</title>
+      <title>[64] Sellers on more than one platform: how do you keep stock and profit in sync?</title>
       <link>https://www.reddit.com/r/smallbusiness/comments/1ydg0uy/sellers_on_more_than_one_platform_how_do_you_keep/</link>
       <guid isPermaLink="false">c4c08b22a85c</guid>
       <pubDate>Sat, 05 Dec 2026 11:51:20 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 66/100 · Sales, Marketing &amp; CRM · competitors: Shopify, WooCommerce · 22.6h old. Hi everyone! I'm researching how small online sellers manage things when they sell on more than one platform (for example Shopify + Etsy, Shopify + WooCommerce, or Shopify + eBay).</description>
+      <description>Intent score 64/100 · Sales, Marketing &amp; CRM · competitors: Shopify, WooCommerce · 38.7h old. Hi everyone! I'm researching how small online sellers manage things when they sell on more than one platform (for example Shopify + Etsy, Shopify + WooCommerce, or Shopify + eBay).</description>
     </item>
     <item>
-      <title>[65] Small teams: what hosting setup would you choose going into 2027?</title>
-      <link>https://www.reddit.com/r/devops/comments/1ycq2xw/small_teams_what_hosting_setup_would_you_choose/</link>
-      <guid isPermaLink="false">64b66778d6e5</guid>
-      <pubDate>Fri, 04 Dec 2026 14:52:13 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 65/100 · DevTools &amp; Infrastructure · competitors: Docker, Kubernetes · 43.5h old. Hi everyone! We're reviewing hosting options for our products. What are you using for production apps that’s reliable and doesn't take much time to maintain?</description>
-    </item>
-    <item>
-      <title>[64] Any recommendations for a plugin to manage art class schedules and student fees?</title>
+      <title>[63] Any recommendations for a plugin to manage art class schedules and student fees?</title>
       <link>https://www.reddit.com/r/Wordpress/comments/1ydqfjj/any_recommendations_for_a_plugin_to_manage_art/</link>
       <guid isPermaLink="false">7ee6f3900bf8</guid>
       <pubDate>Sat, 05 Dec 2026 19:46:25 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 64/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 14.6h old. Hey everyone,
+      <description>Intent score 63/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 30.8h old. Hey everyone,
 
 I run art classes with multiple batches and different schedules. I'm looking for a WordPress plugin that could make managing everything a bit easier.</description>
     </item>
     <item>
-      <title>[63] My WordPress sites were compromised with multiple backdoors and remote command execution — would you rebuild the VPS or move away from WordPress</title>
+      <title>[63] Small teams: what hosting setup would you choose going into 2027?</title>
+      <link>https://www.reddit.com/r/devops/comments/1ycq2xw/small_teams_what_hosting_setup_would_you_choose/</link>
+      <guid isPermaLink="false">64b66778d6e5</guid>
+      <pubDate>Fri, 04 Dec 2026 14:52:13 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 63/100 · DevTools &amp; Infrastructure · competitors: Docker, Kubernetes · 59.7h old. Hi everyone! We're reviewing hosting options for our products. What are you using for production apps that’s reliable and doesn't take much time to maintain?</description>
+    </item>
+    <item>
+      <title>[61] My WordPress sites were compromised with multiple backdoors and remote command execution — would you rebuild the VPS or move away from WordPress</title>
       <link>https://www.reddit.com/r/Wordpress/comments/1ycl0kx/my_wordpress_sites_were_compromised_with_multiple/</link>
       <guid isPermaLink="false">3c0883f5e249</guid>
       <pubDate>Fri, 04 Dec 2026 10:33:15 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 63/100 · Sales, Marketing &amp; CRM · competitors: Cloudflare, WordPress · 47.9h old. I'm looking for advice from people who have dealt with serious WordPress compromises, especially incidents involving persistent backdoors and server-level access.
+      <description>Intent score 61/100 · Sales, Marketing &amp; CRM · competitors: Cloudflare, WordPress · 64.0h old. I'm looking for advice from people who have dealt with serious WordPress compromises, especially incidents involving persistent backdoors and server-level access.
 
 I manage several WordPress websites hosted on an Ubuntu VPS running CloudPanel, with Cloudflare in front.</description>
     </item>
     <item>
-      <title>[63] GA4/GSC Connector for LLMs?</title>
-      <link>https://www.reddit.com/r/SEO/comments/1yc2kwl/ga4gsc_connector_for_llms/</link>
-      <guid isPermaLink="false">b8f1b6ecd4c2</guid>
-      <pubDate>Thu, 03 Dec 2026 19:11:25 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 63/100 · Sales, Marketing &amp; CRM · competitors: ChatGPT, Semrush · 63.2h old. Evening fellas, 
-
-I'm looking to speed up my reporting using ChatGPT or one of the other LLMs. However, I'm having trouble finding a trustworthy connector for my company's GSC and GA4 data.</description>
+      <title>[57] Rambling thoughts on LLM consistency and harness inflexibility</title>
+      <link>https://news.ycombinator.com/item?id=50785957</link>
+      <guid isPermaLink="false">530d0b3bfaa2</guid>
+      <pubDate>Sun, 06 Dec 2026 18:03:13 +0000</pubDate>
+      <category>AI &amp; Automation</category>
+      <description>Intent score 57/100 · AI &amp; Automation · competitors: none · 8.5h old. ive been thinking about llm's struggle to stay consistent and follow nuanced instructions over time due to swiss cheese memory degradation over sequences of steps / prompts... the solution in my mind is harness-driven... which i think is a mainstream thought at this point...</description>
     </item>
     <item>
-      <title>[61] Any ideas on how to increase our sales and get more traffic?</title>
-      <link>https://www.reddit.com/r/ecommerce/comments/1ybue7j/any_ideas_on_how_to_increase_our_sales_and_get/</link>
-      <guid isPermaLink="false">ddb9277fcd7a</guid>
-      <pubDate>Thu, 03 Dec 2026 13:42:39 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 61/100 · Sales, Marketing &amp; CRM · competitors: ChatGPT, Shopify · 68.7h old. We're an e-commerce brand selling sauna products. We started selling on shopify about a year ago, and total sales over the last 365 days were 175k. A couple of months ago we made some major changes to our shop, and sales started to increase.</description>
-    </item>
-    <item>
-      <title>[59] Is AI SEO worth paying for if you run a small shop?</title>
+      <title>[57] Is AI SEO worth paying for if you run a small shop?</title>
       <link>https://www.reddit.com/r/ecommerce/comments/1ycmyd2/is_ai_seo_worth_paying_for_if_you_run_a_small_shop/</link>
       <guid isPermaLink="false">18c8552284bd</guid>
       <pubDate>Fri, 04 Dec 2026 12:28:41 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 59/100 · SaaS &amp; Business Ops · competitors: none · 45.9h old. Ive been seeing AI SEO pushed hard in small biz facebook groups and kt sounds like the usual marketing grift dressed up for people who dont know better. 3 self proclaimed AI SEO specialists reached out this month and their pitches were all the same.</description>
-    </item>
-    <item>
-      <title>[59] Ask HN: What are you using for an IDE these days?</title>
-      <link>https://news.ycombinator.com/item?id=50752017</link>
-      <guid isPermaLink="false">c80056869176</guid>
-      <pubDate>Thu, 03 Dec 2026 20:34:03 +0000</pubDate>
-      <category>AI &amp; Automation</category>
-      <description>Intent score 59/100 · AI &amp; Automation · competitors: Cursor · 61.8h old. I've been a happy Cursor user for a while now, though I find the Grok models that it keeps pushing on me to be less helpful. Now that it is rebranded as Grok Build, I suspect things won't get better, and am looking for an alternative.</description>
+      <description>Intent score 57/100 · SaaS &amp; Business Ops · competitors: none · 62.1h old. Ive been seeing AI SEO pushed hard in small biz facebook groups and kt sounds like the usual marketing grift dressed up for people who dont know better. 3 self proclaimed AI SEO specialists reached out this month and their pitches were all the same.</description>
     </item>
     <item>
       <title>[54] Plugin developers: have paid social ads ever moved your WordPress.org installs or Pro sales?</title>
@@ -93,7 +75,27 @@ I'm looking to speed up my reporting using ChatGPT or one of the other LLMs. How
       <guid isPermaLink="false">3e37ca6a6e56</guid>
       <pubDate>Sat, 05 Dec 2026 07:39:25 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 54/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 26.8h old. I maintain a handful of free plugins on [WordPress.org](http://WordPress.org), a few with paid Pro versions. Growth so far has come from the plugin directory itself, plus slowly building search traffic from a blog.</description>
+      <description>Intent score 54/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 42.9h old. I maintain a handful of free plugins on [WordPress.org](http://WordPress.org), a few with paid Pro versions. Growth so far has come from the plugin directory itself, plus slowly building search traffic from a blog.</description>
+    </item>
+    <item>
+      <title>[53] Best tool for vetting micro-influencers</title>
+      <link>https://www.reddit.com/r/shopify/comments/1yekbq7/best_tool_for_vetting_microinfluencers/</link>
+      <guid isPermaLink="false">aaf95c0cd45c</guid>
+      <pubDate>Sun, 06 Dec 2026 20:48:35 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 53/100 · Sales, Marketing &amp; CRM · competitors: none · 5.7h old. People often use Modash to build their initial list, then move to GRIN or Aspire once they start working with creators. But there's a gap here where brands end up wasting money.</description>
+    </item>
+    <item>
+      <title>[50] Employee gifts [N/A]</title>
+      <link>https://www.reddit.com/r/humanresources/comments/1ycny73/employee_gifts_na/</link>
+      <guid isPermaLink="false">348da8c2fa37</guid>
+      <pubDate>Fri, 04 Dec 2026 13:19:30 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 50/100 · SaaS &amp; Business Ops · competitors: none · 61.2h old. My leadership is interested in using a gift platform, where we allot employees a dollar amount and the employees can select their own items. I’ve looked at a few but all have mixed reviews. 
+
+Does anyone have recommendations for a platform like this? 
+
+Based in the US.</description>
     </item>
   </channel>
 </rss>

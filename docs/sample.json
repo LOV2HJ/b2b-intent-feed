@@ -1,27 +1,27 @@
 {
   "brand": "IntentWire",
-  "generated_at": "2026-12-06T10:21:04Z",
+  "generated_at": "2026-12-07T02:28:48Z",
   "window_days": 3,
-  "total_leads": 12,
+  "total_leads": 10,
   "sample_size": 10,
   "license": "Free sample. Attribution required. Full feed: https://apify.com/jinsu84/b2b-intent-feed",
   "stats": {
     "by_niche": {
       "ai-automation": 1,
       "devtools-infra": 1,
-      "sales-marketing-crm": 6,
-      "saas-ops": 4
+      "sales-marketing-crm": 5,
+      "saas-ops": 3
     },
     "by_source": {
-      "reddit": 11,
+      "reddit": 9,
       "hn": 1
     },
-    "avg_score": 61.8
+    "avg_score": 60.3
   },
   "leads": [
     {
       "id": "6cb6193e7ac7",
-      "intent_score": 82,
+      "intent_score": 81,
       "title": "What Payment Gateway Are You Using? I'm Desperate for Alternatives",
       "url": "https://www.reddit.com/r/SaaS/comments/1ydlsaj/what_payment_gateway_are_you_using_im_desperate/",
       "source": "reddit",
@@ -29,7 +29,7 @@
       "channel": "SaaS",
       "author": "Safe-Owl-1236",
       "created_at": "2026-12-05T16:27:09Z",
-      "age_hours": 18.0,
+      "age_hours": 34.1,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
@@ -44,14 +44,14 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 2,
-      "comments": 12,
+      "points": 5,
+      "comments": 17,
       "excerpt": "I'm a solo founder running an AI image and video generation SaaS, with most of my customers coming from international markets.\n\nI've been struggling to find a reliable payment gateway for my business:",
-      "collected_at": "2026-12-06T10:21:04Z"
+      "collected_at": "2026-12-07T02:28:48Z"
     },
     {
       "id": "c4c08b22a85c",
-      "intent_score": 66,
+      "intent_score": 64,
       "title": "Sellers on more than one platform: how do you keep stock and profit in sync?",
       "url": "https://www.reddit.com/r/smallbusiness/comments/1ydg0uy/sellers_on_more_than_one_platform_how_do_you_keep/",
       "source": "reddit",
@@ -59,7 +59,7 @@
       "channel": "smallbusiness",
       "author": "Prize_Scientist_6720",
       "created_at": "2026-12-05T11:51:20Z",
-      "age_hours": 22.6,
+      "age_hours": 38.7,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -75,11 +75,39 @@
       "points": 0,
       "comments": 1,
       "excerpt": "Hi everyone! I'm researching how small online sellers manage things when they sell on more than one platform (for example Shopify + Etsy, Shopify + WooCommerce, or Shopify + eBay).",
-      "collected_at": "2026-12-06T10:21:04Z"
+      "collected_at": "2026-12-07T02:28:48Z"
+    },
+    {
+      "id": "7ee6f3900bf8",
+      "intent_score": 63,
+      "title": "Any recommendations for a plugin to manage art class schedules and student fees?",
+      "url": "https://www.reddit.com/r/Wordpress/comments/1ydqfjj/any_recommendations_for_a_plugin_to_manage_art/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "Wordpress",
+      "author": "Constant-Art-553",
+      "created_at": "2026-12-05T19:46:25Z",
+      "age_hours": 30.8,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "WordPress"
+      ],
+      "intent_phrases": [
+        "any recommendations",
+        "recommendations for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 0,
+      "comments": 8,
+      "excerpt": "Hey everyone,\n\nI run art classes with multiple batches and different schedules. I'm looking for a WordPress plugin that could make managing everything a bit easier.",
+      "collected_at": "2026-12-07T02:28:48Z"
     },
     {
       "id": "64b66778d6e5",
-      "intent_score": 65,
+      "intent_score": 63,
       "title": "Small teams: what hosting setup would you choose going into 2027?",
       "url": "https://www.reddit.com/r/devops/comments/1ycq2xw/small_teams_what_hosting_setup_would_you_choose/",
       "source": "reddit",
@@ -87,7 +115,7 @@
       "channel": "devops",
       "author": "Fun-Adhesiveness-362",
       "created_at": "2026-12-04T14:52:13Z",
-      "age_hours": 43.5,
+      "age_hours": 59.7,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [
@@ -103,39 +131,11 @@
       "points": 9,
       "comments": 19,
       "excerpt": "Hi everyone! We're reviewing hosting options for our products. What are you using for production apps that’s reliable and doesn't take much time to maintain?",
-      "collected_at": "2026-12-06T10:21:04Z"
-    },
-    {
-      "id": "7ee6f3900bf8",
-      "intent_score": 64,
-      "title": "Any recommendations for a plugin to manage art class schedules and student fees?",
-      "url": "https://www.reddit.com/r/Wordpress/comments/1ydqfjj/any_recommendations_for_a_plugin_to_manage_art/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "Wordpress",
-      "author": "Constant-Art-553",
-      "created_at": "2026-12-05T19:46:25Z",
-      "age_hours": 14.6,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "WordPress"
-      ],
-      "intent_phrases": [
-        "any recommendations",
-        "recommendations for"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 3,
-      "excerpt": "Hey everyone,\n\nI run art classes with multiple batches and different schedules. I'm looking for a WordPress plugin that could make managing everything a bit easier.",
-      "collected_at": "2026-12-06T10:21:04Z"
+      "collected_at": "2026-12-07T02:28:48Z"
     },
     {
       "id": "3c0883f5e249",
-      "intent_score": 63,
+      "intent_score": 61,
       "title": "My WordPress sites were compromised with multiple backdoors and remote command execution — would you rebuild the VPS or move away from WordPress",
       "url": "https://www.reddit.com/r/Wordpress/comments/1ycl0kx/my_wordpress_sites_were_compromised_with_multiple/",
       "source": "reddit",
@@ -143,7 +143,7 @@
       "channel": "Wordpress",
       "author": "TallSatisfaction9982",
       "created_at": "2026-12-04T10:33:15Z",
-      "age_hours": 47.9,
+      "age_hours": 64.0,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -156,72 +156,40 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 7,
-      "comments": 80,
+      "points": 8,
+      "comments": 82,
       "excerpt": "I'm looking for advice from people who have dealt with serious WordPress compromises, especially incidents involving persistent backdoors and server-level access.\n\nI manage several WordPress websites hosted on an Ubuntu VPS running CloudPanel, with Cloudflare in front.",
-      "collected_at": "2026-12-06T10:21:04Z"
+      "collected_at": "2026-12-07T02:28:48Z"
     },
     {
-      "id": "b8f1b6ecd4c2",
-      "intent_score": 63,
-      "title": "GA4/GSC Connector for LLMs?",
-      "url": "https://www.reddit.com/r/SEO/comments/1yc2kwl/ga4gsc_connector_for_llms/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "SEO",
-      "author": "Shadowofasunderedsta",
-      "created_at": "2026-12-03T19:11:25Z",
-      "age_hours": 63.2,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "ChatGPT",
-        "Semrush"
-      ],
+      "id": "530d0b3bfaa2",
+      "intent_score": 57,
+      "title": "Rambling thoughts on LLM consistency and harness inflexibility",
+      "url": "https://news.ycombinator.com/item?id=50785957",
+      "source": "hn",
+      "source_label": "Hacker News",
+      "channel": "story",
+      "author": "our_are_why",
+      "created_at": "2026-12-06T18:03:13Z",
+      "age_hours": 8.5,
+      "niche": "ai-automation",
+      "niche_label": "AI & Automation",
+      "competitors": [],
       "intent_phrases": [
-        "any recommendations",
-        "recommendations for",
-        "move away from"
+        "thoughts on",
+        "we need something"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 6,
-      "comments": 26,
-      "excerpt": "Evening fellas, \n\nI'm looking to speed up my reporting using ChatGPT or one of the other LLMs. However, I'm having trouble finding a trustworthy connector for my company's GSC and GA4 data.",
-      "collected_at": "2026-12-06T10:21:04Z"
-    },
-    {
-      "id": "ddb9277fcd7a",
-      "intent_score": 61,
-      "title": "Any ideas on how to increase our sales and get more traffic?",
-      "url": "https://www.reddit.com/r/ecommerce/comments/1ybue7j/any_ideas_on_how_to_increase_our_sales_and_get/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "ecommerce",
-      "author": "Sudden_Brush_3820",
-      "created_at": "2026-12-03T13:42:39Z",
-      "age_hours": 68.7,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "ChatGPT",
-        "Shopify"
-      ],
-      "intent_phrases": [
-        "any suggestions"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 19,
-      "comments": 59,
-      "excerpt": "We're an e-commerce brand selling sauna products. We started selling on shopify about a year ago, and total sales over the last 365 days were 175k. A couple of months ago we made some major changes to our shop, and sales started to increase.",
-      "collected_at": "2026-12-06T10:21:04Z"
+      "points": 2,
+      "comments": 0,
+      "excerpt": "ive been thinking about llm's struggle to stay consistent and follow nuanced instructions over time due to swiss cheese memory degradation over sequences of steps / prompts... the solution in my mind is harness-driven... which i think is a mainstream thought at this point...",
+      "collected_at": "2026-12-07T02:28:48Z"
     },
     {
       "id": "18c8552284bd",
-      "intent_score": 59,
+      "intent_score": 57,
       "title": "Is AI SEO worth paying for if you run a small shop?",
       "url": "https://www.reddit.com/r/ecommerce/comments/1ycmyd2/is_ai_seo_worth_paying_for_if_you_run_a_small_shop/",
       "source": "reddit",
@@ -229,7 +197,7 @@
       "channel": "ecommerce",
       "author": "Accomplice_Lynx",
       "created_at": "2026-12-04T12:28:41Z",
-      "age_hours": 45.9,
+      "age_hours": 62.1,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
@@ -242,36 +210,7 @@
       "points": 12,
       "comments": 37,
       "excerpt": "Ive been seeing AI SEO pushed hard in small biz facebook groups and kt sounds like the usual marketing grift dressed up for people who dont know better. 3 self proclaimed AI SEO specialists reached out this month and their pitches were all the same.",
-      "collected_at": "2026-12-06T10:21:04Z"
-    },
-    {
-      "id": "c80056869176",
-      "intent_score": 59,
-      "title": "Ask HN: What are you using for an IDE these days?",
-      "url": "https://news.ycombinator.com/item?id=50752017",
-      "source": "hn",
-      "source_label": "Hacker News",
-      "channel": "story",
-      "author": "jaredwiener",
-      "created_at": "2026-12-03T20:34:03Z",
-      "age_hours": 61.8,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
-      "competitors": [
-        "Cursor"
-      ],
-      "intent_phrases": [
-        "what are you using for",
-        "what do you use for",
-        "an alternative"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 12,
-      "comments": 20,
-      "excerpt": "I've been a happy Cursor user for a while now, though I find the Grok models that it keeps pushing on me to be less helpful. Now that it is rebranded as Grok Build, I suspect things won't get better, and am looking for an alternative.",
-      "collected_at": "2026-12-06T10:21:04Z"
+      "collected_at": "2026-12-07T02:28:48Z"
     },
     {
       "id": "3e37ca6a6e56",
@@ -283,7 +222,7 @@
       "channel": "Wordpress",
       "author": "Rob_Art",
       "created_at": "2026-12-05T07:39:25Z",
-      "age_hours": 26.8,
+      "age_hours": 42.9,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -298,7 +237,57 @@
       "points": 1,
       "comments": 12,
       "excerpt": "I maintain a handful of free plugins on [WordPress.org](http://WordPress.org), a few with paid Pro versions. Growth so far has come from the plugin directory itself, plus slowly building search traffic from a blog.",
-      "collected_at": "2026-12-06T10:21:04Z"
+      "collected_at": "2026-12-07T02:28:48Z"
+    },
+    {
+      "id": "aaf95c0cd45c",
+      "intent_score": 53,
+      "title": "Best tool for vetting micro-influencers",
+      "url": "https://www.reddit.com/r/shopify/comments/1yekbq7/best_tool_for_vetting_microinfluencers/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "shopify",
+      "author": "hechem-tommy",
+      "created_at": "2026-12-06T20:48:35Z",
+      "age_hours": 5.7,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
+      "intent_phrases": [
+        "best tool for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 1,
+      "excerpt": "People often use Modash to build their initial list, then move to GRIN or Aspire once they start working with creators. But there's a gap here where brands end up wasting money.",
+      "collected_at": "2026-12-07T02:28:48Z"
+    },
+    {
+      "id": "348da8c2fa37",
+      "intent_score": 50,
+      "title": "Employee gifts [N/A]",
+      "url": "https://www.reddit.com/r/humanresources/comments/1ycny73/employee_gifts_na/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "humanresources",
+      "author": "MinimalistMama24",
+      "created_at": "2026-12-04T13:19:30Z",
+      "age_hours": 61.2,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "recommendations for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 7,
+      "comments": 26,
+      "excerpt": "My leadership is interested in using a gift platform, where we allot employees a dollar amount and the employees can select their own items. I’ve looked at a few but all have mixed reviews. \n\nDoes anyone have recommendations for a platform like this? \n\nBased in the US.",
+      "collected_at": "2026-12-07T02:28:48Z"
     }
   ]
 }
