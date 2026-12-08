@@ -3,99 +3,107 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 10 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 12 leads.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:28:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:05:29 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[81] What Payment Gateway Are You Using? I'm Desperate for Alternatives</title>
-      <link>https://www.reddit.com/r/SaaS/comments/1ydlsaj/what_payment_gateway_are_you_using_im_desperate/</link>
-      <guid isPermaLink="false">6cb6193e7ac7</guid>
-      <pubDate>Sat, 05 Dec 2026 16:27:09 +0000</pubDate>
+      <title>[71] ClickUp feels like overkill. What do you use for client work and personal endeavors?</title>
+      <link>https://www.reddit.com/r/productivity/comments/1yfpehu/clickup_feels_like_overkill_what_do_you_use_for/</link>
+      <guid isPermaLink="false">b889f431e34a</guid>
+      <pubDate>Tue, 08 Dec 2026 05:36:24 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 81/100 · SaaS &amp; Business Ops · competitors: Stripe, Paddle · 34.1h old. I'm a solo founder running an AI image and video generation SaaS, with most of my customers coming from international markets.
-
-I've been struggling to find a reliable payment gateway for my business:</description>
+      <description>Intent score 71/100 · SaaS &amp; Business Ops · competitors: ChatGPT, Claude, Perplexity, Notion, ClickUp · 1.6h old. I've been trying to build a centralized productivity and management system for my personal life, career, education, side business, and long-term goals.</description>
     </item>
     <item>
-      <title>[64] Sellers on more than one platform: how do you keep stock and profit in sync?</title>
-      <link>https://www.reddit.com/r/smallbusiness/comments/1ydg0uy/sellers_on_more_than_one_platform_how_do_you_keep/</link>
-      <guid isPermaLink="false">c4c08b22a85c</guid>
-      <pubDate>Sat, 05 Dec 2026 11:51:20 +0000</pubDate>
+      <title>[70] Help me choose: B2B or B2C SaaS?</title>
+      <link>https://www.reddit.com/r/SaaS/comments/1yfdot9/help_me_choose_b2b_or_b2c_saas/</link>
+      <guid isPermaLink="false">0d0d832f3439</guid>
+      <pubDate>Mon, 07 Dec 2026 20:26:33 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 64/100 · Sales, Marketing &amp; CRM · competitors: Shopify, WooCommerce · 38.7h old. Hi everyone! I'm researching how small online sellers manage things when they sell on more than one platform (for example Shopify + Etsy, Shopify + WooCommerce, or Shopify + eBay).</description>
+      <description>Intent score 70/100 · Sales, Marketing &amp; CRM · competitors: none · 10.7h old. I've been building two software products over the past year, one B2B and one B2C. Both have generated revenue, but I'm getting to the point where I need to decide which one deserves most of my time.
+
+**B2C:**
+
+Pros:
+
+* Relatively easy to market.</description>
     </item>
     <item>
-      <title>[63] Any recommendations for a plugin to manage art class schedules and student fees?</title>
+      <title>[66] Affordable, self-hosted Adobe Acrobat alternatives for a nonprofit?</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yf93xg/affordable_selfhosted_adobe_acrobat_alternatives/</link>
+      <guid isPermaLink="false">acd4217b39d1</guid>
+      <pubDate>Mon, 07 Dec 2026 17:29:23 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 66/100 · DevTools &amp; Infrastructure · competitors: none · 13.7h old. I have a nonprofit client that doesn't qualify for Adobe's nonprofit discount due to their revenue. They're being quoted $24/license/month, which comes out to $4,320/year for 15 users.</description>
+    </item>
+    <item>
+      <title>[66] High school dev here: Any recommendations for a cheap/free cloud server to host my project?</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1yf7nzb/high_school_dev_here_any_recommendations_for_a/</link>
+      <guid isPermaLink="false">acd2bb0d9d26</guid>
+      <pubDate>Mon, 07 Dec 2026 16:34:00 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 66/100 · DevTools &amp; Infrastructure · competitors: none · 14.6h old. I'm a high school dev from China mainland running a privacy-first AI companion project (Pre\_Alpha, and you can visit the repo via the link in my bio). 
+
+The app is dockerized (app + Caddy) and uses SQLite FTS5 for per-user memory.</description>
+    </item>
+    <item>
+      <title>[64] Is shopify Best for ecommerce or WordPress?</title>
+      <link>https://www.reddit.com/r/Wordpress/comments/1yf39sa/is_shopify_best_for_ecommerce_or_wordpress/</link>
+      <guid isPermaLink="false">cb744a2a77d4</guid>
+      <pubDate>Mon, 07 Dec 2026 13:32:36 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 64/100 · Sales, Marketing &amp; CRM · competitors: WordPress, Shopify · 17.6h old. Hi everyone,
+
+I’m planning to build an e-commerce website and I'm a bit confused about which platform to choose: WordPress or Shopify.
+
+I’ve noticed that WordPress seems to be getting slower in terms of development, while Shopify is still improving and adding new features to its…</description>
+    </item>
+    <item>
+      <title>[62] An Android App to block shorts/reels from social media apps (paid or free)</title>
+      <link>https://www.reddit.com/r/productivity/comments/1yfel3j/an_android_app_to_block_shortsreels_from_social/</link>
+      <guid isPermaLink="false">8e32a93acea8</guid>
+      <pubDate>Mon, 07 Dec 2026 21:04:01 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 62/100 · SaaS &amp; Business Ops · competitors: none · 10.1h old. My child asked for help, as he is wasting a lot of time on reels/shorts on his Android phone.
+
+I am looking for some cheap (paid) alternative to block YT and Instagram reels/shorts.</description>
+    </item>
+    <item>
+      <title>[62] Any recommendations for a plugin to manage art class schedules and student fees?</title>
       <link>https://www.reddit.com/r/Wordpress/comments/1ydqfjj/any_recommendations_for_a_plugin_to_manage_art/</link>
       <guid isPermaLink="false">7ee6f3900bf8</guid>
       <pubDate>Sat, 05 Dec 2026 19:46:25 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 63/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 30.8h old. Hey everyone,
+      <description>Intent score 62/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 59.4h old. Hey everyone,
 
 I run art classes with multiple batches and different schedules. I'm looking for a WordPress plugin that could make managing everything a bit easier.</description>
     </item>
     <item>
-      <title>[63] Small teams: what hosting setup would you choose going into 2027?</title>
-      <link>https://www.reddit.com/r/devops/comments/1ycq2xw/small_teams_what_hosting_setup_would_you_choose/</link>
-      <guid isPermaLink="false">64b66778d6e5</guid>
-      <pubDate>Fri, 04 Dec 2026 14:52:13 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 63/100 · DevTools &amp; Infrastructure · competitors: Docker, Kubernetes · 59.7h old. Hi everyone! We're reviewing hosting options for our products. What are you using for production apps that’s reliable and doesn't take much time to maintain?</description>
+      <title>[56] Switching HRIS from ADP WFN [N/A]</title>
+      <link>https://www.reddit.com/r/humanresources/comments/1yfa4ea/switching_hris_from_adp_wfn_na/</link>
+      <guid isPermaLink="false">c1f47fbdf408</guid>
+      <pubDate>Mon, 07 Dec 2026 18:08:37 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 56/100 · SaaS &amp; Business Ops · competitors: BambooHR · 13.0h old. We currently use ADP WFN and they have been sucking!! Payroll is always a mess and last payroll they back paid employees for October even though their timecards were only approved for the 2 week pay period ( talk about a fucking headache all weekend clawing back $$$ 🙄).</description>
     </item>
     <item>
-      <title>[61] My WordPress sites were compromised with multiple backdoors and remote command execution — would you rebuild the VPS or move away from WordPress</title>
-      <link>https://www.reddit.com/r/Wordpress/comments/1ycl0kx/my_wordpress_sites_were_compromised_with_multiple/</link>
-      <guid isPermaLink="false">3c0883f5e249</guid>
-      <pubDate>Fri, 04 Dec 2026 10:33:15 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 61/100 · Sales, Marketing &amp; CRM · competitors: Cloudflare, WordPress · 64.0h old. I'm looking for advice from people who have dealt with serious WordPress compromises, especially incidents involving persistent backdoors and server-level access.
+      <title>[55] Anyone switched from per agent to per ticket pricing for outsourced customer support?</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yf4ew8/anyone_switched_from_per_agent_to_per_ticket/</link>
+      <guid isPermaLink="false">a987236bfd71</guid>
+      <pubDate>Mon, 07 Dec 2026 14:22:53 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 55/100 · SaaS &amp; Business Ops · competitors: none · 16.8h old. Paying per agent or per hour is simple, but you're paying for the quiet hours too, and the vendor doesn't really gain anything when your ticket volume goes down.
 
-I manage several WordPress websites hosted on an Ubuntu VPS running CloudPanel, with Cloudflare in front.</description>
+Per ticket or per resolved case sounds fairer, but the hard part is agreeing on what "resolved" actually means.</description>
     </item>
     <item>
-      <title>[57] Rambling thoughts on LLM consistency and harness inflexibility</title>
+      <title>[55] Rambling thoughts on LLM consistency and harness inflexibility</title>
       <link>https://news.ycombinator.com/item?id=50785957</link>
       <guid isPermaLink="false">530d0b3bfaa2</guid>
       <pubDate>Sun, 06 Dec 2026 18:03:13 +0000</pubDate>
       <category>AI &amp; Automation</category>
-      <description>Intent score 57/100 · AI &amp; Automation · competitors: none · 8.5h old. ive been thinking about llm's struggle to stay consistent and follow nuanced instructions over time due to swiss cheese memory degradation over sequences of steps / prompts... the solution in my mind is harness-driven... which i think is a mainstream thought at this point...</description>
-    </item>
-    <item>
-      <title>[57] Is AI SEO worth paying for if you run a small shop?</title>
-      <link>https://www.reddit.com/r/ecommerce/comments/1ycmyd2/is_ai_seo_worth_paying_for_if_you_run_a_small_shop/</link>
-      <guid isPermaLink="false">18c8552284bd</guid>
-      <pubDate>Fri, 04 Dec 2026 12:28:41 +0000</pubDate>
-      <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 57/100 · SaaS &amp; Business Ops · competitors: none · 62.1h old. Ive been seeing AI SEO pushed hard in small biz facebook groups and kt sounds like the usual marketing grift dressed up for people who dont know better. 3 self proclaimed AI SEO specialists reached out this month and their pitches were all the same.</description>
-    </item>
-    <item>
-      <title>[54] Plugin developers: have paid social ads ever moved your WordPress.org installs or Pro sales?</title>
-      <link>https://www.reddit.com/r/Wordpress/comments/1ydc1pm/plugin_developers_have_paid_social_ads_ever_moved/</link>
-      <guid isPermaLink="false">3e37ca6a6e56</guid>
-      <pubDate>Sat, 05 Dec 2026 07:39:25 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 54/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 42.9h old. I maintain a handful of free plugins on [WordPress.org](http://WordPress.org), a few with paid Pro versions. Growth so far has come from the plugin directory itself, plus slowly building search traffic from a blog.</description>
-    </item>
-    <item>
-      <title>[53] Best tool for vetting micro-influencers</title>
-      <link>https://www.reddit.com/r/shopify/comments/1yekbq7/best_tool_for_vetting_microinfluencers/</link>
-      <guid isPermaLink="false">aaf95c0cd45c</guid>
-      <pubDate>Sun, 06 Dec 2026 20:48:35 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 53/100 · Sales, Marketing &amp; CRM · competitors: none · 5.7h old. People often use Modash to build their initial list, then move to GRIN or Aspire once they start working with creators. But there's a gap here where brands end up wasting money.</description>
-    </item>
-    <item>
-      <title>[50] Employee gifts [N/A]</title>
-      <link>https://www.reddit.com/r/humanresources/comments/1ycny73/employee_gifts_na/</link>
-      <guid isPermaLink="false">348da8c2fa37</guid>
-      <pubDate>Fri, 04 Dec 2026 13:19:30 +0000</pubDate>
-      <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 50/100 · SaaS &amp; Business Ops · competitors: none · 61.2h old. My leadership is interested in using a gift platform, where we allot employees a dollar amount and the employees can select their own items. I’ve looked at a few but all have mixed reviews. 
-
-Does anyone have recommendations for a platform like this? 
-
-Based in the US.</description>
+      <description>Intent score 55/100 · AI &amp; Automation · competitors: none · 37.1h old. ive been thinking about llm's struggle to stay consistent and follow nuanced instructions over time due to swiss cheese memory degradation over sequences of steps / prompts... the solution in my mind is harness-driven... which i think is a mainstream thought at this point...</description>
     </item>
   </channel>
 </rss>
