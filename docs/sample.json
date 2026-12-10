@@ -1,6 +1,6 @@
 {
   "brand": "IntentWire",
-  "generated_at": "2026-12-09T05:38:57Z",
+  "generated_at": "2026-12-10T09:29:53Z",
   "window_days": 3,
   "total_leads": 14,
   "sample_size": 10,
@@ -13,168 +13,27 @@
       "saas-ops": 3
     },
     "by_source": {
-      "reddit": 13,
-      "hn": 1
+      "reddit": 14
     },
-    "avg_score": 61.7
+    "avg_score": 54.7
   },
   "leads": [
     {
-      "id": "1600baa435d2",
-      "intent_score": 79,
-      "title": "Alternatives to Shopify with Omnichannel E-Commerce inventory integration",
-      "url": "https://www.reddit.com/r/smallbusiness/comments/1yg41ys/alternatives_to_shopify_with_omnichannel/",
+      "id": "6bd67bc85ac5",
+      "intent_score": 62,
+      "title": "Is AI actually helping you solve support request?",
+      "url": "https://www.reddit.com/r/SaaS/comments/1yhe14i/is_ai_actually_helping_you_solve_support_request/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "smallbusiness",
-      "author": "alyraw",
-      "created_at": "2026-12-08T18:09:39Z",
-      "age_hours": 11.6,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "Wix",
-        "Shopify"
-      ],
-      "intent_phrases": [
-        "alternatives to",
-        "experience with"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 17,
-      "excerpt": "Hello, what are the best alternatives to Shopify for a small business that wants to have integrated (omnichannel) POS and online inventory? I run a brick-and-mortar with an online storefront. All of our inventory is the same.",
-      "collected_at": "2026-12-09T05:38:57Z"
-    },
-    {
-      "id": "b889f431e34a",
-      "intent_score": 73,
-      "title": "ClickUp feels like overkill. What do you use for client work and personal endeavors?",
-      "url": "https://www.reddit.com/r/productivity/comments/1yfpehu/clickup_feels_like_overkill_what_do_you_use_for/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "productivity",
-      "author": "Extreme_Office7007",
-      "created_at": "2026-12-08T05:36:24Z",
-      "age_hours": 24.1,
+      "channel": "SaaS",
+      "author": "seoahebbie",
+      "created_at": "2026-12-10T08:42:25Z",
+      "age_hours": 0.9,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
-        "ChatGPT",
         "Claude",
-        "Perplexity",
-        "Notion",
-        "ClickUp"
-      ],
-      "intent_phrases": [
-        "what do you use for",
-        "any recommendations"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 2,
-      "comments": 11,
-      "excerpt": "I've been trying to build a centralized productivity and management system for my personal life, career, education, side business, and long-term goals.",
-      "collected_at": "2026-12-09T05:38:57Z"
-    },
-    {
-      "id": "4a4d6341fe52",
-      "intent_score": 68,
-      "title": "Affordable hosting, database and authentication for a recovery support platform?",
-      "url": "https://www.reddit.com/r/SaaS/comments/1yg9s0a/affordable_hosting_database_and_authentication/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "SaaS",
-      "author": "pmbaker17",
-      "created_at": "2026-12-08T22:09:08Z",
-      "age_hours": 7.6,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "Render",
-        "Clerk"
-      ],
-      "intent_phrases": [
-        "recommendations for"
-      ],
-      "budget_signal": "affordable",
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 6,
-      "excerpt": "I've worked in addiction treatment for over 7 years and decided to build a website for people in recovery. It has educational resources, personal trackers, peer support, reminders, etc.",
-      "collected_at": "2026-12-09T05:38:57Z"
-    },
-    {
-      "id": "acd4217b39d1",
-      "intent_score": 66,
-      "title": "Affordable, self-hosted Adobe Acrobat alternatives for a nonprofit?",
-      "url": "https://www.reddit.com/r/sysadmin/comments/1yf93xg/affordable_selfhosted_adobe_acrobat_alternatives/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "sysadmin",
-      "author": "No-Gazelle7748",
-      "created_at": "2026-12-07T17:29:23Z",
-      "age_hours": 36.2,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [],
-      "intent_phrases": [
-        "any recommendations"
-      ],
-      "budget_signal": "$4,320/year",
-      "team_size_signal": "15 users",
-      "urgency_signal": null,
-      "points": 20,
-      "comments": 60,
-      "excerpt": "I have a nonprofit client that doesn't qualify for Adobe's nonprofit discount due to their revenue. They're being quoted $24/license/month, which comes out to $4,320/year for 15 users.",
-      "collected_at": "2026-12-09T05:38:57Z"
-    },
-    {
-      "id": "acd2bb0d9d26",
-      "intent_score": 65,
-      "title": "High school dev here: Any recommendations for a cheap/free cloud server to host my project?",
-      "url": "https://www.reddit.com/r/selfhosted/comments/1yf7nzb/high_school_dev_here_any_recommendations_for_a/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "selfhosted",
-      "author": "Xenetre23",
-      "created_at": "2026-12-07T16:34:00Z",
-      "age_hours": 37.2,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [],
-      "intent_phrases": [
-        "any recommendations",
-        "recommendations for"
-      ],
-      "budget_signal": "budget",
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 5,
-      "comments": 18,
-      "excerpt": "I'm a high school dev from China mainland running a privacy-first AI companion project (Pre\\_Alpha, and you can visit the repo via the link in my bio). \n\nThe app is dockerized (app + Caddy) and uses SQLite FTS5 for per-user memory.",
-      "collected_at": "2026-12-09T05:38:57Z"
-    },
-    {
-      "id": "6860a3e91575",
-      "intent_score": 64,
-      "title": "Which is better claude code or codex for building a saas",
-      "url": "https://www.reddit.com/r/SaaS/comments/1yg070v/which_is_better_claude_code_or_codex_for_building/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "SaaS",
-      "author": "Competitive_Mood_482",
-      "created_at": "2026-12-08T15:35:54Z",
-      "age_hours": 14.1,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "Claude",
-        "Supabase"
+        "Stripe"
       ],
       "intent_phrases": [
         "which tool"
@@ -183,13 +42,41 @@
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 1,
-      "comments": 3,
-      "excerpt": "I’ve heard a lot about both, but lately I’ve noticed that opinions have been changing quite a bit. Some people say Codex gives you higher usage limits and more frequent resets, while others say Claude is better at coding.",
-      "collected_at": "2026-12-09T05:38:57Z"
+      "comments": 0,
+      "excerpt": "Hi everyone,\n\nI'm a software engineer, and our team does two-week support rotations. On rotation, we pick up the complex requests that come in from CS and other teams.\n\nI use AI a lot, and I've solved plenty of hard support requests from scratch.",
+      "collected_at": "2026-12-10T09:29:53Z"
+    },
+    {
+      "id": "b9ea3a9309de",
+      "intent_score": 62,
+      "title": "We cut Git hosting to a managed cloud with speculative merge queues + CI minutes included — what would make you trial an alternative to GitHub?",
+      "url": "https://www.reddit.com/r/devops/comments/1ygssx9/we_cut_git_hosting_to_a_managed_cloud_with/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "devops",
+      "author": "gitcore_obi",
+      "created_at": "2026-12-09T15:32:37Z",
+      "age_hours": 18.1,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [
+        "GitHub"
+      ],
+      "intent_phrases": [
+        "alternative to",
+        "an alternative"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 1,
+      "excerpt": "",
+      "collected_at": "2026-12-10T09:29:53Z"
     },
     {
       "id": "cb744a2a77d4",
-      "intent_score": 63,
+      "intent_score": 61,
       "title": "Is shopify Best for ecommerce or WordPress?",
       "url": "https://www.reddit.com/r/Wordpress/comments/1yf39sa/is_shopify_best_for_ecommerce_or_wordpress/",
       "source": "reddit",
@@ -197,7 +84,7 @@
       "channel": "Wordpress",
       "author": "Life-Initial5081",
       "created_at": "2026-12-07T13:32:36Z",
-      "age_hours": 40.2,
+      "age_hours": 68.1,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -213,11 +100,11 @@
       "points": 14,
       "comments": 61,
       "excerpt": "Hi everyone,\n\nI’m planning to build an e-commerce website and I'm a bit confused about which platform to choose: WordPress or Shopify.\n\nI’ve noticed that WordPress seems to be getting slower in terms of development, while Shopify is still improving and adding new features to its…",
-      "collected_at": "2026-12-09T05:38:57Z"
+      "collected_at": "2026-12-10T09:29:53Z"
     },
     {
       "id": "37d09398509f",
-      "intent_score": 61,
+      "intent_score": 59,
       "title": "Looking to replace Salesforce due to high licensing costs – recommendations?",
       "url": "https://www.reddit.com/r/salesforce/comments/1yfw77n/looking_to_replace_salesforce_due_to_high/",
       "source": "reddit",
@@ -225,7 +112,7 @@
       "channel": "salesforce",
       "author": "Heena8",
       "created_at": "2026-12-08T12:30:18Z",
-      "age_hours": 17.2,
+      "age_hours": 45.1,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -240,36 +127,114 @@
       "points": 0,
       "comments": 0,
       "excerpt": "",
-      "collected_at": "2026-12-09T05:38:57Z"
+      "collected_at": "2026-12-10T09:29:53Z"
     },
     {
-      "id": "8e32a93acea8",
-      "intent_score": 61,
-      "title": "An Android App to block shorts/reels from social media apps (paid or free)",
-      "url": "https://www.reddit.com/r/productivity/comments/1yfel3j/an_android_app_to_block_shortsreels_from_social/",
+      "id": "970a079d20f3",
+      "intent_score": 55,
+      "title": "Comparing SMS marketing platforms for automated cross-channel follow-ups",
+      "url": "https://www.reddit.com/r/ecommerce/comments/1yh95il/comparing_sms_marketing_platforms_for_automated/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "productivity",
-      "author": "R3dAt0mz3",
-      "created_at": "2026-12-07T21:04:01Z",
-      "age_hours": 32.7,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
+      "channel": "ecommerce",
+      "author": "Content_Most2673",
+      "created_at": "2026-12-10T03:46:05Z",
+      "age_hours": 5.8,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Klaviyo",
+        "Shopify"
+      ],
       "intent_phrases": [
-        "alternative to"
+        "comparing"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 2,
-      "comments": 4,
-      "excerpt": "My child asked for help, as he is wasting a lot of time on reels/shorts on his Android phone.\n\nI am looking for some cheap (paid) alternative to block YT and Instagram reels/shorts.",
-      "collected_at": "2026-12-09T05:38:57Z"
+      "points": 1,
+      "comments": 1,
+      "excerpt": "I've helped a few clients choose an SMS platform, and a lot of it comes down to what they're already doing with email.\n\nMost of the major SMS platforms can trigger texts based on cart and browse activity.",
+      "collected_at": "2026-12-10T09:29:53Z"
+    },
+    {
+      "id": "8e9cc9610bd8",
+      "intent_score": 55,
+      "title": "Using tokens for anything",
+      "url": "https://www.reddit.com/r/ExperiencedDevs/comments/1ygobi8/using_tokens_for_anything/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "ExperiencedDevs",
+      "author": "GenericBit",
+      "created_at": "2026-12-09T11:56:50Z",
+      "age_hours": 21.7,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [],
+      "intent_phrases": [
+        "need a tool"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 2,
+      "excerpt": "So we are at the point where POs and PMs are using tokens to generate any tool and choose it as a standard across orgs.\n\nI'll give you a concrete fresh example : \n\nWe need a tool for sharing schemas(json, protobuf etc.) with external customers.",
+      "collected_at": "2026-12-10T09:29:53Z"
+    },
+    {
+      "id": "ffea53eec7a5",
+      "intent_score": 53,
+      "title": "What is one email infrastructure decision you wish you had made earlier when building your SaaS?",
+      "url": "https://www.reddit.com/r/SaaS/comments/1ygsmew/what_is_one_email_infrastructure_decision_you/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "SaaS",
+      "author": "zombiesloth95",
+      "created_at": "2026-12-09T15:25:01Z",
+      "age_hours": 18.2,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [],
+      "intent_phrases": [
+        "what would you recommend"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 5,
+      "comments": 10,
+      "excerpt": "Transactional email is easy to overlook when building a new SaaS product.\n\n\n\nInitially, sending a verification email or password reset link seems like a small feature.",
+      "collected_at": "2026-12-10T09:29:53Z"
+    },
+    {
+      "id": "b0204f93be64",
+      "intent_score": 53,
+      "title": "Book server",
+      "url": "https://www.reddit.com/r/selfhosted/comments/1ygi41r/book_server/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "selfhosted",
+      "author": "DDell313",
+      "created_at": "2026-12-09T05:11:22Z",
+      "age_hours": 28.4,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [],
+      "intent_phrases": [
+        "suggestions for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 0,
+      "comments": 44,
+      "excerpt": "Does anyone have suggestions for something like Kavita that does NOT REQUIRE docker/containers?\n\n  \nIdeally something with group reading features, and annotation support (though not deal breakers).",
+      "collected_at": "2026-12-10T09:29:53Z"
     },
     {
       "id": "321d1e57b7db",
-      "intent_score": 56,
+      "intent_score": 52,
       "title": "[PROMO] - A FREE Alternative to WP Rocket ?",
       "url": "https://www.reddit.com/r/Wordpress/comments/1yfr97i/promo_a_free_alternative_to_wp_rocket/",
       "source": "reddit",
@@ -277,7 +242,7 @@
       "channel": "Wordpress",
       "author": "Individual_Soft3318",
       "created_at": "2026-12-08T07:23:18Z",
-      "age_hours": 22.3,
+      "age_hours": 50.2,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [
@@ -292,7 +257,34 @@
       "points": 1,
       "comments": 0,
       "excerpt": "**MBR Performance v2.3.2** delivers advanced, tree-tier page caching, object caching (Memcached) and over 50 individual optimizations.\n\n![img](t24d3mesba6i1 \"A website served on shared hosting, built with Elementor Pro and with a stack of 14 plugins\")",
-      "collected_at": "2026-12-09T05:38:57Z"
+      "collected_at": "2026-12-10T09:29:53Z"
+    },
+    {
+      "id": "c1f47fbdf408",
+      "intent_score": 52,
+      "title": "Switching HRIS from ADP WFN [N/A]",
+      "url": "https://www.reddit.com/r/humanresources/comments/1yfa4ea/switching_hris_from_adp_wfn_na/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "humanresources",
+      "author": "Embarrassed-Donut438",
+      "created_at": "2026-12-07T18:08:37Z",
+      "age_hours": 63.5,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [
+        "BambooHR"
+      ],
+      "intent_phrases": [
+        "looking for recommendations"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 0,
+      "excerpt": "We currently use ADP WFN and they have been sucking!! Payroll is always a mess and last payroll they back paid employees for October even though their timecards were only approved for the 2 week pay period ( talk about a fucking headache all weekend clawing back $$$ 🙄).",
+      "collected_at": "2026-12-10T09:29:53Z"
     }
   ]
 }

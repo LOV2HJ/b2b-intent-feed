@@ -5,97 +5,110 @@
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
     <description>Daily scored B2B buying-intent posts. Free sample of 10 of 14 leads.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:38:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:29:53 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[79] Alternatives to Shopify with Omnichannel E-Commerce inventory integration</title>
-      <link>https://www.reddit.com/r/smallbusiness/comments/1yg41ys/alternatives_to_shopify_with_omnichannel/</link>
-      <guid isPermaLink="false">1600baa435d2</guid>
-      <pubDate>Tue, 08 Dec 2026 18:09:39 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 79/100 · Sales, Marketing &amp; CRM · competitors: Wix, Shopify · 11.6h old. Hello, what are the best alternatives to Shopify for a small business that wants to have integrated (omnichannel) POS and online inventory? I run a brick-and-mortar with an online storefront. All of our inventory is the same.</description>
-    </item>
-    <item>
-      <title>[73] ClickUp feels like overkill. What do you use for client work and personal endeavors?</title>
-      <link>https://www.reddit.com/r/productivity/comments/1yfpehu/clickup_feels_like_overkill_what_do_you_use_for/</link>
-      <guid isPermaLink="false">b889f431e34a</guid>
-      <pubDate>Tue, 08 Dec 2026 05:36:24 +0000</pubDate>
+      <title>[62] Is AI actually helping you solve support request?</title>
+      <link>https://www.reddit.com/r/SaaS/comments/1yhe14i/is_ai_actually_helping_you_solve_support_request/</link>
+      <guid isPermaLink="false">6bd67bc85ac5</guid>
+      <pubDate>Thu, 10 Dec 2026 08:42:25 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 73/100 · SaaS &amp; Business Ops · competitors: ChatGPT, Claude, Perplexity, Notion, ClickUp · 24.1h old. I've been trying to build a centralized productivity and management system for my personal life, career, education, side business, and long-term goals.</description>
-    </item>
-    <item>
-      <title>[68] Affordable hosting, database and authentication for a recovery support platform?</title>
-      <link>https://www.reddit.com/r/SaaS/comments/1yg9s0a/affordable_hosting_database_and_authentication/</link>
-      <guid isPermaLink="false">4a4d6341fe52</guid>
-      <pubDate>Tue, 08 Dec 2026 22:09:08 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 68/100 · DevTools &amp; Infrastructure · competitors: Render, Clerk · 7.6h old. I've worked in addiction treatment for over 7 years and decided to build a website for people in recovery. It has educational resources, personal trackers, peer support, reminders, etc.</description>
-    </item>
-    <item>
-      <title>[66] Affordable, self-hosted Adobe Acrobat alternatives for a nonprofit?</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yf93xg/affordable_selfhosted_adobe_acrobat_alternatives/</link>
-      <guid isPermaLink="false">acd4217b39d1</guid>
-      <pubDate>Mon, 07 Dec 2026 17:29:23 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 66/100 · DevTools &amp; Infrastructure · competitors: none · 36.2h old. I have a nonprofit client that doesn't qualify for Adobe's nonprofit discount due to their revenue. They're being quoted $24/license/month, which comes out to $4,320/year for 15 users.</description>
-    </item>
-    <item>
-      <title>[65] High school dev here: Any recommendations for a cheap/free cloud server to host my project?</title>
-      <link>https://www.reddit.com/r/selfhosted/comments/1yf7nzb/high_school_dev_here_any_recommendations_for_a/</link>
-      <guid isPermaLink="false">acd2bb0d9d26</guid>
-      <pubDate>Mon, 07 Dec 2026 16:34:00 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 65/100 · DevTools &amp; Infrastructure · competitors: none · 37.2h old. I'm a high school dev from China mainland running a privacy-first AI companion project (Pre\_Alpha, and you can visit the repo via the link in my bio). 
+      <description>Intent score 62/100 · SaaS &amp; Business Ops · competitors: Claude, Stripe · 0.9h old. Hi everyone,
 
-The app is dockerized (app + Caddy) and uses SQLite FTS5 for per-user memory.</description>
+I'm a software engineer, and our team does two-week support rotations. On rotation, we pick up the complex requests that come in from CS and other teams.
+
+I use AI a lot, and I've solved plenty of hard support requests from scratch.</description>
     </item>
     <item>
-      <title>[64] Which is better claude code or codex for building a saas</title>
-      <link>https://www.reddit.com/r/SaaS/comments/1yg070v/which_is_better_claude_code_or_codex_for_building/</link>
-      <guid isPermaLink="false">6860a3e91575</guid>
-      <pubDate>Tue, 08 Dec 2026 15:35:54 +0000</pubDate>
+      <title>[62] We cut Git hosting to a managed cloud with speculative merge queues + CI minutes included — what would make you trial an alternative to GitHub?</title>
+      <link>https://www.reddit.com/r/devops/comments/1ygssx9/we_cut_git_hosting_to_a_managed_cloud_with/</link>
+      <guid isPermaLink="false">b9ea3a9309de</guid>
+      <pubDate>Wed, 09 Dec 2026 15:32:37 +0000</pubDate>
       <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 64/100 · DevTools &amp; Infrastructure · competitors: Claude, Supabase · 14.1h old. I’ve heard a lot about both, but lately I’ve noticed that opinions have been changing quite a bit. Some people say Codex gives you higher usage limits and more frequent resets, while others say Claude is better at coding.</description>
+      <description>Intent score 62/100 · DevTools &amp; Infrastructure · competitors: GitHub · 18.1h old. We cut Git hosting to a managed cloud with speculative merge queues + CI minutes included — what would make you trial an alternative to GitHub?</description>
     </item>
     <item>
-      <title>[63] Is shopify Best for ecommerce or WordPress?</title>
+      <title>[61] Is shopify Best for ecommerce or WordPress?</title>
       <link>https://www.reddit.com/r/Wordpress/comments/1yf39sa/is_shopify_best_for_ecommerce_or_wordpress/</link>
       <guid isPermaLink="false">cb744a2a77d4</guid>
       <pubDate>Mon, 07 Dec 2026 13:32:36 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 63/100 · Sales, Marketing &amp; CRM · competitors: WordPress, Shopify · 40.2h old. Hi everyone,
+      <description>Intent score 61/100 · Sales, Marketing &amp; CRM · competitors: WordPress, Shopify · 68.1h old. Hi everyone,
 
 I’m planning to build an e-commerce website and I'm a bit confused about which platform to choose: WordPress or Shopify.
 
 I’ve noticed that WordPress seems to be getting slower in terms of development, while Shopify is still improving and adding new features to its…</description>
     </item>
     <item>
-      <title>[61] Looking to replace Salesforce due to high licensing costs – recommendations?</title>
+      <title>[59] Looking to replace Salesforce due to high licensing costs – recommendations?</title>
       <link>https://www.reddit.com/r/salesforce/comments/1yfw77n/looking_to_replace_salesforce_due_to_high/</link>
       <guid isPermaLink="false">37d09398509f</guid>
       <pubDate>Tue, 08 Dec 2026 12:30:18 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 61/100 · Sales, Marketing &amp; CRM · competitors: Salesforce · 17.2h old. Looking to replace Salesforce due to high licensing costs – recommendations?</description>
+      <description>Intent score 59/100 · Sales, Marketing &amp; CRM · competitors: Salesforce · 45.1h old. Looking to replace Salesforce due to high licensing costs – recommendations?</description>
     </item>
     <item>
-      <title>[61] An Android App to block shorts/reels from social media apps (paid or free)</title>
-      <link>https://www.reddit.com/r/productivity/comments/1yfel3j/an_android_app_to_block_shortsreels_from_social/</link>
-      <guid isPermaLink="false">8e32a93acea8</guid>
-      <pubDate>Mon, 07 Dec 2026 21:04:01 +0000</pubDate>
-      <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 61/100 · SaaS &amp; Business Ops · competitors: none · 32.7h old. My child asked for help, as he is wasting a lot of time on reels/shorts on his Android phone.
+      <title>[55] Comparing SMS marketing platforms for automated cross-channel follow-ups</title>
+      <link>https://www.reddit.com/r/ecommerce/comments/1yh95il/comparing_sms_marketing_platforms_for_automated/</link>
+      <guid isPermaLink="false">970a079d20f3</guid>
+      <pubDate>Thu, 10 Dec 2026 03:46:05 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 55/100 · Sales, Marketing &amp; CRM · competitors: Klaviyo, Shopify · 5.8h old. I've helped a few clients choose an SMS platform, and a lot of it comes down to what they're already doing with email.
 
-I am looking for some cheap (paid) alternative to block YT and Instagram reels/shorts.</description>
+Most of the major SMS platforms can trigger texts based on cart and browse activity.</description>
     </item>
     <item>
-      <title>[56] [PROMO] - A FREE Alternative to WP Rocket ?</title>
+      <title>[55] Using tokens for anything</title>
+      <link>https://www.reddit.com/r/ExperiencedDevs/comments/1ygobi8/using_tokens_for_anything/</link>
+      <guid isPermaLink="false">8e9cc9610bd8</guid>
+      <pubDate>Wed, 09 Dec 2026 11:56:50 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 55/100 · DevTools &amp; Infrastructure · competitors: none · 21.7h old. So we are at the point where POs and PMs are using tokens to generate any tool and choose it as a standard across orgs.
+
+I'll give you a concrete fresh example : 
+
+We need a tool for sharing schemas(json, protobuf etc.) with external customers.</description>
+    </item>
+    <item>
+      <title>[53] What is one email infrastructure decision you wish you had made earlier when building your SaaS?</title>
+      <link>https://www.reddit.com/r/SaaS/comments/1ygsmew/what_is_one_email_infrastructure_decision_you/</link>
+      <guid isPermaLink="false">ffea53eec7a5</guid>
+      <pubDate>Wed, 09 Dec 2026 15:25:01 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 53/100 · DevTools &amp; Infrastructure · competitors: none · 18.2h old. Transactional email is easy to overlook when building a new SaaS product.
+
+
+
+Initially, sending a verification email or password reset link seems like a small feature.</description>
+    </item>
+    <item>
+      <title>[53] Book server</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1ygi41r/book_server/</link>
+      <guid isPermaLink="false">b0204f93be64</guid>
+      <pubDate>Wed, 09 Dec 2026 05:11:22 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 53/100 · DevTools &amp; Infrastructure · competitors: none · 28.4h old. Does anyone have suggestions for something like Kavita that does NOT REQUIRE docker/containers?
+
+  
+Ideally something with group reading features, and annotation support (though not deal breakers).</description>
+    </item>
+    <item>
+      <title>[52] [PROMO] - A FREE Alternative to WP Rocket ?</title>
       <link>https://www.reddit.com/r/Wordpress/comments/1yfr97i/promo_a_free_alternative_to_wp_rocket/</link>
       <guid isPermaLink="false">321d1e57b7db</guid>
       <pubDate>Tue, 08 Dec 2026 07:23:18 +0000</pubDate>
       <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 56/100 · DevTools &amp; Infrastructure · competitors: GitHub · 22.3h old. **MBR Performance v2.3.2** delivers advanced, tree-tier page caching, object caching (Memcached) and over 50 individual optimizations.
+      <description>Intent score 52/100 · DevTools &amp; Infrastructure · competitors: GitHub · 50.2h old. **MBR Performance v2.3.2** delivers advanced, tree-tier page caching, object caching (Memcached) and over 50 individual optimizations.
 
 ![img](t24d3mesba6i1 "A website served on shared hosting, built with Elementor Pro and with a stack of 14 plugins")</description>
+    </item>
+    <item>
+      <title>[52] Switching HRIS from ADP WFN [N/A]</title>
+      <link>https://www.reddit.com/r/humanresources/comments/1yfa4ea/switching_hris_from_adp_wfn_na/</link>
+      <guid isPermaLink="false">c1f47fbdf408</guid>
+      <pubDate>Mon, 07 Dec 2026 18:08:37 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 52/100 · SaaS &amp; Business Ops · competitors: BambooHR · 63.5h old. We currently use ADP WFN and they have been sucking!! Payroll is always a mess and last payroll they back paid employees for October even though their timecards were only approved for the 2 week pay period ( talk about a fucking headache all weekend clawing back $$$ 🙄).</description>
     </item>
   </channel>
 </rss>
