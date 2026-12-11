@@ -1,107 +1,219 @@
 {
   "brand": "IntentWire",
   "version": "1.0.0",
-  "generated_at": "2026-12-10T09:29:53Z",
+  "generated_at": "2026-12-11T10:53:07Z",
   "window_days": 3,
   "min_score": 50,
   "sources": [
     {
       "id": "hn",
       "label": "Hacker News",
-      "candidates": 221,
-      "seconds": 8.3,
+      "candidates": 225,
+      "seconds": 7.6,
       "status": "ok",
       "errors": []
     },
     {
       "id": "reddit",
       "label": "Reddit",
-      "candidates": 2304,
-      "seconds": 360.6,
+      "candidates": 2931,
+      "seconds": 239.7,
       "status": "partial",
       "errors": [
-        "reddit r/agency: request failed",
-        "reddit r/SEO: request failed",
-        "reddit r/hubspot: request failed",
-        "reddit r/airtable: request failed",
-        "reddit r/ClaudeAI: request failed"
+        "reddit r/Entrepreneur: request failed",
+        "reddit r/productivity: request failed",
+        "reddit r/jira: request failed",
+        "reddit r/LangChain: request failed"
       ]
     },
     {
       "id": "lobsters",
       "label": "Lobsters",
-      "candidates": 29,
-      "seconds": 0.2,
+      "candidates": 33,
+      "seconds": 0.5,
       "status": "ok",
       "errors": []
     }
   ],
   "stats": {
-    "raw_candidates": 2554,
-    "intent_candidates": 14,
-    "leads": 14,
-    "below_threshold": 3,
-    "duplicates_removed": 0,
+    "raw_candidates": 3189,
+    "intent_candidates": 16,
+    "leads": 15,
+    "below_threshold": 7,
+    "duplicates_removed": 1,
     "rejected": {
-      "no_intent": 1929,
-      "self_promo": 210,
-      "removed": 130,
-      "job_post": 117,
-      "comment_digression": 43,
-      "no_software_context": 36,
-      "not_an_ask": 30,
+      "no_intent": 2411,
+      "self_promo": 272,
+      "removed": 176,
+      "job_post": 127,
+      "comment_digression": 42,
+      "no_software_context": 41,
+      "not_an_ask": 39,
+      "content_marketing": 19,
+      "weak_context": 13,
       "no_context": 12,
-      "weak_context": 12,
-      "content_marketing": 8,
-      "spam": 5,
-      "link_farm": 5
+      "link_farm": 7,
+      "spam": 6,
+      "too_thin": 1
     },
     "by_niche": {
-      "ai-automation": 1,
-      "devtools-infra": 6,
-      "sales-marketing-crm": 4,
-      "saas-ops": 3
+      "ai-automation": 2,
+      "devtools-infra": 5,
+      "sales-marketing-crm": 6,
+      "saas-ops": 2
     },
     "by_source": {
-      "reddit": 14
+      "reddit": 15
     },
     "score_min": 50,
-    "score_median": 53,
-    "score_max": 62,
-    "avg_score": 54.7
+    "score_median": 57,
+    "score_max": 73,
+    "avg_score": 57.5
   },
   "leads": [
     {
-      "id": "6bd67bc85ac5",
-      "intent_score": 62,
-      "title": "Is AI actually helping you solve support request?",
-      "url": "https://www.reddit.com/r/SaaS/comments/1yhe14i/is_ai_actually_helping_you_solve_support_request/",
+      "id": "0c56f4b93b21",
+      "intent_score": 73,
+      "title": "I’m building an AI-powered alternative to traditional IT support. Would small businesses actually pay for this?",
+      "url": "https://www.reddit.com/r/SaaS/comments/1yhff5o/im_building_an_aipowered_alternative_to/",
       "source": "reddit",
       "source_label": "Reddit",
       "channel": "SaaS",
-      "author": "seoahebbie",
-      "created_at": "2026-12-10T08:42:25Z",
-      "age_hours": 0.9,
+      "author": "xandercodew",
+      "created_at": "2026-12-10T10:17:53Z",
+      "age_hours": 24.7,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "WordPress"
+      ],
+      "intent_phrases": [
+        "alternative to"
+      ],
+      "budget_signal": "pay for",
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 0,
+      "comments": 0,
+      "excerpt": "Hey everyone,\n\nI'm an IT infrastructure professional building LayerAssist, an AI-powered technical support platform for small businesses, freelancers and digital agencies.",
+      "collected_at": "2026-12-11T10:53:07Z"
+    },
+    {
+      "id": "de34edfef9e0",
+      "intent_score": 66,
+      "title": "What's the best way to gain buy-in for Notion for a company wanting to replace using excel spreadsheets and consolidate into one tool as opposed to using many like Asana, HubSpot and another tool for SOP libraries",
+      "url": "https://www.reddit.com/r/Notion/comments/1yhprxx/whats_the_best_way_to_gain_buyin_for_notion_for_a/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "Notion",
+      "author": "Bright-Midnight24",
+      "created_at": "2026-12-10T18:25:25Z",
+      "age_hours": 16.5,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
-        "Claude",
-        "Stripe"
+        "HubSpot",
+        "Notion",
+        "Asana"
       ],
       "intent_phrases": [
-        "which tool"
+        "any suggestions"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 1,
-      "comments": 0,
-      "excerpt": "Hi everyone,\n\nI'm a software engineer, and our team does two-week support rotations. On rotation, we pick up the complex requests that come in from CS and other teams.\n\nI use AI a lot, and I've solved plenty of hard support requests from scratch.",
-      "collected_at": "2026-12-10T09:29:53Z"
+      "points": 3,
+      "comments": 15,
+      "excerpt": "I remember a video by Thomas Frank back in the day that the best way to build buy in from a team or a company is to show the simplicity of the product. But not sure if that is a recommended route generally from the productivity community.",
+      "collected_at": "2026-12-11T10:53:07Z"
+    },
+    {
+      "id": "8e314b6fa933",
+      "intent_score": 62,
+      "title": "How do you check if ChatGPT recommends your SaaS?",
+      "url": "https://www.reddit.com/r/SaaS/comments/1yhpzyw/how_do_you_check_if_chatgpt_recommends_your_saas/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "SaaS",
+      "author": "Natural_Lunch_6286",
+      "created_at": "2026-12-10T18:34:45Z",
+      "age_hours": 16.4,
+      "niche": "ai-automation",
+      "niche_label": "AI & Automation",
+      "competitors": [
+        "ChatGPT",
+        "Perplexity"
+      ],
+      "intent_phrases": [
+        "best tool for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 3,
+      "comments": 9,
+      "excerpt": "I keep hearing that buyers ask ChatGPT or Perplexity \"what's the best tool for X\" instead of Googling. So I checked my own site and found surprises: robots.txt blocked some AI crawlers, key pages only rendered with JavaScript, and AI answers named competitors instead of us.",
+      "collected_at": "2026-12-11T10:53:07Z"
+    },
+    {
+      "id": "9509bf764611",
+      "intent_score": 61,
+      "title": "Any horror stories you can share about your experience with app builders? (i will not promote)",
+      "url": "https://www.reddit.com/r/startups/comments/1yhvoc1/any_horror_stories_you_can_share_about_your/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "startups",
+      "author": "Saver411",
+      "created_at": "2026-12-10T22:39:24Z",
+      "age_hours": 12.3,
+      "niche": "ai-automation",
+      "niche_label": "AI & Automation",
+      "competitors": [
+        "Claude",
+        "Replit",
+        "Lovable"
+      ],
+      "intent_phrases": [
+        "experience with"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 5,
+      "comments": 10,
+      "excerpt": "There are many app builders, and I have seen a few comments here and there where people shared things like how costly it got, how messy everything became, and how they eventually had to rebuild the app themselves with Claude, for example.",
+      "collected_at": "2026-12-11T10:53:07Z"
+    },
+    {
+      "id": "11a73d3e3274",
+      "intent_score": 60,
+      "title": "Shopify App - Stock Pool",
+      "url": "https://www.reddit.com/r/shopify/comments/1yhtzhm/shopify_app_stock_pool/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "shopify",
+      "author": "The_Hatem_Bomb",
+      "created_at": "2026-12-10T21:22:59Z",
+      "age_hours": 13.6,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Shopify"
+      ],
+      "intent_phrases": [
+        "looking for an app"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 4,
+      "comments": 8,
+      "excerpt": "I run a business on Shopify selling golf balls.\n\n  \nI sell some of the packs in various different pack quantities. \n\n  \nI'm looking for an app that can take a total number of golf balls, and automatically balance the stock levels for the various amounts.",
+      "collected_at": "2026-12-11T10:53:07Z"
     },
     {
       "id": "b9ea3a9309de",
-      "intent_score": 62,
+      "intent_score": 60,
       "title": "We cut Git hosting to a managed cloud with speculative merge queues + CI minutes included — what would make you trial an alternative to GitHub?",
       "url": "https://www.reddit.com/r/devops/comments/1ygssx9/we_cut_git_hosting_to_a_managed_cloud_with/",
       "source": "reddit",
@@ -109,7 +221,7 @@
       "channel": "devops",
       "author": "gitcore_obi",
       "created_at": "2026-12-09T15:32:37Z",
-      "age_hours": 18.1,
+      "age_hours": 43.4,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [
@@ -125,39 +237,36 @@
       "points": 1,
       "comments": 1,
       "excerpt": "",
-      "collected_at": "2026-12-10T09:29:53Z"
+      "collected_at": "2026-12-11T10:53:07Z"
     },
     {
-      "id": "cb744a2a77d4",
-      "intent_score": 61,
-      "title": "Is shopify Best for ecommerce or WordPress?",
-      "url": "https://www.reddit.com/r/Wordpress/comments/1yf39sa/is_shopify_best_for_ecommerce_or_wordpress/",
+      "id": "0e81b78558e2",
+      "intent_score": 59,
+      "title": "Possible to self-host an email archive with Gmail quality search?",
+      "url": "https://www.reddit.com/r/selfhosted/comments/1yhvbo6/possible_to_selfhost_an_email_archive_with_gmail/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "Wordpress",
-      "author": "Life-Initial5081",
-      "created_at": "2026-12-07T13:32:36Z",
-      "age_hours": 68.1,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "WordPress",
-        "Shopify"
-      ],
+      "channel": "selfhosted",
+      "author": "sowhatidoit",
+      "created_at": "2026-12-10T22:23:05Z",
+      "age_hours": 12.6,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [],
       "intent_phrases": [
-        "which platform"
+        "what would you recommend"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 14,
-      "comments": 61,
-      "excerpt": "Hi everyone,\n\nI’m planning to build an e-commerce website and I'm a bit confused about which platform to choose: WordPress or Shopify.\n\nI’ve noticed that WordPress seems to be getting slower in terms of development, while Shopify is still improving and adding new features to its…",
-      "collected_at": "2026-12-10T09:29:53Z"
+      "points": 18,
+      "comments": 41,
+      "excerpt": "I'm looking to self-host an archive of 20 years of Gmail history, with no requirement to send or receive emails. Has anyone achieved Gmail-quality full-text search on a local-only mail server accessible via IMAP on local clients?",
+      "collected_at": "2026-12-11T10:53:07Z"
     },
     {
       "id": "37d09398509f",
-      "intent_score": 59,
+      "intent_score": 57,
       "title": "Looking to replace Salesforce due to high licensing costs – recommendations?",
       "url": "https://www.reddit.com/r/salesforce/comments/1yfw77n/looking_to_replace_salesforce_due_to_high/",
       "source": "reddit",
@@ -165,7 +274,7 @@
       "channel": "salesforce",
       "author": "Heena8",
       "created_at": "2026-12-08T12:30:18Z",
-      "age_hours": 45.1,
+      "age_hours": 70.4,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -180,11 +289,36 @@
       "points": 0,
       "comments": 0,
       "excerpt": "",
-      "collected_at": "2026-12-10T09:29:53Z"
+      "collected_at": "2026-12-11T10:53:07Z"
+    },
+    {
+      "id": "5852aa044707",
+      "intent_score": 55,
+      "title": "I'm New to SEO – What Should I Learn to Build Deep Knowledge?",
+      "url": "https://www.reddit.com/r/SEO/comments/1yhdi4b/im_new_to_seo_what_should_i_learn_to_build_deep/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "SEO",
+      "author": "priyavkum",
+      "created_at": "2026-12-10T08:06:08Z",
+      "age_hours": 26.9,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
+      "intent_phrases": [
+        "which tool"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 3,
+      "comments": 11,
+      "excerpt": "Hi everyone,\n\nI am a beginner in SEO. I've heard that learning never really ends in SEO because once you understand one concept, you discover more advanced topics and keep learning something new.",
+      "collected_at": "2026-12-11T10:53:07Z"
     },
     {
       "id": "970a079d20f3",
-      "intent_score": 55,
+      "intent_score": 54,
       "title": "Comparing SMS marketing platforms for automated cross-channel follow-ups",
       "url": "https://www.reddit.com/r/ecommerce/comments/1yh95il/comparing_sms_marketing_platforms_for_automated/",
       "source": "reddit",
@@ -192,7 +326,7 @@
       "channel": "ecommerce",
       "author": "Content_Most2673",
       "created_at": "2026-12-10T03:46:05Z",
-      "age_hours": 5.8,
+      "age_hours": 31.2,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -205,14 +339,14 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 1,
-      "comments": 1,
+      "points": 0,
+      "comments": 3,
       "excerpt": "I've helped a few clients choose an SMS platform, and a lot of it comes down to what they're already doing with email.\n\nMost of the major SMS platforms can trigger texts based on cart and browse activity.",
-      "collected_at": "2026-12-10T09:29:53Z"
+      "collected_at": "2026-12-11T10:53:07Z"
     },
     {
       "id": "8e9cc9610bd8",
-      "intent_score": 55,
+      "intent_score": 53,
       "title": "Using tokens for anything",
       "url": "https://www.reddit.com/r/ExperiencedDevs/comments/1ygobi8/using_tokens_for_anything/",
       "source": "reddit",
@@ -220,7 +354,7 @@
       "channel": "ExperiencedDevs",
       "author": "GenericBit",
       "created_at": "2026-12-09T11:56:50Z",
-      "age_hours": 21.7,
+      "age_hours": 47.0,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [],
@@ -233,36 +367,36 @@
       "points": 1,
       "comments": 2,
       "excerpt": "So we are at the point where POs and PMs are using tokens to generate any tool and choose it as a standard across orgs.\n\nI'll give you a concrete fresh example : \n\nWe need a tool for sharing schemas(json, protobuf etc.) with external customers.",
-      "collected_at": "2026-12-10T09:29:53Z"
+      "collected_at": "2026-12-11T10:53:07Z"
     },
     {
-      "id": "ffea53eec7a5",
-      "intent_score": 53,
-      "title": "What is one email infrastructure decision you wish you had made earlier when building your SaaS?",
-      "url": "https://www.reddit.com/r/SaaS/comments/1ygsmew/what_is_one_email_infrastructure_decision_you/",
+      "id": "6de4ab7098ae",
+      "intent_score": 51,
+      "title": "Small business owners: What has been your experience with Facebook and Instagram ads?",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1yhue17/small_business_owners_what_has_been_your/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "SaaS",
-      "author": "zombiesloth95",
-      "created_at": "2026-12-09T15:25:01Z",
-      "age_hours": 18.2,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
+      "channel": "smallbusiness",
+      "author": "Consistent-Amoeba456",
+      "created_at": "2026-12-10T21:41:07Z",
+      "age_hours": 13.3,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
       "competitors": [],
       "intent_phrases": [
-        "what would you recommend"
+        "experience with"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 5,
-      "comments": 10,
-      "excerpt": "Transactional email is easy to overlook when building a new SaaS product.\n\n\n\nInitially, sending a verification email or password reset link seems like a small feature.",
-      "collected_at": "2026-12-10T09:29:53Z"
+      "points": 1,
+      "comments": 2,
+      "excerpt": "Hi everyone!\n\nI'm a student from Latvia currently conducting a scientific research project on how Meta Ads (Facebook and Instagram advertising) can contribute to the competitiveness of startups and small businesses.",
+      "collected_at": "2026-12-11T10:53:07Z"
     },
     {
       "id": "b0204f93be64",
-      "intent_score": 53,
+      "intent_score": 51,
       "title": "Book server",
       "url": "https://www.reddit.com/r/selfhosted/comments/1ygi41r/book_server/",
       "source": "reddit",
@@ -270,7 +404,7 @@
       "channel": "selfhosted",
       "author": "DDell313",
       "created_at": "2026-12-09T05:11:22Z",
-      "age_hours": 28.4,
+      "age_hours": 53.8,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [],
@@ -281,170 +415,59 @@
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 0,
-      "comments": 44,
+      "comments": 45,
       "excerpt": "Does anyone have suggestions for something like Kavita that does NOT REQUIRE docker/containers?\n\n  \nIdeally something with group reading features, and annotation support (though not deal breakers).",
-      "collected_at": "2026-12-10T09:29:53Z"
+      "collected_at": "2026-12-11T10:53:07Z"
     },
     {
-      "id": "321d1e57b7db",
-      "intent_score": 52,
-      "title": "[PROMO] - A FREE Alternative to WP Rocket ?",
-      "url": "https://www.reddit.com/r/Wordpress/comments/1yfr97i/promo_a_free_alternative_to_wp_rocket/",
+      "id": "5524d0f622ad",
+      "intent_score": 50,
+      "title": "Got into Target as a Product Manager",
+      "url": "https://www.reddit.com/r/ProductManagement/comments/1yhkw7g/got_into_target_as_a_product_manager/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "Wordpress",
-      "author": "Individual_Soft3318",
-      "created_at": "2026-12-08T07:23:18Z",
-      "age_hours": 50.2,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "GitHub"
-      ],
-      "intent_phrases": [
-        "alternative to"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 0,
-      "excerpt": "**MBR Performance v2.3.2** delivers advanced, tree-tier page caching, object caching (Memcached) and over 50 individual optimizations.\n\n![img](t24d3mesba6i1 \"A website served on shared hosting, built with Elementor Pro and with a stack of 14 plugins\")",
-      "collected_at": "2026-12-10T09:29:53Z"
-    },
-    {
-      "id": "c1f47fbdf408",
-      "intent_score": 52,
-      "title": "Switching HRIS from ADP WFN [N/A]",
-      "url": "https://www.reddit.com/r/humanresources/comments/1yfa4ea/switching_hris_from_adp_wfn_na/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "humanresources",
-      "author": "Embarrassed-Donut438",
-      "created_at": "2026-12-07T18:08:37Z",
-      "age_hours": 63.5,
+      "channel": "ProductManagement",
+      "author": "RoyalImprovement6801",
+      "created_at": "2026-12-10T15:06:36Z",
+      "age_hours": 19.8,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
-      "competitors": [
-        "BambooHR"
-      ],
+      "competitors": [],
       "intent_phrases": [
-        "looking for recommendations"
+        "recommendations for"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 1,
       "comments": 0,
-      "excerpt": "We currently use ADP WFN and they have been sucking!! Payroll is always a mess and last payroll they back paid employees for October even though their timecards were only approved for the 2 week pay period ( talk about a fucking headache all weekend clawing back $$$ 🙄).",
-      "collected_at": "2026-12-10T09:29:53Z"
+      "excerpt": "Hi everyone,\n\nI recently joined Target as a Product Manager. My background is in fintech, and I'm now working to build deep expertise in AI as it applies to e-commerce and retail, especially recommendation systems, search and ranking, and personalisation.",
+      "collected_at": "2026-12-11T10:53:07Z"
     },
     {
-      "id": "b1713dcd5d22",
-      "intent_score": 51,
-      "title": "Who will control the AI agents that control other AI agents?",
-      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yhauik/who_will_control_the_ai_agents_that_control_other/",
+      "id": "fcaad6098684",
+      "intent_score": 50,
+      "title": "Ugreen 4-bay NAS any good self-host recommendations ?",
+      "url": "https://www.reddit.com/r/selfhosted/comments/1yh903h/ugreen_4bay_nas_any_good_selfhost_recommendations/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "ChatGPTCoding",
-      "author": "atobroo_dev",
-      "created_at": "2026-12-10T05:19:45Z",
-      "age_hours": 4.3,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
+      "channel": "selfhosted",
+      "author": "HugeAd4170",
+      "created_at": "2026-12-10T03:37:42Z",
+      "age_hours": 31.3,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
       "competitors": [],
       "intent_phrases": [
-        "need something like"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 2,
-      "excerpt": "AI already writes more code than people can read. In a year or two there will be so much of it that checking every line will be impossible. Developers will stop looking at code and start looking at the system from above, like a map.\n\nBut then who catches the mistakes?",
-      "collected_at": "2026-12-10T09:29:53Z"
-    },
-    {
-      "id": "a142dce2785f",
-      "intent_score": 51,
-      "title": "What are you guys using for video outreach? Looking for Loom alternatives",
-      "url": "https://www.reddit.com/r/SaaS/comments/1yh9vj2/what_are_you_guys_using_for_video_outreach/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "SaaS",
-      "author": "VinegarStrokes_",
-      "created_at": "2026-12-10T04:25:19Z",
-      "age_hours": 5.2,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "HeyGen",
-        "Outreach",
-        "Loom"
-      ],
-      "intent_phrases": [
-        "alternatives to",
-        "which platform"
+        "any recommendations"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 0,
-      "comments": 0,
-      "excerpt": "I’ve been looking at alternatives to Loom and figured I’d see what people here are using.\n\nI’ve used Loom for a while, mostly for screen recordings and walkthroughs.",
-      "collected_at": "2026-12-10T09:29:53Z"
-    },
-    {
-      "id": "3daf9c862616",
-      "intent_score": 50,
-      "title": "How did you get your business name known in the early days? LinkedIn, socials, and what's worth paying for? (I will not promote)",
-      "url": "https://www.reddit.com/r/startups/comments/1yh0bhg/how_did_you_get_your_business_name_known_in_the/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "startups",
-      "author": "Few-Detective-466",
-      "created_at": "2026-12-09T20:39:06Z",
-      "age_hours": 12.9,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "worth paying for"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 19,
-      "excerpt": "Hey everyone,\n\nI'm launching an API software company and my biggest challenge right now is getting the business name in front of people. Nobody knows we exist yet.\n\nContext:\n\n* Stage: just launched\n* Target customers: teams building AI into their products",
-      "collected_at": "2026-12-10T09:29:53Z"
-    },
-    {
-      "id": "f4f9a1385bca",
-      "intent_score": 50,
-      "title": "When should you switch from a jira test management plugin to a dedicated tool?",
-      "url": "https://www.reddit.com/r/jira/comments/1yfwiuc/when_should_you_switch_from_a_jira_test/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "jira",
-      "author": "silph-fruita",
-      "created_at": "2026-12-08T12:47:49Z",
-      "age_hours": 44.8,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "Jira"
-      ],
-      "intent_phrases": [
-        "switch from"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 2,
-      "comments": 11,
-      "excerpt": "Counted yesterday. 11 custom fields, 4 workflows, and 2 dashboards our jira admin built just so qa can answer whats left to test for this release.\n\nAnd still it kinda works?? We’re 3 teams on jira test management plugins & for a long time it was fine.",
-      "collected_at": "2026-12-10T09:29:53Z"
+      "comments": 6,
+      "excerpt": "Running Immich and Home Assistant on my NAS. Looking at Paperless-ngx next for documents.\n\nWhat else is actually worth self-hosting on similar hardware? Looking for useful, regularly used stuff.",
+      "collected_at": "2026-12-11T10:53:07Z"
     }
   ]
 }
