@@ -1,106 +1,133 @@
 {
   "brand": "IntentWire",
   "version": "1.0.0",
-  "generated_at": "2026-12-11T10:53:07Z",
+  "generated_at": "2026-12-12T11:00:30Z",
   "window_days": 3,
   "min_score": 50,
   "sources": [
     {
       "id": "hn",
       "label": "Hacker News",
-      "candidates": 225,
-      "seconds": 7.6,
+      "candidates": 201,
+      "seconds": 137.2,
       "status": "ok",
       "errors": []
     },
     {
       "id": "reddit",
       "label": "Reddit",
-      "candidates": 2931,
-      "seconds": 239.7,
+      "candidates": 2353,
+      "seconds": 374.6,
       "status": "partial",
       "errors": [
-        "reddit r/Entrepreneur: request failed",
-        "reddit r/productivity: request failed",
-        "reddit r/jira: request failed",
-        "reddit r/LangChain: request failed"
+        "reddit r/devops: request failed",
+        "reddit r/ExperiencedDevs: request failed",
+        "reddit r/airtable: request failed",
+        "reddit r/asana: request failed",
+        "reddit r/automation: request failed"
       ]
     },
     {
       "id": "lobsters",
       "label": "Lobsters",
-      "candidates": 33,
-      "seconds": 0.5,
+      "candidates": 35,
+      "seconds": 0.4,
       "status": "ok",
       "errors": []
     }
   ],
   "stats": {
-    "raw_candidates": 3189,
-    "intent_candidates": 16,
-    "leads": 15,
+    "raw_candidates": 2589,
+    "intent_candidates": 13,
+    "leads": 12,
     "below_threshold": 7,
     "duplicates_removed": 1,
     "rejected": {
-      "no_intent": 2411,
-      "self_promo": 272,
-      "removed": 176,
-      "job_post": 127,
-      "comment_digression": 42,
-      "no_software_context": 41,
-      "not_an_ask": 39,
-      "content_marketing": 19,
-      "weak_context": 13,
-      "no_context": 12,
-      "link_farm": 7,
-      "spam": 6,
-      "too_thin": 1
+      "no_intent": 2030,
+      "self_promo": 192,
+      "job_post": 105,
+      "removed": 68,
+      "comment_digression": 48,
+      "not_an_ask": 37,
+      "no_software_context": 30,
+      "weak_context": 18,
+      "no_context": 14,
+      "content_marketing": 9,
+      "link_farm": 8,
+      "spam": 8,
+      "too_thin": 2
     },
     "by_niche": {
-      "ai-automation": 2,
+      "ai-automation": 1,
       "devtools-infra": 5,
-      "sales-marketing-crm": 6,
-      "saas-ops": 2
+      "sales-marketing-crm": 3,
+      "saas-ops": 3
     },
     "by_source": {
-      "reddit": 15
+      "reddit": 12
     },
-    "score_min": 50,
-    "score_median": 57,
-    "score_max": 73,
-    "avg_score": 57.5
+    "score_min": 51,
+    "score_median": 60,
+    "score_max": 75,
+    "avg_score": 60.1
   },
   "leads": [
     {
-      "id": "0c56f4b93b21",
-      "intent_score": 73,
-      "title": "I’m building an AI-powered alternative to traditional IT support. Would small businesses actually pay for this?",
-      "url": "https://www.reddit.com/r/SaaS/comments/1yhff5o/im_building_an_aipowered_alternative_to/",
+      "id": "93b51456ed7d",
+      "intent_score": 75,
+      "title": "Selfhosted alternatives to Letterboxd -- NOT just tracking software",
+      "url": "https://www.reddit.com/r/selfhosted/comments/1yiz1ky/selfhosted_alternatives_to_letterboxd_not_just/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "SaaS",
-      "author": "xandercodew",
-      "created_at": "2026-12-10T10:17:53Z",
-      "age_hours": 24.7,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
+      "channel": "selfhosted",
+      "author": "videodante",
+      "created_at": "2026-12-12T08:23:47Z",
+      "age_hours": 2.7,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
       "competitors": [
-        "WordPress"
+        "GitHub"
       ],
       "intent_phrases": [
-        "alternative to"
+        "alternatives to",
+        "experience with"
       ],
-      "budget_signal": "pay for",
+      "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 0,
-      "comments": 0,
-      "excerpt": "Hey everyone,\n\nI'm an IT infrastructure professional building LayerAssist, an AI-powered technical support platform for small businesses, freelancers and digital agencies.",
-      "collected_at": "2026-12-11T10:53:07Z"
+      "points": 5,
+      "comments": 5,
+      "excerpt": "Hello. I know I am not the first person to bring this up, but I am looking for a selfhosted alternative for Letterboxd and I'm curious if I am missing any obvious options.",
+      "collected_at": "2026-12-12T11:00:30Z"
+    },
+    {
+      "id": "07cf4aa91b5a",
+      "intent_score": 64,
+      "title": "Recommendations for a company to get caught up on bookkeeping and back taxes?",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1yihvgl/recommendations_for_a_company_to_get_caught_up_on/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "smallbusiness",
+      "author": "More_Comfortable_614",
+      "created_at": "2026-12-11T17:55:30Z",
+      "age_hours": 17.2,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "recommendations for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 16,
+      "excerpt": "I own a small  repair and mobile service business in Georgia (LLC). Business has been busy, and I let the books and taxes slide further behind than I'd like to admit.",
+      "collected_at": "2026-12-12T11:00:30Z"
     },
     {
       "id": "de34edfef9e0",
-      "intent_score": 66,
+      "intent_score": 64,
       "title": "What's the best way to gain buy-in for Notion for a company wanting to replace using excel spreadsheets and consolidate into one tool as opposed to using many like Asana, HubSpot and another tool for SOP libraries",
       "url": "https://www.reddit.com/r/Notion/comments/1yhprxx/whats_the_best_way_to_gain_buyin_for_notion_for_a/",
       "source": "reddit",
@@ -108,7 +135,7 @@
       "channel": "Notion",
       "author": "Bright-Midnight24",
       "created_at": "2026-12-10T18:25:25Z",
-      "age_hours": 16.5,
+      "age_hours": 40.7,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
@@ -123,41 +150,94 @@
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 3,
-      "comments": 15,
+      "comments": 18,
       "excerpt": "I remember a video by Thomas Frank back in the day that the best way to build buy in from a team or a company is to show the simplicity of the product. But not sure if that is a recommended route generally from the productivity community.",
-      "collected_at": "2026-12-11T10:53:07Z"
+      "collected_at": "2026-12-12T11:00:30Z"
     },
     {
-      "id": "8e314b6fa933",
-      "intent_score": 62,
-      "title": "How do you check if ChatGPT recommends your SaaS?",
-      "url": "https://www.reddit.com/r/SaaS/comments/1yhpzyw/how_do_you_check_if_chatgpt_recommends_your_saas/",
+      "id": "7eaf441ea232",
+      "intent_score": 63,
+      "title": "Not a dev, so what's the best vibe coding platform with a secure backend?",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yi4348/not_a_dev_so_whats_the_best_vibe_coding_platform/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "SaaS",
-      "author": "Natural_Lunch_6286",
-      "created_at": "2026-12-10T18:34:45Z",
-      "age_hours": 16.4,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
+      "channel": "ChatGPTCoding",
+      "author": "HotBarnacley",
+      "created_at": "2026-12-11T05:49:33Z",
+      "age_hours": 29.3,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
       "competitors": [
-        "ChatGPT",
-        "Perplexity"
+        "Supabase"
       ],
       "intent_phrases": [
-        "best tool for"
+        "which platform"
+      ],
+      "budget_signal": null,
+      "team_size_signal": "20 person",
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 8,
+      "excerpt": "I run ops at a 20 person staffing agency. I want to build a candidate tracker that recruiters and a few clients can log into.\n\nI tried a couple of AI builders and the front end part was fun. Then I read that a Supabase service\\_role key skips RLS if it ends up in client code.",
+      "collected_at": "2026-12-12T11:00:30Z"
+    },
+    {
+      "id": "a653acadccde",
+      "intent_score": 60,
+      "title": "Looking to transition into Cloud Administration – Where should I start?",
+      "url": "https://www.reddit.com/r/sysadmin/comments/1yix7bn/looking_to_transition_into_cloud_administration/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "sysadmin",
+      "author": "twi2zy",
+      "created_at": "2026-12-12T06:25:09Z",
+      "age_hours": 4.7,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [
+        "AWS",
+        "Azure"
+      ],
+      "intent_phrases": [
+        "would recommend",
+        "move away from"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 3,
-      "comments": 9,
-      "excerpt": "I keep hearing that buyers ask ChatGPT or Perplexity \"what's the best tool for X\" instead of Googling. So I checked my own site and found surprises: robots.txt blocked some AI crawlers, key pages only rendered with JavaScript, and AI answers named competitors instead of us.",
-      "collected_at": "2026-12-11T10:53:07Z"
+      "points": 2,
+      "comments": 2,
+      "excerpt": "Hi everyone,  \nI’ve been working in the telecom industry for around 4 years, mainly in Data Engineering and Data Analytics.  \nI’m currently considering a career transition into **Cloud Administration**, as I’d like to move away from software development and focus more on infrastr…",
+      "collected_at": "2026-12-12T11:00:30Z"
+    },
+    {
+      "id": "d23f883d813d",
+      "intent_score": 60,
+      "title": "Has anyone been using Qualys TotalAppSec?",
+      "url": "https://www.reddit.com/r/cybersecurity/comments/1yiwadr/has_anyone_been_using_qualys_totalappsec/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "cybersecurity",
+      "author": "Ok_Macaroon7903",
+      "created_at": "2026-12-12T05:29:07Z",
+      "age_hours": 5.6,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [],
+      "intent_phrases": [
+        "we are evaluating"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 2,
+      "comments": 0,
+      "excerpt": "We are evaluating dast tools and wanted to hear your thoughts.\n\nHow are you using it in your current workflow?\n\nWhich other tools are you using along it?\n\nHow easy is it to use the tool?\n\nDo you find a lot of false positives?\n\nIs TruRisk really worth it?",
+      "collected_at": "2026-12-12T11:00:30Z"
     },
     {
       "id": "9509bf764611",
-      "intent_score": 61,
+      "intent_score": 59,
       "title": "Any horror stories you can share about your experience with app builders? (i will not promote)",
       "url": "https://www.reddit.com/r/startups/comments/1yhvoc1/any_horror_stories_you_can_share_about_your/",
       "source": "reddit",
@@ -165,7 +245,7 @@
       "channel": "startups",
       "author": "Saver411",
       "created_at": "2026-12-10T22:39:24Z",
-      "age_hours": 12.3,
+      "age_hours": 36.5,
       "niche": "ai-automation",
       "niche_label": "AI & Automation",
       "competitors": [
@@ -182,11 +262,11 @@
       "points": 5,
       "comments": 10,
       "excerpt": "There are many app builders, and I have seen a few comments here and there where people shared things like how costly it got, how messy everything became, and how they eventually had to rebuild the app themselves with Claude, for example.",
-      "collected_at": "2026-12-11T10:53:07Z"
+      "collected_at": "2026-12-12T11:00:30Z"
     },
     {
       "id": "11a73d3e3274",
-      "intent_score": 60,
+      "intent_score": 59,
       "title": "Shopify App - Stock Pool",
       "url": "https://www.reddit.com/r/shopify/comments/1yhtzhm/shopify_app_stock_pool/",
       "source": "reddit",
@@ -194,7 +274,7 @@
       "channel": "shopify",
       "author": "The_Hatem_Bomb",
       "created_at": "2026-12-10T21:22:59Z",
-      "age_hours": 13.6,
+      "age_hours": 37.7,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -206,42 +286,14 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 4,
-      "comments": 8,
+      "points": 6,
+      "comments": 28,
       "excerpt": "I run a business on Shopify selling golf balls.\n\n  \nI sell some of the packs in various different pack quantities. \n\n  \nI'm looking for an app that can take a total number of golf balls, and automatically balance the stock levels for the various amounts.",
-      "collected_at": "2026-12-11T10:53:07Z"
-    },
-    {
-      "id": "b9ea3a9309de",
-      "intent_score": 60,
-      "title": "We cut Git hosting to a managed cloud with speculative merge queues + CI minutes included — what would make you trial an alternative to GitHub?",
-      "url": "https://www.reddit.com/r/devops/comments/1ygssx9/we_cut_git_hosting_to_a_managed_cloud_with/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "devops",
-      "author": "gitcore_obi",
-      "created_at": "2026-12-09T15:32:37Z",
-      "age_hours": 43.4,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "GitHub"
-      ],
-      "intent_phrases": [
-        "alternative to",
-        "an alternative"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 1,
-      "excerpt": "",
-      "collected_at": "2026-12-11T10:53:07Z"
+      "collected_at": "2026-12-12T11:00:30Z"
     },
     {
       "id": "0e81b78558e2",
-      "intent_score": 59,
+      "intent_score": 58,
       "title": "Possible to self-host an email archive with Gmail quality search?",
       "url": "https://www.reddit.com/r/selfhosted/comments/1yhvbo6/possible_to_selfhost_an_email_archive_with_gmail/",
       "source": "reddit",
@@ -249,7 +301,7 @@
       "channel": "selfhosted",
       "author": "sowhatidoit",
       "created_at": "2026-12-10T22:23:05Z",
-      "age_hours": 12.6,
+      "age_hours": 36.7,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [],
@@ -259,41 +311,41 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 18,
-      "comments": 41,
+      "points": 39,
+      "comments": 70,
       "excerpt": "I'm looking to self-host an archive of 20 years of Gmail history, with no requirement to send or receive emails. Has anyone achieved Gmail-quality full-text search on a local-only mail server accessible via IMAP on local clients?",
-      "collected_at": "2026-12-11T10:53:07Z"
+      "collected_at": "2026-12-12T11:00:30Z"
     },
     {
-      "id": "37d09398509f",
-      "intent_score": 57,
-      "title": "Looking to replace Salesforce due to high licensing costs – recommendations?",
-      "url": "https://www.reddit.com/r/salesforce/comments/1yfw77n/looking_to_replace_salesforce_due_to_high/",
+      "id": "6139b182cd2e",
+      "intent_score": 54,
+      "title": "How do you manage multiple clients when you're handling website development, SEO, social media and content creation yourself?",
+      "url": "https://www.reddit.com/r/SEO/comments/1yi89cn/how_do_you_manage_multiple_clients_when_youre/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "salesforce",
-      "author": "Heena8",
-      "created_at": "2026-12-08T12:30:18Z",
-      "age_hours": 70.4,
+      "channel": "SEO",
+      "author": "Spyraabizz",
+      "created_at": "2026-12-11T10:23:19Z",
+      "age_hours": 24.7,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
-        "Salesforce"
+        "WordPress"
       ],
       "intent_phrases": [
-        "looking to replace"
+        "which tool"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 0,
-      "comments": 0,
-      "excerpt": "",
-      "collected_at": "2026-12-11T10:53:07Z"
+      "points": 4,
+      "comments": 14,
+      "excerpt": "I'm currently handling multiple digital marketing tasks, including WordPress website development, SEO, keyword research, social media management, content creation and graphic design.",
+      "collected_at": "2026-12-12T11:00:30Z"
     },
     {
       "id": "5852aa044707",
-      "intent_score": 55,
+      "intent_score": 54,
       "title": "I'm New to SEO – What Should I Learn to Build Deep Knowledge?",
       "url": "https://www.reddit.com/r/SEO/comments/1yhdi4b/im_new_to_seo_what_should_i_learn_to_build_deep/",
       "source": "reddit",
@@ -301,7 +353,7 @@
       "channel": "SEO",
       "author": "priyavkum",
       "created_at": "2026-12-10T08:06:08Z",
-      "age_hours": 26.9,
+      "age_hours": 51.0,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [],
@@ -312,162 +364,35 @@
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 3,
-      "comments": 11,
+      "comments": 15,
       "excerpt": "Hi everyone,\n\nI am a beginner in SEO. I've heard that learning never really ends in SEO because once you understand one concept, you discover more advanced topics and keep learning something new.",
-      "collected_at": "2026-12-11T10:53:07Z"
+      "collected_at": "2026-12-12T11:00:30Z"
     },
     {
-      "id": "970a079d20f3",
-      "intent_score": 54,
-      "title": "Comparing SMS marketing platforms for automated cross-channel follow-ups",
-      "url": "https://www.reddit.com/r/ecommerce/comments/1yh95il/comparing_sms_marketing_platforms_for_automated/",
+      "id": "382eca38b33c",
+      "intent_score": 51,
+      "title": "Bulk label printing without slowing down packing?",
+      "url": "https://www.reddit.com/r/ecommerce/comments/1yiy3hq/bulk_label_printing_without_slowing_down_packing/",
       "source": "reddit",
       "source_label": "Reddit",
       "channel": "ecommerce",
-      "author": "Content_Most2673",
-      "created_at": "2026-12-10T03:46:05Z",
-      "age_hours": 31.2,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "Klaviyo",
-        "Shopify"
-      ],
-      "intent_phrases": [
-        "comparing"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 3,
-      "excerpt": "I've helped a few clients choose an SMS platform, and a lot of it comes down to what they're already doing with email.\n\nMost of the major SMS platforms can trigger texts based on cart and browse activity.",
-      "collected_at": "2026-12-11T10:53:07Z"
-    },
-    {
-      "id": "8e9cc9610bd8",
-      "intent_score": 53,
-      "title": "Using tokens for anything",
-      "url": "https://www.reddit.com/r/ExperiencedDevs/comments/1ygobi8/using_tokens_for_anything/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "ExperiencedDevs",
-      "author": "GenericBit",
-      "created_at": "2026-12-09T11:56:50Z",
-      "age_hours": 47.0,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [],
-      "intent_phrases": [
-        "need a tool"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 2,
-      "excerpt": "So we are at the point where POs and PMs are using tokens to generate any tool and choose it as a standard across orgs.\n\nI'll give you a concrete fresh example : \n\nWe need a tool for sharing schemas(json, protobuf etc.) with external customers.",
-      "collected_at": "2026-12-11T10:53:07Z"
-    },
-    {
-      "id": "6de4ab7098ae",
-      "intent_score": 51,
-      "title": "Small business owners: What has been your experience with Facebook and Instagram ads?",
-      "url": "https://www.reddit.com/r/smallbusiness/comments/1yhue17/small_business_owners_what_has_been_your/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "smallbusiness",
-      "author": "Consistent-Amoeba456",
-      "created_at": "2026-12-10T21:41:07Z",
-      "age_hours": 13.3,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [],
-      "intent_phrases": [
-        "experience with"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 2,
-      "excerpt": "Hi everyone!\n\nI'm a student from Latvia currently conducting a scientific research project on how Meta Ads (Facebook and Instagram advertising) can contribute to the competitiveness of startups and small businesses.",
-      "collected_at": "2026-12-11T10:53:07Z"
-    },
-    {
-      "id": "b0204f93be64",
-      "intent_score": 51,
-      "title": "Book server",
-      "url": "https://www.reddit.com/r/selfhosted/comments/1ygi41r/book_server/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "selfhosted",
-      "author": "DDell313",
-      "created_at": "2026-12-09T05:11:22Z",
-      "age_hours": 53.8,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [],
-      "intent_phrases": [
-        "suggestions for"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 45,
-      "excerpt": "Does anyone have suggestions for something like Kavita that does NOT REQUIRE docker/containers?\n\n  \nIdeally something with group reading features, and annotation support (though not deal breakers).",
-      "collected_at": "2026-12-11T10:53:07Z"
-    },
-    {
-      "id": "5524d0f622ad",
-      "intent_score": 50,
-      "title": "Got into Target as a Product Manager",
-      "url": "https://www.reddit.com/r/ProductManagement/comments/1yhkw7g/got_into_target_as_a_product_manager/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "ProductManagement",
-      "author": "RoyalImprovement6801",
-      "created_at": "2026-12-10T15:06:36Z",
-      "age_hours": 19.8,
+      "author": "spamhat3r",
+      "created_at": "2026-12-12T07:21:33Z",
+      "age_hours": 3.8,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
       "intent_phrases": [
+        "any recommendations",
         "recommendations for"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 1,
-      "comments": 0,
-      "excerpt": "Hi everyone,\n\nI recently joined Target as a Product Manager. My background is in fintech, and I'm now working to build deep expertise in AI as it applies to e-commerce and retail, especially recommendation systems, search and ranking, and personalisation.",
-      "collected_at": "2026-12-11T10:53:07Z"
-    },
-    {
-      "id": "fcaad6098684",
-      "intent_score": 50,
-      "title": "Ugreen 4-bay NAS any good self-host recommendations ?",
-      "url": "https://www.reddit.com/r/selfhosted/comments/1yh903h/ugreen_4bay_nas_any_good_selfhost_recommendations/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "selfhosted",
-      "author": "HugeAd4170",
-      "created_at": "2026-12-10T03:37:42Z",
-      "age_hours": 31.3,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [],
-      "intent_phrases": [
-        "any recommendations"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 6,
-      "excerpt": "Running Immich and Home Assistant on my NAS. Looking at Paperless-ngx next for documents.\n\nWhat else is actually worth self-hosting on similar hardware? Looking for useful, regularly used stuff.",
-      "collected_at": "2026-12-11T10:53:07Z"
+      "comments": 2,
+      "excerpt": "When we get a surge of orders on Monday mornings, printing labels one by one or waiting on clunky batch tools slows down our whole packing table.",
+      "collected_at": "2026-12-12T11:00:30Z"
     }
   ]
 }

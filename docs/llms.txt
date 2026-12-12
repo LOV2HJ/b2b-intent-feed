@@ -1,6 +1,6 @@
 # IntentWire — B2B buying-intent feed
 
-> Daily feed of public posts where companies ask for tools, compare vendors or plan to switch, collected from Hacker News, Reddit and Stack Exchange, scored 0-100 for purchase intent and tagged into four B2B niches. Last build: 2026-12-11T10:53:07Z · 15 leads from 3,189 scanned posts.
+> Daily feed of public posts where companies ask for tools, compare vendors or plan to switch, collected from Hacker News, Reddit and Stack Exchange, scored 0-100 for purchase intent and tagged into four B2B niches. Last build: 2026-12-12T11:00:30Z · 12 leads from 2,589 scanned posts.
 
 ## Free sample
 - [sample.json](sample.json): newest 10 leads, full schema

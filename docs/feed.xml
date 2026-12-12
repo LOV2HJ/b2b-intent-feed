@@ -3,51 +3,87 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 15 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 12 leads.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:53:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:00:30 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[73] I’m building an AI-powered alternative to traditional IT support. Would small businesses actually pay for this?</title>
-      <link>https://www.reddit.com/r/SaaS/comments/1yhff5o/im_building_an_aipowered_alternative_to/</link>
-      <guid isPermaLink="false">0c56f4b93b21</guid>
-      <pubDate>Thu, 10 Dec 2026 10:17:53 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 73/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 24.7h old. Hey everyone,
-
-I'm an IT infrastructure professional building LayerAssist, an AI-powered technical support platform for small businesses, freelancers and digital agencies.</description>
+      <title>[75] Selfhosted alternatives to Letterboxd -- NOT just tracking software</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1yiz1ky/selfhosted_alternatives_to_letterboxd_not_just/</link>
+      <guid isPermaLink="false">93b51456ed7d</guid>
+      <pubDate>Sat, 12 Dec 2026 08:23:47 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 75/100 · DevTools &amp; Infrastructure · competitors: GitHub · 2.7h old. Hello. I know I am not the first person to bring this up, but I am looking for a selfhosted alternative for Letterboxd and I'm curious if I am missing any obvious options.</description>
     </item>
     <item>
-      <title>[66] What's the best way to gain buy-in for Notion for a company wanting to replace using excel spreadsheets and consolidate into one tool as opposed to using many like Asana, HubSpot and another tool for SOP libraries</title>
+      <title>[64] Recommendations for a company to get caught up on bookkeeping and back taxes?</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yihvgl/recommendations_for_a_company_to_get_caught_up_on/</link>
+      <guid isPermaLink="false">07cf4aa91b5a</guid>
+      <pubDate>Fri, 11 Dec 2026 17:55:30 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 64/100 · SaaS &amp; Business Ops · competitors: none · 17.2h old. I own a small  repair and mobile service business in Georgia (LLC). Business has been busy, and I let the books and taxes slide further behind than I'd like to admit.</description>
+    </item>
+    <item>
+      <title>[64] What's the best way to gain buy-in for Notion for a company wanting to replace using excel spreadsheets and consolidate into one tool as opposed to using many like Asana, HubSpot and another tool for SOP libraries</title>
       <link>https://www.reddit.com/r/Notion/comments/1yhprxx/whats_the_best_way_to_gain_buyin_for_notion_for_a/</link>
       <guid isPermaLink="false">de34edfef9e0</guid>
       <pubDate>Thu, 10 Dec 2026 18:25:25 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 66/100 · SaaS &amp; Business Ops · competitors: HubSpot, Notion, Asana · 16.5h old. I remember a video by Thomas Frank back in the day that the best way to build buy in from a team or a company is to show the simplicity of the product. But not sure if that is a recommended route generally from the productivity community.</description>
+      <description>Intent score 64/100 · SaaS &amp; Business Ops · competitors: HubSpot, Notion, Asana · 40.7h old. I remember a video by Thomas Frank back in the day that the best way to build buy in from a team or a company is to show the simplicity of the product. But not sure if that is a recommended route generally from the productivity community.</description>
     </item>
     <item>
-      <title>[62] How do you check if ChatGPT recommends your SaaS?</title>
-      <link>https://www.reddit.com/r/SaaS/comments/1yhpzyw/how_do_you_check_if_chatgpt_recommends_your_saas/</link>
-      <guid isPermaLink="false">8e314b6fa933</guid>
-      <pubDate>Thu, 10 Dec 2026 18:34:45 +0000</pubDate>
-      <category>AI &amp; Automation</category>
-      <description>Intent score 62/100 · AI &amp; Automation · competitors: ChatGPT, Perplexity · 16.4h old. I keep hearing that buyers ask ChatGPT or Perplexity "what's the best tool for X" instead of Googling. So I checked my own site and found surprises: robots.txt blocked some AI crawlers, key pages only rendered with JavaScript, and AI answers named competitors instead of us.</description>
+      <title>[63] Not a dev, so what's the best vibe coding platform with a secure backend?</title>
+      <link>https://www.reddit.com/r/ChatGPTCoding/comments/1yi4348/not_a_dev_so_whats_the_best_vibe_coding_platform/</link>
+      <guid isPermaLink="false">7eaf441ea232</guid>
+      <pubDate>Fri, 11 Dec 2026 05:49:33 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 63/100 · DevTools &amp; Infrastructure · competitors: Supabase · 29.3h old. I run ops at a 20 person staffing agency. I want to build a candidate tracker that recruiters and a few clients can log into.
+
+I tried a couple of AI builders and the front end part was fun. Then I read that a Supabase service\_role key skips RLS if it ends up in client code.</description>
     </item>
     <item>
-      <title>[61] Any horror stories you can share about your experience with app builders? (i will not promote)</title>
+      <title>[60] Looking to transition into Cloud Administration – Where should I start?</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1yix7bn/looking_to_transition_into_cloud_administration/</link>
+      <guid isPermaLink="false">a653acadccde</guid>
+      <pubDate>Sat, 12 Dec 2026 06:25:09 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 60/100 · DevTools &amp; Infrastructure · competitors: AWS, Azure · 4.7h old. Hi everyone,  
+I’ve been working in the telecom industry for around 4 years, mainly in Data Engineering and Data Analytics.  
+I’m currently considering a career transition into **Cloud Administration**, as I’d like to move away from software development and focus more on infrastr…</description>
+    </item>
+    <item>
+      <title>[60] Has anyone been using Qualys TotalAppSec?</title>
+      <link>https://www.reddit.com/r/cybersecurity/comments/1yiwadr/has_anyone_been_using_qualys_totalappsec/</link>
+      <guid isPermaLink="false">d23f883d813d</guid>
+      <pubDate>Sat, 12 Dec 2026 05:29:07 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 60/100 · DevTools &amp; Infrastructure · competitors: none · 5.6h old. We are evaluating dast tools and wanted to hear your thoughts.
+
+How are you using it in your current workflow?
+
+Which other tools are you using along it?
+
+How easy is it to use the tool?
+
+Do you find a lot of false positives?
+
+Is TruRisk really worth it?</description>
+    </item>
+    <item>
+      <title>[59] Any horror stories you can share about your experience with app builders? (i will not promote)</title>
       <link>https://www.reddit.com/r/startups/comments/1yhvoc1/any_horror_stories_you_can_share_about_your/</link>
       <guid isPermaLink="false">9509bf764611</guid>
       <pubDate>Thu, 10 Dec 2026 22:39:24 +0000</pubDate>
       <category>AI &amp; Automation</category>
-      <description>Intent score 61/100 · AI &amp; Automation · competitors: Claude, Replit, Lovable · 12.3h old. There are many app builders, and I have seen a few comments here and there where people shared things like how costly it got, how messy everything became, and how they eventually had to rebuild the app themselves with Claude, for example.</description>
+      <description>Intent score 59/100 · AI &amp; Automation · competitors: Claude, Replit, Lovable · 36.5h old. There are many app builders, and I have seen a few comments here and there where people shared things like how costly it got, how messy everything became, and how they eventually had to rebuild the app themselves with Claude, for example.</description>
     </item>
     <item>
-      <title>[60] Shopify App - Stock Pool</title>
+      <title>[59] Shopify App - Stock Pool</title>
       <link>https://www.reddit.com/r/shopify/comments/1yhtzhm/shopify_app_stock_pool/</link>
       <guid isPermaLink="false">11a73d3e3274</guid>
       <pubDate>Thu, 10 Dec 2026 21:22:59 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 60/100 · Sales, Marketing &amp; CRM · competitors: Shopify · 13.6h old. I run a business on Shopify selling golf balls.
+      <description>Intent score 59/100 · Sales, Marketing &amp; CRM · competitors: Shopify · 37.7h old. I run a business on Shopify selling golf balls.
 
   
 I sell some of the packs in various different pack quantities. 
@@ -56,48 +92,20 @@ I sell some of the packs in various different pack quantities.
 I'm looking for an app that can take a total number of golf balls, and automatically balance the stock levels for the various amounts.</description>
     </item>
     <item>
-      <title>[60] We cut Git hosting to a managed cloud with speculative merge queues + CI minutes included — what would make you trial an alternative to GitHub?</title>
-      <link>https://www.reddit.com/r/devops/comments/1ygssx9/we_cut_git_hosting_to_a_managed_cloud_with/</link>
-      <guid isPermaLink="false">b9ea3a9309de</guid>
-      <pubDate>Wed, 09 Dec 2026 15:32:37 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 60/100 · DevTools &amp; Infrastructure · competitors: GitHub · 43.4h old. We cut Git hosting to a managed cloud with speculative merge queues + CI minutes included — what would make you trial an alternative to GitHub?</description>
-    </item>
-    <item>
-      <title>[59] Possible to self-host an email archive with Gmail quality search?</title>
+      <title>[58] Possible to self-host an email archive with Gmail quality search?</title>
       <link>https://www.reddit.com/r/selfhosted/comments/1yhvbo6/possible_to_selfhost_an_email_archive_with_gmail/</link>
       <guid isPermaLink="false">0e81b78558e2</guid>
       <pubDate>Thu, 10 Dec 2026 22:23:05 +0000</pubDate>
       <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 59/100 · DevTools &amp; Infrastructure · competitors: none · 12.6h old. I'm looking to self-host an archive of 20 years of Gmail history, with no requirement to send or receive emails. Has anyone achieved Gmail-quality full-text search on a local-only mail server accessible via IMAP on local clients?</description>
+      <description>Intent score 58/100 · DevTools &amp; Infrastructure · competitors: none · 36.7h old. I'm looking to self-host an archive of 20 years of Gmail history, with no requirement to send or receive emails. Has anyone achieved Gmail-quality full-text search on a local-only mail server accessible via IMAP on local clients?</description>
     </item>
     <item>
-      <title>[57] Looking to replace Salesforce due to high licensing costs – recommendations?</title>
-      <link>https://www.reddit.com/r/salesforce/comments/1yfw77n/looking_to_replace_salesforce_due_to_high/</link>
-      <guid isPermaLink="false">37d09398509f</guid>
-      <pubDate>Tue, 08 Dec 2026 12:30:18 +0000</pubDate>
+      <title>[54] How do you manage multiple clients when you're handling website development, SEO, social media and content creation yourself?</title>
+      <link>https://www.reddit.com/r/SEO/comments/1yi89cn/how_do_you_manage_multiple_clients_when_youre/</link>
+      <guid isPermaLink="false">6139b182cd2e</guid>
+      <pubDate>Fri, 11 Dec 2026 10:23:19 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 57/100 · Sales, Marketing &amp; CRM · competitors: Salesforce · 70.4h old. Looking to replace Salesforce due to high licensing costs – recommendations?</description>
-    </item>
-    <item>
-      <title>[55] I'm New to SEO – What Should I Learn to Build Deep Knowledge?</title>
-      <link>https://www.reddit.com/r/SEO/comments/1yhdi4b/im_new_to_seo_what_should_i_learn_to_build_deep/</link>
-      <guid isPermaLink="false">5852aa044707</guid>
-      <pubDate>Thu, 10 Dec 2026 08:06:08 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 55/100 · Sales, Marketing &amp; CRM · competitors: none · 26.9h old. Hi everyone,
-
-I am a beginner in SEO. I've heard that learning never really ends in SEO because once you understand one concept, you discover more advanced topics and keep learning something new.</description>
-    </item>
-    <item>
-      <title>[54] Comparing SMS marketing platforms for automated cross-channel follow-ups</title>
-      <link>https://www.reddit.com/r/ecommerce/comments/1yh95il/comparing_sms_marketing_platforms_for_automated/</link>
-      <guid isPermaLink="false">970a079d20f3</guid>
-      <pubDate>Thu, 10 Dec 2026 03:46:05 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 54/100 · Sales, Marketing &amp; CRM · competitors: Klaviyo, Shopify · 31.2h old. I've helped a few clients choose an SMS platform, and a lot of it comes down to what they're already doing with email.
-
-Most of the major SMS platforms can trigger texts based on cart and browse activity.</description>
+      <description>Intent score 54/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 24.7h old. I'm currently handling multiple digital marketing tasks, including WordPress website development, SEO, keyword research, social media management, content creation and graphic design.</description>
     </item>
   </channel>
 </rss>
