@@ -3,95 +3,96 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 12 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 10 leads.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:04:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:29:36 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[85] self hosted alternatives to 1password</title>
+      <title>[83] self hosted alternatives to 1password</title>
       <link>https://www.reddit.com/r/devops/comments/1yiey0o/self_hosted_alternatives_to_1password/</link>
       <guid isPermaLink="false">6f25f32979d7</guid>
       <pubDate>Fri, 11 Dec 2026 15:58:09 +0000</pubDate>
       <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 85/100 · DevTools &amp; Infrastructure · competitors: AWS, 1Password · 41.2h old. We are a startup with many external integrations, and we need to save credentials for these + mfa in a secure way.   
+      <description>Intent score 83/100 · DevTools &amp; Infrastructure · competitors: AWS, 1Password · 65.6h old. We are a startup with many external integrations, and we need to save credentials for these + mfa in a secure way.   
 We use 1password, and we have hit the 20 people limit.  
 Really like using 1pass but we cannot afford the extra cost as our organization is growing rapidly.</description>
     </item>
     <item>
-      <title>[82] Building my own ops and automation business: which tool certifications actually help win clients?</title>
+      <title>[80] Building my own ops and automation business: which tool certifications actually help win clients?</title>
       <link>https://www.reddit.com/r/nocode/comments/1yj2o3d/building_my_own_ops_and_automation_business_which/</link>
       <guid isPermaLink="false">ae68a3cfa61a</guid>
       <pubDate>Sat, 12 Dec 2026 12:21:27 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 82/100 · SaaS &amp; Business Ops · competitors: Zapier, n8n, Jira, HubSpot, Freshdesk · 20.8h old. I'm working on building a personal business around operations, PMO, process redesign and automation, and I want to spend my training budget where it matters.</description>
+      <description>Intent score 80/100 · SaaS &amp; Business Ops · competitors: Zapier, n8n, Jira, HubSpot, Freshdesk · 45.2h old. I'm working on building a personal business around operations, PMO, process redesign and automation, and I want to spend my training budget where it matters.</description>
     </item>
     <item>
-      <title>[76] Selfhosted alternatives to Letterboxd -- NOT just tracking software</title>
-      <link>https://www.reddit.com/r/selfhosted/comments/1yiz1ky/selfhosted_alternatives_to_letterboxd_not_just/</link>
-      <guid isPermaLink="false">93b51456ed7d</guid>
-      <pubDate>Sat, 12 Dec 2026 08:23:47 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 76/100 · DevTools &amp; Infrastructure · competitors: GitHub · 24.8h old. Hello. I know I am not the first person to bring this up, but I am looking for a selfhosted alternative for Letterboxd and I'm curious if I am missing any obvious options.</description>
-    </item>
-    <item>
-      <title>[65] Beginner Trying to Build a Desktop App with Claude Code. What Tools and Skills Should I Use?</title>
-      <link>https://www.reddit.com/r/ClaudeAI/comments/1yj7r6c/beginner_trying_to_build_a_desktop_app_with/</link>
-      <guid isPermaLink="false">e5cba4856b7a</guid>
-      <pubDate>Sat, 12 Dec 2026 16:32:57 +0000</pubDate>
-      <category>AI &amp; Automation</category>
-      <description>Intent score 65/100 · AI &amp; Automation · competitors: Claude · 16.6h old. Hello! I'm trying to develop a program for personal use at my law office. Nothing too complex, just something to centralize all office management tasks (clients, a built-in file explorer, finances, calendar, etc.) instead of relying on multiple spreadsheets and tabs.</description>
-    </item>
-    <item>
-      <title>[62] What's the best way to gain buy-in for Notion for a company wanting to replace using excel spreadsheets and consolidate into one tool as opposed to using many like Asana, HubSpot and another tool for SOP libraries</title>
-      <link>https://www.reddit.com/r/Notion/comments/1yhprxx/whats_the_best_way_to_gain_buyin_for_notion_for_a/</link>
-      <guid isPermaLink="false">de34edfef9e0</guid>
-      <pubDate>Thu, 10 Dec 2026 18:25:25 +0000</pubDate>
+      <title>[67] Unclear checks from QBKS to NetSuite migration</title>
+      <link>https://www.reddit.com/r/Netsuite/comments/1yjwhzl/unclear_checks_from_qbks_to_netsuite_migration/</link>
+      <guid isPermaLink="false">bde3cdbcc333</guid>
+      <pubDate>Sun, 13 Dec 2026 14:43:30 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 62/100 · SaaS &amp; Business Ops · competitors: HubSpot, Notion, Asana · 62.8h old. I remember a video by Thomas Frank back in the day that the best way to build buy in from a team or a company is to show the simplicity of the product. But not sure if that is a recommended route generally from the productivity community.</description>
+      <description>Intent score 67/100 · SaaS &amp; Business Ops · competitors: QuickBooks · 18.9h old. Hello, I need help!.. so we have unclear checks from migrating from Quickbooks to NetSuite. We only show opening balances so how do we do first bank rec in Netsuite if I dont see each cleared checks?  We no longer have access to NS support so any help will be great!</description>
     </item>
     <item>
-      <title>[61] Not a dev, so what's the best vibe coding platform with a secure backend?</title>
-      <link>https://www.reddit.com/r/ChatGPTCoding/comments/1yi4348/not_a_dev_so_whats_the_best_vibe_coding_platform/</link>
-      <guid isPermaLink="false">7eaf441ea232</guid>
-      <pubDate>Fri, 11 Dec 2026 05:49:33 +0000</pubDate>
+      <title>[56] Looking for a solution that ties git commits to a SSO</title>
+      <link>https://www.reddit.com/r/devops/comments/1yki34n/looking_for_a_solution_that_ties_git_commits_to_a/</link>
+      <guid isPermaLink="false">32ed0cda32fb</guid>
+      <pubDate>Mon, 14 Dec 2026 08:36:25 +0000</pubDate>
       <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 61/100 · DevTools &amp; Infrastructure · competitors: Supabase · 51.4h old. I run ops at a 20 person staffing agency. I want to build a candidate tracker that recruiters and a few clients can log into.
+      <description>Intent score 56/100 · DevTools &amp; Infrastructure · competitors: none · 1.0h old. Basically, we're looking for a service that allows every commit on our repo to be tied to a person in our IdP.  Ideally it doesn't require developers to manage their own private keys (given the many breaches in that fashion from this year), so it requires the developer to perform…</description>
+    </item>
+    <item>
+      <title>[56] Any experience with AI compliance services?</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yjym33/any_experience_with_ai_compliance_services/</link>
+      <guid isPermaLink="false">9f020cb6da50</guid>
+      <pubDate>Sun, 13 Dec 2026 16:17:44 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 56/100 · SaaS &amp; Business Ops · competitors: none · 17.3h old. Been getting tired of trying to handle physical product compliance myself as I keep getting listings blocked or it just takes way too long. I tried some consultants but they were super expensive for the results they provided and the time they took.</description>
+    </item>
+    <item>
+      <title>[56] Packaging</title>
+      <link>https://www.reddit.com/r/smallbusiness/comments/1yjjp0i/packaging/</link>
+      <guid isPermaLink="false">78069ea0ad79</guid>
+      <pubDate>Sun, 13 Dec 2026 02:05:18 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 56/100 · SaaS &amp; Business Ops · competitors: none · 31.5h old. Hello!
 
-I tried a couple of AI builders and the front end part was fun. Then I read that a Supabase service\_role key skips RLS if it ends up in client code.</description>
+I am new to all things packaging. Right now, we are looking for 10 x 10 x 4.5” custom magnetic closure boxes. The lowest price quote we have gotten is from an Alibaba seller, Shenzhen CyGedin Package Ltd.</description>
     </item>
     <item>
-      <title>[59] Looking to transition into Cloud Administration – Where should I start?</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1yix7bn/looking_to_transition_into_cloud_administration/</link>
-      <guid isPermaLink="false">a653acadccde</guid>
-      <pubDate>Sat, 12 Dec 2026 06:25:09 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 59/100 · DevTools &amp; Infrastructure · competitors: AWS, Azure · 26.8h old. Hi everyone,  
-I’ve been working in the telecom industry for around 4 years, mainly in Data Engineering and Data Analytics.  
-I’m currently considering a career transition into **Cloud Administration**, as I’d like to move away from software development and focus more on infrastr…</description>
+      <title>[55] Which tools can you not function without?</title>
+      <link>https://www.reddit.com/r/productivity/comments/1yk5x7c/which_tools_can_you_not_function_without/</link>
+      <guid isPermaLink="false">969aacc4b373</guid>
+      <pubDate>Sun, 13 Dec 2026 21:35:59 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 55/100 · SaaS &amp; Business Ops · competitors: none · 12.0h old. Hey, I'm curious what kind of tools are you using guys. Is todo a necessary evil or you have different system? Opened tabs on chrome are valid inbox in my book. Please write just stuff without which you are not functional.</description>
     </item>
     <item>
-      <title>[57] Any horror stories you can share about your experience with app builders? (i will not promote)</title>
-      <link>https://www.reddit.com/r/startups/comments/1yhvoc1/any_horror_stories_you_can_share_about_your/</link>
-      <guid isPermaLink="false">9509bf764611</guid>
-      <pubDate>Thu, 10 Dec 2026 22:39:24 +0000</pubDate>
-      <category>AI &amp; Automation</category>
-      <description>Intent score 57/100 · AI &amp; Automation · competitors: Claude, Replit, Lovable · 58.5h old. There are many app builders, and I have seen a few comments here and there where people shared things like how costly it got, how messy everything became, and how they eventually had to rebuild the app themselves with Claude, for example.</description>
-    </item>
-    <item>
-      <title>[56] Possible to self-host an email archive with Gmail quality search?</title>
-      <link>https://www.reddit.com/r/selfhosted/comments/1yhvbo6/possible_to_selfhost_an_email_archive_with_gmail/</link>
-      <guid isPermaLink="false">0e81b78558e2</guid>
-      <pubDate>Thu, 10 Dec 2026 22:23:05 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 56/100 · DevTools &amp; Infrastructure · competitors: none · 58.8h old. I'm looking to self-host an archive of 20 years of Gmail history, with no requirement to send or receive emails. Has anyone achieved Gmail-quality full-text search on a local-only mail server accessible via IMAP on local clients?</description>
-    </item>
-    <item>
-      <title>[55] How do you manage multiple clients when you're handling website development, SEO, social media and content creation yourself?</title>
+      <title>[53] How do you manage multiple clients when you're handling website development, SEO, social media and content creation yourself?</title>
       <link>https://www.reddit.com/r/SEO/comments/1yi89cn/how_do_you_manage_multiple_clients_when_youre/</link>
       <guid isPermaLink="false">6139b182cd2e</guid>
       <pubDate>Fri, 11 Dec 2026 10:23:19 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 55/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 46.8h old. I'm currently handling multiple digital marketing tasks, including WordPress website development, SEO, keyword research, social media management, content creation and graphic design.</description>
+      <description>Intent score 53/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 71.2h old. I'm currently handling multiple digital marketing tasks, including WordPress website development, SEO, keyword research, social media management, content creation and graphic design.</description>
+    </item>
+    <item>
+      <title>[52] How are you confirming cash-on-delivery orders without holding them a day?</title>
+      <link>https://www.reddit.com/r/ecommerce/comments/1yjoguk/how_are_you_confirming_cashondelivery_orders/</link>
+      <guid isPermaLink="false">ae1e8b0f03bb</guid>
+      <pubDate>Sun, 13 Dec 2026 06:40:19 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 52/100 · SaaS &amp; Business Ops · competitors: none · 26.9h old. We ship COD for most orders. The problem is not the refusal rate itself, it is that we only find out an order is dead when the courier is already at the door.Right now every COD order sits for a day while someone messages the buyer to confirm.</description>
+    </item>
+    <item>
+      <title>[51] Direct Mail in Customer Success</title>
+      <link>https://www.reddit.com/r/CustomerSuccess/comments/1yk7bon/direct_mail_in_customer_success/</link>
+      <guid isPermaLink="false">921dfa6a52f9</guid>
+      <pubDate>Sun, 13 Dec 2026 22:42:14 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 51/100 · Sales, Marketing &amp; CRM · competitors: none · 10.9h old. Looking to explore using direct mail in my customer success process, but not sure how other people have gone about it.
+
+  
+Any suggestions or experiences are welcome, and what are the best vendors for handling this?</description>
     </item>
   </channel>
 </rss>

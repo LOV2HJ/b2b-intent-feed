@@ -1,81 +1,76 @@
 {
   "brand": "IntentWire",
   "version": "1.0.0",
-  "generated_at": "2026-12-13T09:04:55Z",
+  "generated_at": "2026-12-14T09:29:36Z",
   "window_days": 3,
   "min_score": 50,
   "sources": [
     {
       "id": "hn",
       "label": "Hacker News",
-      "candidates": 170,
-      "seconds": 9.1,
+      "candidates": 155,
+      "seconds": 7.5,
       "status": "ok",
       "errors": []
     },
     {
       "id": "reddit",
       "label": "Reddit",
-      "candidates": 1886,
-      "seconds": 381.4,
+      "candidates": 2415,
+      "seconds": 337.6,
       "status": "partial",
       "errors": [
-        "reddit r/cybersecurity: request failed",
-        "reddit r/smallbusiness: request failed",
-        "reddit r/consulting: request failed",
-        "reddit r/hubspot: request failed",
-        "reddit r/asana: request failed",
-        "reddit r/atlassian: request failed"
+        "reddit r/BusinessIntelligence: request failed"
       ]
     },
     {
       "id": "lobsters",
       "label": "Lobsters",
-      "candidates": 30,
-      "seconds": 0.4,
+      "candidates": 29,
+      "seconds": 0.2,
       "status": "ok",
       "errors": []
     }
   ],
   "stats": {
-    "raw_candidates": 2086,
-    "intent_candidates": 13,
-    "leads": 12,
+    "raw_candidates": 2599,
+    "intent_candidates": 11,
+    "leads": 10,
     "below_threshold": 4,
     "duplicates_removed": 1,
     "rejected": {
-      "no_intent": 1545,
-      "self_promo": 176,
-      "removed": 132,
-      "job_post": 82,
-      "comment_digression": 39,
-      "not_an_ask": 29,
-      "no_software_context": 28,
-      "content_marketing": 10,
-      "weak_context": 8,
-      "no_context": 7,
-      "link_farm": 6,
-      "spam": 5,
-      "too_thin": 2
+      "no_intent": 2005,
+      "self_promo": 225,
+      "removed": 108,
+      "job_post": 104,
+      "comment_digression": 41,
+      "no_software_context": 32,
+      "not_an_ask": 25,
+      "content_marketing": 16,
+      "weak_context": 12,
+      "spam": 6,
+      "no_context": 4,
+      "link_farm": 3,
+      "too_thin": 3
     },
     "by_niche": {
-      "ai-automation": 2,
-      "devtools-infra": 5,
-      "sales-marketing-crm": 1,
-      "saas-ops": 4
+      "ai-automation": 0,
+      "devtools-infra": 2,
+      "sales-marketing-crm": 2,
+      "saas-ops": 6
     },
     "by_source": {
-      "reddit": 12
+      "reddit": 10
     },
-    "score_min": 50,
-    "score_median": 61,
-    "score_max": 85,
-    "avg_score": 63.2
+    "score_min": 51,
+    "score_median": 56,
+    "score_max": 83,
+    "avg_score": 60.9
   },
   "leads": [
     {
       "id": "6f25f32979d7",
-      "intent_score": 85,
+      "intent_score": 83,
       "title": "self hosted alternatives to 1password",
       "url": "https://www.reddit.com/r/devops/comments/1yiey0o/self_hosted_alternatives_to_1password/",
       "source": "reddit",
@@ -83,7 +78,7 @@
       "channel": "devops",
       "author": "Raemos103",
       "created_at": "2026-12-11T15:58:09Z",
-      "age_hours": 41.2,
+      "age_hours": 65.6,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [
@@ -99,11 +94,11 @@
       "points": 0,
       "comments": 16,
       "excerpt": "We are a startup with many external integrations, and we need to save credentials for these + mfa in a secure way.   \nWe use 1password, and we have hit the 20 people limit.  \nReally like using 1pass but we cannot afford the extra cost as our organization is growing rapidly.",
-      "collected_at": "2026-12-13T09:04:55Z"
+      "collected_at": "2026-12-14T09:29:36Z"
     },
     {
       "id": "ae68a3cfa61a",
-      "intent_score": 82,
+      "intent_score": 80,
       "title": "Building my own ops and automation business: which tool certifications actually help win clients?",
       "url": "https://www.reddit.com/r/nocode/comments/1yj2o3d/building_my_own_ops_and_automation_business_which/",
       "source": "reddit",
@@ -111,7 +106,7 @@
       "channel": "nocode",
       "author": "sencinas",
       "created_at": "2026-12-12T12:21:27Z",
-      "age_hours": 20.8,
+      "age_hours": 45.2,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
@@ -127,209 +122,142 @@
       "budget_signal": "budget",
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 2,
-      "comments": 8,
+      "points": 4,
+      "comments": 11,
       "excerpt": "I'm working on building a personal business around operations, PMO, process redesign and automation, and I want to spend my training budget where it matters.",
-      "collected_at": "2026-12-13T09:04:55Z"
+      "collected_at": "2026-12-14T09:29:36Z"
     },
     {
-      "id": "93b51456ed7d",
-      "intent_score": 76,
-      "title": "Selfhosted alternatives to Letterboxd -- NOT just tracking software",
-      "url": "https://www.reddit.com/r/selfhosted/comments/1yiz1ky/selfhosted_alternatives_to_letterboxd_not_just/",
+      "id": "bde3cdbcc333",
+      "intent_score": 67,
+      "title": "Unclear checks from QBKS to NetSuite migration",
+      "url": "https://www.reddit.com/r/Netsuite/comments/1yjwhzl/unclear_checks_from_qbks_to_netsuite_migration/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "selfhosted",
-      "author": "videodante",
-      "created_at": "2026-12-12T08:23:47Z",
-      "age_hours": 24.8,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "GitHub"
-      ],
-      "intent_phrases": [
-        "alternatives to",
-        "experience with"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 40,
-      "comments": 25,
-      "excerpt": "Hello. I know I am not the first person to bring this up, but I am looking for a selfhosted alternative for Letterboxd and I'm curious if I am missing any obvious options.",
-      "collected_at": "2026-12-13T09:04:55Z"
-    },
-    {
-      "id": "e5cba4856b7a",
-      "intent_score": 65,
-      "title": "Beginner Trying to Build a Desktop App with Claude Code. What Tools and Skills Should I Use?",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yj7r6c/beginner_trying_to_build_a_desktop_app_with/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "ClaudeAI",
-      "author": "ominostv",
-      "created_at": "2026-12-12T16:32:57Z",
-      "age_hours": 16.6,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
-      "competitors": [
-        "Claude"
-      ],
-      "intent_phrases": [
-        "any recommendations",
-        "which tool"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": "this month",
-      "points": 3,
-      "comments": 47,
-      "excerpt": "Hello! I'm trying to develop a program for personal use at my law office. Nothing too complex, just something to centralize all office management tasks (clients, a built-in file explorer, finances, calendar, etc.) instead of relying on multiple spreadsheets and tabs.",
-      "collected_at": "2026-12-13T09:04:55Z"
-    },
-    {
-      "id": "de34edfef9e0",
-      "intent_score": 62,
-      "title": "What's the best way to gain buy-in for Notion for a company wanting to replace using excel spreadsheets and consolidate into one tool as opposed to using many like Asana, HubSpot and another tool for SOP libraries",
-      "url": "https://www.reddit.com/r/Notion/comments/1yhprxx/whats_the_best_way_to_gain_buyin_for_notion_for_a/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "Notion",
-      "author": "Bright-Midnight24",
-      "created_at": "2026-12-10T18:25:25Z",
-      "age_hours": 62.8,
+      "channel": "Netsuite",
+      "author": "Education4575",
+      "created_at": "2026-12-13T14:43:30Z",
+      "age_hours": 18.9,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
-        "HubSpot",
-        "Notion",
-        "Asana"
+        "QuickBooks"
       ],
       "intent_phrases": [
-        "any suggestions"
+        "migrating from"
       ],
       "budget_signal": null,
       "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 3,
-      "comments": 18,
-      "excerpt": "I remember a video by Thomas Frank back in the day that the best way to build buy in from a team or a company is to show the simplicity of the product. But not sure if that is a recommended route generally from the productivity community.",
-      "collected_at": "2026-12-13T09:04:55Z"
-    },
-    {
-      "id": "7eaf441ea232",
-      "intent_score": 61,
-      "title": "Not a dev, so what's the best vibe coding platform with a secure backend?",
-      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yi4348/not_a_dev_so_whats_the_best_vibe_coding_platform/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "ChatGPTCoding",
-      "author": "HotBarnacley",
-      "created_at": "2026-12-11T05:49:33Z",
-      "age_hours": 51.4,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "Supabase"
-      ],
-      "intent_phrases": [
-        "which platform"
-      ],
-      "budget_signal": null,
-      "team_size_signal": "20 person",
       "urgency_signal": null,
       "points": 1,
-      "comments": 9,
-      "excerpt": "I run ops at a 20 person staffing agency. I want to build a candidate tracker that recruiters and a few clients can log into.\n\nI tried a couple of AI builders and the front end part was fun. Then I read that a Supabase service\\_role key skips RLS if it ends up in client code.",
-      "collected_at": "2026-12-13T09:04:55Z"
+      "comments": 1,
+      "excerpt": "Hello, I need help!.. so we have unclear checks from migrating from Quickbooks to NetSuite. We only show opening balances so how do we do first bank rec in Netsuite if I dont see each cleared checks?  We no longer have access to NS support so any help will be great!",
+      "collected_at": "2026-12-14T09:29:36Z"
     },
     {
-      "id": "a653acadccde",
-      "intent_score": 59,
-      "title": "Looking to transition into Cloud Administration – Where should I start?",
-      "url": "https://www.reddit.com/r/sysadmin/comments/1yix7bn/looking_to_transition_into_cloud_administration/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "sysadmin",
-      "author": "twi2zy",
-      "created_at": "2026-12-12T06:25:09Z",
-      "age_hours": 26.8,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "AWS",
-        "Azure"
-      ],
-      "intent_phrases": [
-        "would recommend",
-        "move away from"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 5,
-      "excerpt": "Hi everyone,  \nI’ve been working in the telecom industry for around 4 years, mainly in Data Engineering and Data Analytics.  \nI’m currently considering a career transition into **Cloud Administration**, as I’d like to move away from software development and focus more on infrastr…",
-      "collected_at": "2026-12-13T09:04:55Z"
-    },
-    {
-      "id": "9509bf764611",
-      "intent_score": 57,
-      "title": "Any horror stories you can share about your experience with app builders? (i will not promote)",
-      "url": "https://www.reddit.com/r/startups/comments/1yhvoc1/any_horror_stories_you_can_share_about_your/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "startups",
-      "author": "Saver411",
-      "created_at": "2026-12-10T22:39:24Z",
-      "age_hours": 58.5,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
-      "competitors": [
-        "Claude",
-        "Replit",
-        "Lovable"
-      ],
-      "intent_phrases": [
-        "experience with"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 5,
-      "comments": 10,
-      "excerpt": "There are many app builders, and I have seen a few comments here and there where people shared things like how costly it got, how messy everything became, and how they eventually had to rebuild the app themselves with Claude, for example.",
-      "collected_at": "2026-12-13T09:04:55Z"
-    },
-    {
-      "id": "0e81b78558e2",
+      "id": "32ed0cda32fb",
       "intent_score": 56,
-      "title": "Possible to self-host an email archive with Gmail quality search?",
-      "url": "https://www.reddit.com/r/selfhosted/comments/1yhvbo6/possible_to_selfhost_an_email_archive_with_gmail/",
+      "title": "Looking for a solution that ties git commits to a SSO",
+      "url": "https://www.reddit.com/r/devops/comments/1yki34n/looking_for_a_solution_that_ties_git_commits_to_a/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "selfhosted",
-      "author": "sowhatidoit",
-      "created_at": "2026-12-10T22:23:05Z",
-      "age_hours": 58.8,
+      "channel": "devops",
+      "author": "hamster_drive",
+      "created_at": "2026-12-14T08:36:25Z",
+      "age_hours": 1.0,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [],
       "intent_phrases": [
-        "what would you recommend"
+        "looking for a solution"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 39,
-      "comments": 70,
-      "excerpt": "I'm looking to self-host an archive of 20 years of Gmail history, with no requirement to send or receive emails. Has anyone achieved Gmail-quality full-text search on a local-only mail server accessible via IMAP on local clients?",
-      "collected_at": "2026-12-13T09:04:55Z"
+      "points": 1,
+      "comments": 0,
+      "excerpt": "Basically, we're looking for a service that allows every commit on our repo to be tied to a person in our IdP.  Ideally it doesn't require developers to manage their own private keys (given the many breaches in that fashion from this year), so it requires the developer to perform…",
+      "collected_at": "2026-12-14T09:29:36Z"
+    },
+    {
+      "id": "9f020cb6da50",
+      "intent_score": 56,
+      "title": "Any experience with AI compliance services?",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1yjym33/any_experience_with_ai_compliance_services/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "smallbusiness",
+      "author": "UpperHomework4987",
+      "created_at": "2026-12-13T16:17:44Z",
+      "age_hours": 17.3,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "experience with",
+        "would recommend"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 1,
+      "excerpt": "Been getting tired of trying to handle physical product compliance myself as I keep getting listings blocked or it just takes way too long. I tried some consultants but they were super expensive for the results they provided and the time they took.",
+      "collected_at": "2026-12-14T09:29:36Z"
+    },
+    {
+      "id": "78069ea0ad79",
+      "intent_score": 56,
+      "title": "Packaging",
+      "url": "https://www.reddit.com/r/smallbusiness/comments/1yjjp0i/packaging/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "smallbusiness",
+      "author": "guidette222",
+      "created_at": "2026-12-13T02:05:18Z",
+      "age_hours": 31.5,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "any recommendations"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 2,
+      "comments": 22,
+      "excerpt": "Hello!\n\nI am new to all things packaging. Right now, we are looking for 10 x 10 x 4.5” custom magnetic closure boxes. The lowest price quote we have gotten is from an Alibaba seller, Shenzhen CyGedin Package Ltd.",
+      "collected_at": "2026-12-14T09:29:36Z"
+    },
+    {
+      "id": "969aacc4b373",
+      "intent_score": 55,
+      "title": "Which tools can you not function without?",
+      "url": "https://www.reddit.com/r/productivity/comments/1yk5x7c/which_tools_can_you_not_function_without/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "productivity",
+      "author": "matthewporuben",
+      "created_at": "2026-12-13T21:35:59Z",
+      "age_hours": 12.0,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "which tool"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 0,
+      "excerpt": "Hey, I'm curious what kind of tools are you using guys. Is todo a necessary evil or you have different system? Opened tabs on chrome are valid inbox in my book. Please write just stuff without which you are not functional.",
+      "collected_at": "2026-12-14T09:29:36Z"
     },
     {
       "id": "6139b182cd2e",
-      "intent_score": 55,
+      "intent_score": 53,
       "title": "How do you manage multiple clients when you're handling website development, SEO, social media and content creation yourself?",
       "url": "https://www.reddit.com/r/SEO/comments/1yi89cn/how_do_you_manage_multiple_clients_when_youre/",
       "source": "reddit",
@@ -337,7 +265,7 @@
       "channel": "SEO",
       "author": "Spyraabizz",
       "created_at": "2026-12-11T10:23:19Z",
-      "age_hours": 46.8,
+      "age_hours": 71.2,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -352,58 +280,57 @@
       "points": 4,
       "comments": 15,
       "excerpt": "I'm currently handling multiple digital marketing tasks, including WordPress website development, SEO, keyword research, social media management, content creation and graphic design.",
-      "collected_at": "2026-12-13T09:04:55Z"
+      "collected_at": "2026-12-14T09:29:36Z"
     },
     {
-      "id": "382eca38b33c",
-      "intent_score": 51,
-      "title": "Bulk label printing without slowing down packing?",
-      "url": "https://www.reddit.com/r/ecommerce/comments/1yiy3hq/bulk_label_printing_without_slowing_down_packing/",
+      "id": "ae1e8b0f03bb",
+      "intent_score": 52,
+      "title": "How are you confirming cash-on-delivery orders without holding them a day?",
+      "url": "https://www.reddit.com/r/ecommerce/comments/1yjoguk/how_are_you_confirming_cashondelivery_orders/",
       "source": "reddit",
       "source_label": "Reddit",
       "channel": "ecommerce",
-      "author": "spamhat3r",
-      "created_at": "2026-12-12T07:21:33Z",
-      "age_hours": 25.8,
+      "author": "Afraid_Vacation_9043",
+      "created_at": "2026-12-13T06:40:19Z",
+      "age_hours": 26.9,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
       "intent_phrases": [
-        "any recommendations",
-        "recommendations for"
+        "tool recommendations"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 2,
+      "comments": 22,
+      "excerpt": "We ship COD for most orders. The problem is not the refusal rate itself, it is that we only find out an order is dead when the courier is already at the door.Right now every COD order sits for a day while someone messages the buyer to confirm.",
+      "collected_at": "2026-12-14T09:29:36Z"
+    },
+    {
+      "id": "921dfa6a52f9",
+      "intent_score": 51,
+      "title": "Direct Mail in Customer Success",
+      "url": "https://www.reddit.com/r/CustomerSuccess/comments/1yk7bon/direct_mail_in_customer_success/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "CustomerSuccess",
+      "author": "AlbusPotter7",
+      "created_at": "2026-12-13T22:42:14Z",
+      "age_hours": 10.9,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
+      "intent_phrases": [
+        "any suggestions"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 0,
-      "comments": 9,
-      "excerpt": "When we get a surge of orders on Monday mornings, printing labels one by one or waiting on clunky batch tools slows down our whole packing table.",
-      "collected_at": "2026-12-13T09:04:55Z"
-    },
-    {
-      "id": "398de8279a78",
-      "intent_score": 50,
-      "title": "So has there been a \"best\" all around alternative to notion that also has a mobile app?",
-      "url": "https://www.reddit.com/r/Notion/comments/1yj7up9/so_has_there_been_a_best_all_around_alternative/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "Notion",
-      "author": "Tony3391",
-      "created_at": "2026-12-12T16:37:24Z",
-      "age_hours": 16.6,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "alternative to"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 7,
-      "comments": 8,
-      "excerpt": "Block limiting the free plan might be the last straw for me",
-      "collected_at": "2026-12-13T09:04:55Z"
+      "comments": 2,
+      "excerpt": "Looking to explore using direct mail in my customer success process, but not sure how other people have gone about it.\n\n  \nAny suggestions or experiences are welcome, and what are the best vendors for handling this?",
+      "collected_at": "2026-12-14T09:29:36Z"
     }
   ]
 }
