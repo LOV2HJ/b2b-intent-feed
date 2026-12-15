@@ -3,96 +3,94 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 10 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 14 leads.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:29:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:23:38 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[83] self hosted alternatives to 1password</title>
-      <link>https://www.reddit.com/r/devops/comments/1yiey0o/self_hosted_alternatives_to_1password/</link>
-      <guid isPermaLink="false">6f25f32979d7</guid>
-      <pubDate>Fri, 11 Dec 2026 15:58:09 +0000</pubDate>
+      <title>[76] Ask HN: Alternatives to cost-surging DreamHost</title>
+      <link>https://news.ycombinator.com/item?id=50897756</link>
+      <guid isPermaLink="false">da553e8f0a15</guid>
+      <pubDate>Mon, 14 Dec 2026 21:54:13 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 76/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 17.6h old. I am on DreamHost's "My Happy Hosting 2 Year Plan". For my Jan. 2027 renewal, it is $359.76, an eye-popping 25% increase over last time. I mainly use this plan for hosting about about 10 websites. 2 are static HTML, the others are WordPress. None are high traffic.</description>
+    </item>
+    <item>
+      <title>[76] Ask HN: Alternatives to HashiCorp HCP Terraform</title>
+      <link>https://news.ycombinator.com/item?id=50894546</link>
+      <guid isPermaLink="false">efced5715f89</guid>
+      <pubDate>Mon, 14 Dec 2026 18:34:51 +0000</pubDate>
       <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 83/100 · DevTools &amp; Infrastructure · competitors: AWS, 1Password · 65.6h old. We are a startup with many external integrations, and we need to save credentials for these + mfa in a secure way.   
-We use 1password, and we have hit the 20 people limit.  
-Really like using 1pass but we cannot afford the extra cost as our organization is growing rapidly.</description>
+      <description>Intent score 76/100 · DevTools &amp; Infrastructure · competitors: Claude, Terraform · 20.9h old. With the drama, and downtime, of Terraform, what are the best alternatives to migrate to? I asked Claude and it recommended Scalr with OpenTufu. What do you recommend?</description>
     </item>
     <item>
-      <title>[80] Building my own ops and automation business: which tool certifications actually help win clients?</title>
-      <link>https://www.reddit.com/r/nocode/comments/1yj2o3d/building_my_own_ops_and_automation_business_which/</link>
-      <guid isPermaLink="false">ae68a3cfa61a</guid>
-      <pubDate>Sat, 12 Dec 2026 12:21:27 +0000</pubDate>
-      <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 80/100 · SaaS &amp; Business Ops · competitors: Zapier, n8n, Jira, HubSpot, Freshdesk · 45.2h old. I'm working on building a personal business around operations, PMO, process redesign and automation, and I want to spend my training budget where it matters.</description>
-    </item>
-    <item>
-      <title>[67] Unclear checks from QBKS to NetSuite migration</title>
+      <title>[65] Unclear checks from QBKS to NetSuite migration</title>
       <link>https://www.reddit.com/r/Netsuite/comments/1yjwhzl/unclear_checks_from_qbks_to_netsuite_migration/</link>
       <guid isPermaLink="false">bde3cdbcc333</guid>
       <pubDate>Sun, 13 Dec 2026 14:43:30 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 67/100 · SaaS &amp; Business Ops · competitors: QuickBooks · 18.9h old. Hello, I need help!.. so we have unclear checks from migrating from Quickbooks to NetSuite. We only show opening balances so how do we do first bank rec in Netsuite if I dont see each cleared checks?  We no longer have access to NS support so any help will be great!</description>
+      <description>Intent score 65/100 · SaaS &amp; Business Ops · competitors: QuickBooks · 48.8h old. Hello, I need help!.. so we have unclear checks from migrating from Quickbooks to NetSuite. We only show opening balances so how do we do first bank rec in Netsuite if I dont see each cleared checks?  We no longer have access to NS support so any help will be great!</description>
     </item>
     <item>
-      <title>[56] Looking for a solution that ties git commits to a SSO</title>
+      <title>[63] Best AI Integration courses to take for mid-level professionals?</title>
+      <link>https://www.reddit.com/r/marketing/comments/1yl2udi/best_ai_integration_courses_to_take_for_midlevel/</link>
+      <guid isPermaLink="false">febe338f8f4e</guid>
+      <pubDate>Tue, 15 Dec 2026 00:32:20 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 63/100 · Sales, Marketing &amp; CRM · competitors: Claude, HubSpot · 15.0h old. LinkedIn offerings are disappointing.  I work in Google Ads, Claude, HubSpot, etc. Not seeing much that seems to be free / low cost. Any courses anyone here would recommend?</description>
+    </item>
+    <item>
+      <title>[60] Looking for a solution that ties git commits to a SSO</title>
       <link>https://www.reddit.com/r/devops/comments/1yki34n/looking_for_a_solution_that_ties_git_commits_to_a/</link>
       <guid isPermaLink="false">32ed0cda32fb</guid>
       <pubDate>Mon, 14 Dec 2026 08:36:25 +0000</pubDate>
       <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 56/100 · DevTools &amp; Infrastructure · competitors: none · 1.0h old. Basically, we're looking for a service that allows every commit on our repo to be tied to a person in our IdP.  Ideally it doesn't require developers to manage their own private keys (given the many breaches in that fashion from this year), so it requires the developer to perform…</description>
+      <description>Intent score 60/100 · DevTools &amp; Infrastructure · competitors: none · 30.9h old. Basically, we're looking for a service that allows every commit on our repo to be tied to a person in our IdP.  Ideally it doesn't require developers to manage their own private keys (given the many breaches in that fashion from this year), so it requires the developer to perform…</description>
     </item>
     <item>
-      <title>[56] Any experience with AI compliance services?</title>
-      <link>https://www.reddit.com/r/smallbusiness/comments/1yjym33/any_experience_with_ai_compliance_services/</link>
-      <guid isPermaLink="false">9f020cb6da50</guid>
-      <pubDate>Sun, 13 Dec 2026 16:17:44 +0000</pubDate>
-      <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 56/100 · SaaS &amp; Business Ops · competitors: none · 17.3h old. Been getting tired of trying to handle physical product compliance myself as I keep getting listings blocked or it just takes way too long. I tried some consultants but they were super expensive for the results they provided and the time they took.</description>
-    </item>
-    <item>
-      <title>[56] Packaging</title>
-      <link>https://www.reddit.com/r/smallbusiness/comments/1yjjp0i/packaging/</link>
-      <guid isPermaLink="false">78069ea0ad79</guid>
-      <pubDate>Sun, 13 Dec 2026 02:05:18 +0000</pubDate>
-      <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 56/100 · SaaS &amp; Business Ops · competitors: none · 31.5h old. Hello!
-
-I am new to all things packaging. Right now, we are looking for 10 x 10 x 4.5” custom magnetic closure boxes. The lowest price quote we have gotten is from an Alibaba seller, Shenzhen CyGedin Package Ltd.</description>
-    </item>
-    <item>
-      <title>[55] Which tools can you not function without?</title>
-      <link>https://www.reddit.com/r/productivity/comments/1yk5x7c/which_tools_can_you_not_function_without/</link>
-      <guid isPermaLink="false">969aacc4b373</guid>
-      <pubDate>Sun, 13 Dec 2026 21:35:59 +0000</pubDate>
-      <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 55/100 · SaaS &amp; Business Ops · competitors: none · 12.0h old. Hey, I'm curious what kind of tools are you using guys. Is todo a necessary evil or you have different system? Opened tabs on chrome are valid inbox in my book. Please write just stuff without which you are not functional.</description>
-    </item>
-    <item>
-      <title>[53] How do you manage multiple clients when you're handling website development, SEO, social media and content creation yourself?</title>
-      <link>https://www.reddit.com/r/SEO/comments/1yi89cn/how_do_you_manage_multiple_clients_when_youre/</link>
-      <guid isPermaLink="false">6139b182cd2e</guid>
-      <pubDate>Fri, 11 Dec 2026 10:23:19 +0000</pubDate>
+      <title>[59] Where to Start with SEO-Organic Traffic has been Flat foo Months</title>
+      <link>https://www.reddit.com/r/SEO/comments/1yl9rh9/where_to_start_with_seoorganic_traffic_has_been/</link>
+      <guid isPermaLink="false">7d5619069997</guid>
+      <pubDate>Tue, 15 Dec 2026 06:40:23 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 53/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 71.2h old. I'm currently handling multiple digital marketing tasks, including WordPress website development, SEO, keyword research, social media management, content creation and graphic design.</description>
+      <description>Intent score 59/100 · Sales, Marketing &amp; CRM · competitors: none · 8.8h old. Ad costs are increasing and organic traffic is flat for the last 8-10 months. we have data tracking issues between ads, website and CRM, so we can't even see what is working. this is a common situation for many growing companies right now.</description>
     </item>
     <item>
-      <title>[52] How are you confirming cash-on-delivery orders without holding them a day?</title>
-      <link>https://www.reddit.com/r/ecommerce/comments/1yjoguk/how_are_you_confirming_cashondelivery_orders/</link>
-      <guid isPermaLink="false">ae1e8b0f03bb</guid>
-      <pubDate>Sun, 13 Dec 2026 06:40:19 +0000</pubDate>
-      <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 52/100 · SaaS &amp; Business Ops · competitors: none · 26.9h old. We ship COD for most orders. The problem is not the refusal rate itself, it is that we only find out an order is dead when the courier is already at the door.Right now every COD order sits for a day while someone messages the buyer to confirm.</description>
-    </item>
-    <item>
-      <title>[51] Direct Mail in Customer Success</title>
-      <link>https://www.reddit.com/r/CustomerSuccess/comments/1yk7bon/direct_mail_in_customer_success/</link>
-      <guid isPermaLink="false">921dfa6a52f9</guid>
-      <pubDate>Sun, 13 Dec 2026 22:42:14 +0000</pubDate>
+      <title>[59] How would you build authority and quality backlinks for a growing financial website?</title>
+      <link>https://www.reddit.com/r/SEO/comments/1yl1dj2/how_would_you_build_authority_and_quality/</link>
+      <guid isPermaLink="false">ecf9e239eabd</guid>
+      <pubDate>Mon, 14 Dec 2026 23:27:59 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 51/100 · Sales, Marketing &amp; CRM · competitors: none · 10.9h old. Looking to explore using direct mail in my customer success process, but not sure how other people have gone about it.
+      <description>Intent score 59/100 · Sales, Marketing &amp; CRM · competitors: Outreach · 16.0h old. **How would you build authority and quality backlinks for a growing financial website?**
 
-  
-Any suggestions or experiences are welcome, and what are the best vendors for handling this?</description>
+Hi everyone,
+
+I'm building DipSonar, an independent financial research website targeting the US market, covering stocks, industries, emerging sectors and investment trends.</description>
+    </item>
+    <item>
+      <title>[59] How are you retraining VMware admins for a different hypervisor?</title>
+      <link>https://www.reddit.com/r/ITManagers/comments/1yklvm2/how_are_you_retraining_vmware_admins_for_a/</link>
+      <guid isPermaLink="false">f64c38c0f5e7</guid>
+      <pubDate>Mon, 14 Dec 2026 12:35:03 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 59/100 · DevTools &amp; Infrastructure · competitors: none · 26.9h old. One thing I'd be careful about when moving away from VMware is how much of the team's knowledge is specific to vSphere.  
+An admin can spend ten years working with VMware and still need some time to get comfortable troubleshooting networking or storage on a Linux based host.</description>
+    </item>
+    <item>
+      <title>[57] Where do you deploy your apps ? Looking for render alternative</title>
+      <link>https://www.reddit.com/r/SaaS/comments/1yle752/where_do_you_deploy_your_apps_looking_for_render/</link>
+      <guid isPermaLink="false">fd473c41f2cf</guid>
+      <pubDate>Tue, 15 Dec 2026 11:34:58 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 57/100 · SaaS &amp; Business Ops · competitors: none · 3.9h old. Recently i noticed render com charging for "Outbound Bandwidth" which is pretty wild that every call from my backend to any external service will costs money...</description>
+    </item>
+    <item>
+      <title>[56] Cheaper alternatives to Dext/Hubdoc for messy PDF bank statements &amp; reconciliation checks?</title>
+      <link>https://www.reddit.com/r/Bookkeeping/comments/1ykorcl/cheaper_alternatives_to_dexthubdoc_for_messy_pdf/</link>
+      <guid isPermaLink="false">b2b73e584ebc</guid>
+      <pubDate>Mon, 14 Dec 2026 14:50:14 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 56/100 · SaaS &amp; Business Ops · competitors: none · 24.7h old. Cheaper alternatives to Dext/Hubdoc for messy PDF bank statements &amp; reconciliation checks?</description>
     </item>
   </channel>
 </rss>

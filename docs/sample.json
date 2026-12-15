@@ -1,85 +1,82 @@
 {
   "brand": "IntentWire",
-  "generated_at": "2026-12-14T09:29:36Z",
+  "generated_at": "2026-12-15T15:23:38Z",
   "window_days": 3,
-  "total_leads": 10,
+  "total_leads": 14,
   "sample_size": 10,
   "license": "Free sample. Attribution required. Full feed: https://apify.com/jinsu84/b2b-intent-feed",
   "stats": {
     "by_niche": {
       "ai-automation": 0,
-      "devtools-infra": 2,
-      "sales-marketing-crm": 2,
-      "saas-ops": 6
+      "devtools-infra": 4,
+      "sales-marketing-crm": 5,
+      "saas-ops": 5
     },
     "by_source": {
-      "reddit": 10
+      "hn": 2,
+      "reddit": 12
     },
-    "avg_score": 60.9
+    "avg_score": 60.4
   },
   "leads": [
     {
-      "id": "6f25f32979d7",
-      "intent_score": 83,
-      "title": "self hosted alternatives to 1password",
-      "url": "https://www.reddit.com/r/devops/comments/1yiey0o/self_hosted_alternatives_to_1password/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "devops",
-      "author": "Raemos103",
-      "created_at": "2026-12-11T15:58:09Z",
-      "age_hours": 65.6,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
+      "id": "da553e8f0a15",
+      "intent_score": 76,
+      "title": "Ask HN: Alternatives to cost-surging DreamHost",
+      "url": "https://news.ycombinator.com/item?id=50897756",
+      "source": "hn",
+      "source_label": "Hacker News",
+      "channel": "story",
+      "author": "AuthorizedCust",
+      "created_at": "2026-12-14T21:54:13Z",
+      "age_hours": 17.6,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
       "competitors": [
-        "AWS",
-        "1Password"
+        "WordPress"
       ],
       "intent_phrases": [
         "alternatives to"
       ],
       "budget_signal": null,
-      "team_size_signal": "20 people",
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 16,
-      "excerpt": "We are a startup with many external integrations, and we need to save credentials for these + mfa in a secure way.   \nWe use 1password, and we have hit the 20 people limit.  \nReally like using 1pass but we cannot afford the extra cost as our organization is growing rapidly.",
-      "collected_at": "2026-12-14T09:29:36Z"
-    },
-    {
-      "id": "ae68a3cfa61a",
-      "intent_score": 80,
-      "title": "Building my own ops and automation business: which tool certifications actually help win clients?",
-      "url": "https://www.reddit.com/r/nocode/comments/1yj2o3d/building_my_own_ops_and_automation_business_which/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "nocode",
-      "author": "sencinas",
-      "created_at": "2026-12-12T12:21:27Z",
-      "age_hours": 45.2,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [
-        "Zapier",
-        "n8n",
-        "Jira",
-        "HubSpot",
-        "Freshdesk"
-      ],
-      "intent_phrases": [
-        "which tool"
-      ],
-      "budget_signal": "budget",
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 4,
-      "comments": 11,
-      "excerpt": "I'm working on building a personal business around operations, PMO, process redesign and automation, and I want to spend my training budget where it matters.",
-      "collected_at": "2026-12-14T09:29:36Z"
+      "points": 5,
+      "comments": 7,
+      "excerpt": "I am on DreamHost's \"My Happy Hosting 2 Year Plan\". For my Jan. 2027 renewal, it is $359.76, an eye-popping 25% increase over last time. I mainly use this plan for hosting about about 10 websites. 2 are static HTML, the others are WordPress. None are high traffic.",
+      "collected_at": "2026-12-15T15:23:38Z"
+    },
+    {
+      "id": "efced5715f89",
+      "intent_score": 76,
+      "title": "Ask HN: Alternatives to HashiCorp HCP Terraform",
+      "url": "https://news.ycombinator.com/item?id=50894546",
+      "source": "hn",
+      "source_label": "Hacker News",
+      "channel": "story",
+      "author": "TutleCpt",
+      "created_at": "2026-12-14T18:34:51Z",
+      "age_hours": 20.9,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [
+        "Claude",
+        "Terraform"
+      ],
+      "intent_phrases": [
+        "alternatives to"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 3,
+      "comments": 2,
+      "excerpt": "With the drama, and downtime, of Terraform, what are the best alternatives to migrate to? I asked Claude and it recommended Scalr with OpenTufu. What do you recommend?",
+      "collected_at": "2026-12-15T15:23:38Z"
     },
     {
       "id": "bde3cdbcc333",
-      "intent_score": 67,
+      "intent_score": 65,
       "title": "Unclear checks from QBKS to NetSuite migration",
       "url": "https://www.reddit.com/r/Netsuite/comments/1yjwhzl/unclear_checks_from_qbks_to_netsuite_migration/",
       "source": "reddit",
@@ -87,7 +84,7 @@
       "channel": "Netsuite",
       "author": "Education4575",
       "created_at": "2026-12-13T14:43:30Z",
-      "age_hours": 18.9,
+      "age_hours": 48.8,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
@@ -100,13 +97,41 @@
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 1,
-      "comments": 1,
+      "comments": 4,
       "excerpt": "Hello, I need help!.. so we have unclear checks from migrating from Quickbooks to NetSuite. We only show opening balances so how do we do first bank rec in Netsuite if I dont see each cleared checks?  We no longer have access to NS support so any help will be great!",
-      "collected_at": "2026-12-14T09:29:36Z"
+      "collected_at": "2026-12-15T15:23:38Z"
+    },
+    {
+      "id": "febe338f8f4e",
+      "intent_score": 63,
+      "title": "Best AI Integration courses to take for mid-level professionals?",
+      "url": "https://www.reddit.com/r/marketing/comments/1yl2udi/best_ai_integration_courses_to_take_for_midlevel/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "marketing",
+      "author": "Ok-Initiative3542",
+      "created_at": "2026-12-15T00:32:20Z",
+      "age_hours": 15.0,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Claude",
+        "HubSpot"
+      ],
+      "intent_phrases": [
+        "would recommend"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 0,
+      "comments": 23,
+      "excerpt": "LinkedIn offerings are disappointing.  I work in Google Ads, Claude, HubSpot, etc. Not seeing much that seems to be free / low cost. Any courses anyone here would recommend?",
+      "collected_at": "2026-12-15T15:23:38Z"
     },
     {
       "id": "32ed0cda32fb",
-      "intent_score": 56,
+      "intent_score": 60,
       "title": "Looking for a solution that ties git commits to a SSO",
       "url": "https://www.reddit.com/r/devops/comments/1yki34n/looking_for_a_solution_that_ties_git_commits_to_a/",
       "source": "reddit",
@@ -114,7 +139,7 @@
       "channel": "devops",
       "author": "hamster_drive",
       "created_at": "2026-12-14T08:36:25Z",
-      "age_hours": 1.0,
+      "age_hours": 30.9,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [],
@@ -124,152 +149,102 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 1,
-      "comments": 0,
+      "points": 13,
+      "comments": 28,
       "excerpt": "Basically, we're looking for a service that allows every commit on our repo to be tied to a person in our IdP.  Ideally it doesn't require developers to manage their own private keys (given the many breaches in that fashion from this year), so it requires the developer to perform…",
-      "collected_at": "2026-12-14T09:29:36Z"
+      "collected_at": "2026-12-15T15:23:38Z"
     },
     {
-      "id": "9f020cb6da50",
-      "intent_score": 56,
-      "title": "Any experience with AI compliance services?",
-      "url": "https://www.reddit.com/r/smallbusiness/comments/1yjym33/any_experience_with_ai_compliance_services/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "smallbusiness",
-      "author": "UpperHomework4987",
-      "created_at": "2026-12-13T16:17:44Z",
-      "age_hours": 17.3,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "experience with",
-        "would recommend"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 1,
-      "excerpt": "Been getting tired of trying to handle physical product compliance myself as I keep getting listings blocked or it just takes way too long. I tried some consultants but they were super expensive for the results they provided and the time they took.",
-      "collected_at": "2026-12-14T09:29:36Z"
-    },
-    {
-      "id": "78069ea0ad79",
-      "intent_score": 56,
-      "title": "Packaging",
-      "url": "https://www.reddit.com/r/smallbusiness/comments/1yjjp0i/packaging/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "smallbusiness",
-      "author": "guidette222",
-      "created_at": "2026-12-13T02:05:18Z",
-      "age_hours": 31.5,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "any recommendations"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 2,
-      "comments": 22,
-      "excerpt": "Hello!\n\nI am new to all things packaging. Right now, we are looking for 10 x 10 x 4.5” custom magnetic closure boxes. The lowest price quote we have gotten is from an Alibaba seller, Shenzhen CyGedin Package Ltd.",
-      "collected_at": "2026-12-14T09:29:36Z"
-    },
-    {
-      "id": "969aacc4b373",
-      "intent_score": 55,
-      "title": "Which tools can you not function without?",
-      "url": "https://www.reddit.com/r/productivity/comments/1yk5x7c/which_tools_can_you_not_function_without/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "productivity",
-      "author": "matthewporuben",
-      "created_at": "2026-12-13T21:35:59Z",
-      "age_hours": 12.0,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "which tool"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 0,
-      "excerpt": "Hey, I'm curious what kind of tools are you using guys. Is todo a necessary evil or you have different system? Opened tabs on chrome are valid inbox in my book. Please write just stuff without which you are not functional.",
-      "collected_at": "2026-12-14T09:29:36Z"
-    },
-    {
-      "id": "6139b182cd2e",
-      "intent_score": 53,
-      "title": "How do you manage multiple clients when you're handling website development, SEO, social media and content creation yourself?",
-      "url": "https://www.reddit.com/r/SEO/comments/1yi89cn/how_do_you_manage_multiple_clients_when_youre/",
+      "id": "7d5619069997",
+      "intent_score": 59,
+      "title": "Where to Start with SEO-Organic Traffic has been Flat foo Months",
+      "url": "https://www.reddit.com/r/SEO/comments/1yl9rh9/where_to_start_with_seoorganic_traffic_has_been/",
       "source": "reddit",
       "source_label": "Reddit",
       "channel": "SEO",
-      "author": "Spyraabizz",
-      "created_at": "2026-12-11T10:23:19Z",
-      "age_hours": 71.2,
+      "author": "just_call_me_n_u",
+      "created_at": "2026-12-15T06:40:23Z",
+      "age_hours": 8.8,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "WordPress"
-      ],
+      "competitors": [],
       "intent_phrases": [
-        "which tool"
+        "anyone recommend",
+        "can anyone recommend"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 4,
-      "comments": 15,
-      "excerpt": "I'm currently handling multiple digital marketing tasks, including WordPress website development, SEO, keyword research, social media management, content creation and graphic design.",
-      "collected_at": "2026-12-14T09:29:36Z"
+      "points": 12,
+      "comments": 29,
+      "excerpt": "Ad costs are increasing and organic traffic is flat for the last 8-10 months. we have data tracking issues between ads, website and CRM, so we can't even see what is working. this is a common situation for many growing companies right now.",
+      "collected_at": "2026-12-15T15:23:38Z"
     },
     {
-      "id": "ae1e8b0f03bb",
-      "intent_score": 52,
-      "title": "How are you confirming cash-on-delivery orders without holding them a day?",
-      "url": "https://www.reddit.com/r/ecommerce/comments/1yjoguk/how_are_you_confirming_cashondelivery_orders/",
+      "id": "ecf9e239eabd",
+      "intent_score": 59,
+      "title": "How would you build authority and quality backlinks for a growing financial website?",
+      "url": "https://www.reddit.com/r/SEO/comments/1yl1dj2/how_would_you_build_authority_and_quality/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "ecommerce",
-      "author": "Afraid_Vacation_9043",
-      "created_at": "2026-12-13T06:40:19Z",
-      "age_hours": 26.9,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
+      "channel": "SEO",
+      "author": "DipSonar78",
+      "created_at": "2026-12-14T23:27:59Z",
+      "age_hours": 16.0,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Outreach"
+      ],
       "intent_phrases": [
-        "tool recommendations"
+        "which platform"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 2,
-      "comments": 22,
-      "excerpt": "We ship COD for most orders. The problem is not the refusal rate itself, it is that we only find out an order is dead when the courier is already at the door.Right now every COD order sits for a day while someone messages the buyer to confirm.",
-      "collected_at": "2026-12-14T09:29:36Z"
+      "comments": 7,
+      "excerpt": "**How would you build authority and quality backlinks for a growing financial website?**\n\nHi everyone,\n\nI'm building DipSonar, an independent financial research website targeting the US market, covering stocks, industries, emerging sectors and investment trends.",
+      "collected_at": "2026-12-15T15:23:38Z"
     },
     {
-      "id": "921dfa6a52f9",
-      "intent_score": 51,
-      "title": "Direct Mail in Customer Success",
-      "url": "https://www.reddit.com/r/CustomerSuccess/comments/1yk7bon/direct_mail_in_customer_success/",
+      "id": "f64c38c0f5e7",
+      "intent_score": 59,
+      "title": "How are you retraining VMware admins for a different hypervisor?",
+      "url": "https://www.reddit.com/r/ITManagers/comments/1yklvm2/how_are_you_retraining_vmware_admins_for_a/",
       "source": "reddit",
       "source_label": "Reddit",
-      "channel": "CustomerSuccess",
-      "author": "AlbusPotter7",
-      "created_at": "2026-12-13T22:42:14Z",
-      "age_hours": 10.9,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
+      "channel": "ITManagers",
+      "author": "Remarkable-Soft5673",
+      "created_at": "2026-12-14T12:35:03Z",
+      "age_hours": 26.9,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [],
+      "intent_phrases": [
+        "we're evaluating"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 5,
+      "comments": 1,
+      "excerpt": "One thing I'd be careful about when moving away from VMware is how much of the team's knowledge is specific to vSphere.  \nAn admin can spend ten years working with VMware and still need some time to get comfortable troubleshooting networking or storage on a Linux based host.",
+      "collected_at": "2026-12-15T15:23:38Z"
+    },
+    {
+      "id": "fd473c41f2cf",
+      "intent_score": 57,
+      "title": "Where do you deploy your apps ? Looking for render alternative",
+      "url": "https://www.reddit.com/r/SaaS/comments/1yle752/where_do_you_deploy_your_apps_looking_for_render/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "SaaS",
+      "author": "Affectionate_Bar_438",
+      "created_at": "2026-12-15T11:34:58Z",
+      "age_hours": 3.9,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
       "competitors": [],
       "intent_phrases": [
         "any suggestions"
@@ -277,10 +252,35 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 0,
-      "comments": 2,
-      "excerpt": "Looking to explore using direct mail in my customer success process, but not sure how other people have gone about it.\n\n  \nAny suggestions or experiences are welcome, and what are the best vendors for handling this?",
-      "collected_at": "2026-12-14T09:29:36Z"
+      "points": 1,
+      "comments": 9,
+      "excerpt": "Recently i noticed render com charging for \"Outbound Bandwidth\" which is pretty wild that every call from my backend to any external service will costs money...",
+      "collected_at": "2026-12-15T15:23:38Z"
+    },
+    {
+      "id": "b2b73e584ebc",
+      "intent_score": 56,
+      "title": "Cheaper alternatives to Dext/Hubdoc for messy PDF bank statements & reconciliation checks?",
+      "url": "https://www.reddit.com/r/Bookkeeping/comments/1ykorcl/cheaper_alternatives_to_dexthubdoc_for_messy_pdf/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "Bookkeeping",
+      "author": "NoButterfly1331",
+      "created_at": "2026-12-14T14:50:14Z",
+      "age_hours": 24.7,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "alternatives to"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 0,
+      "excerpt": "",
+      "collected_at": "2026-12-15T15:23:38Z"
     }
   ]
 }
