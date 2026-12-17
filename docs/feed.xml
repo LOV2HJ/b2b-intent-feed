@@ -3,96 +3,97 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 17 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 20 leads.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:29:21 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:46:14 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[81] Migrating from Zoho Mail to Google Workspace – data loss, existing threads, and cold email warmup?</title>
+      <title>[80] Migrating from Zoho Mail to Google Workspace – data loss, existing threads, and cold email warmup?</title>
       <link>https://www.reddit.com/r/Zoho/comments/1yljc89/migrating_from_zoho_mail_to_google_workspace_data/</link>
       <guid isPermaLink="false">7c4fdb93f5a0</guid>
       <pubDate>Tue, 15 Dec 2026 15:42:28 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 81/100 · Sales, Marketing &amp; CRM · competitors: Outreach, Google Workspace · 17.9h old. Hey everyone,
+      <description>Intent score 80/100 · Sales, Marketing &amp; CRM · competitors: Outreach, Google Workspace · 34.2h old. Hey everyone,
 
 We’re planning to move our email over from Zoho Mail to Google Workspace using the same domain, and I want to make sure we don’t break anything in the process. For anyone who has done this switch recently, I’d appreciate some guidance on a few things:
 
 1.</description>
     </item>
     <item>
-      <title>[74] Ask HN: Alternatives to cost-surging DreamHost</title>
+      <title>[75] Remote access tool recommendations for a small business – ScreenConnect or alternatives?</title>
+      <link>https://www.reddit.com/r/sysadmin/comments/1ymonpx/remote_access_tool_recommendations_for_a_small/</link>
+      <guid isPermaLink="false">2b45ccbcf28d</guid>
+      <pubDate>Thu, 17 Dec 2026 00:04:31 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 75/100 · DevTools &amp; Infrastructure · competitors: GCP, Google Workspace · 1.8h old. Hi all!
+
+I've recently joined a new company that's missing a few things from an endpoint management and security perspective. I've already deployed Action1 across all user devices, which covers patch management, vulnerability visibility, software deployment and remote script exec…</description>
+    </item>
+    <item>
+      <title>[73] Any recommendations for new services?</title>
+      <link>https://www.reddit.com/r/OpenAI/comments/1ym8efx/any_recommendations_for_new_services/</link>
+      <guid isPermaLink="false">850b60e9f607</guid>
+      <pubDate>Wed, 16 Dec 2026 12:25:54 +0000</pubDate>
+      <category>AI &amp; Automation</category>
+      <description>Intent score 73/100 · AI &amp; Automation · competitors: Claude, Gemini · 13.5h old. So just like everyone else I've been hit pretty hard by the change. I mean, I knew it was gonna happen *eventually*, it was too good for chat usage to continue how it was. 
+
+I primarily used chat for studying + general research purposes.</description>
+    </item>
+    <item>
+      <title>[72] Ask HN: Alternatives to cost-surging DreamHost</title>
       <link>https://news.ycombinator.com/item?id=50897756</link>
       <guid isPermaLink="false">da553e8f0a15</guid>
       <pubDate>Mon, 14 Dec 2026 21:54:13 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 74/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 35.7h old. I am on DreamHost's "My Happy Hosting 2 Year Plan". For my Jan. 2027 renewal, it is $359.76, an eye-popping 25% increase over last time. I mainly use this plan for hosting about about 10 websites. 2 are static HTML, the others are WordPress. None are high traffic.</description>
+      <description>Intent score 72/100 · Sales, Marketing &amp; CRM · competitors: WordPress · 52.0h old. I am on DreamHost's "My Happy Hosting 2 Year Plan". For my Jan. 2027 renewal, it is $359.76, an eye-popping 25% increase over last time. I mainly use this plan for hosting about about 10 websites. 2 are static HTML, the others are WordPress. None are high traffic.</description>
     </item>
     <item>
-      <title>[74] Ask HN: Alternatives to HashiCorp HCP Terraform</title>
+      <title>[72] Ask HN: Alternatives to HashiCorp HCP Terraform</title>
       <link>https://news.ycombinator.com/item?id=50894546</link>
       <guid isPermaLink="false">efced5715f89</guid>
       <pubDate>Mon, 14 Dec 2026 18:34:51 +0000</pubDate>
       <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 74/100 · DevTools &amp; Infrastructure · competitors: Claude, Terraform · 39.0h old. With the drama, and downtime, of Terraform, what are the best alternatives to migrate to? I asked Claude and it recommended Scalr with OpenTufu. What do you recommend?</description>
+      <description>Intent score 72/100 · DevTools &amp; Infrastructure · competitors: Claude, Terraform · 55.3h old. With the drama, and downtime, of Terraform, what are the best alternatives to migrate to? I asked Claude and it recommended Scalr with OpenTufu. What do you recommend?</description>
     </item>
     <item>
-      <title>[72] What do you use for your self study notes??Notion or something with better linking??</title>
+      <title>[71] What do you use for your self study notes??Notion or something with better linking??</title>
       <link>https://www.reddit.com/r/Notion/comments/1ylpxn4/what_do_you_use_for_your_self_study_notesnotion/</link>
       <guid isPermaLink="false">4813b93626c5</guid>
       <pubDate>Tue, 15 Dec 2026 20:06:26 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 72/100 · SaaS &amp; Business Ops · competitors: Notion · 13.5h old. My notion workspace is getting huge, filled with book notes and course materials , but noticing concepts. I want a system that helps me link ideas across what I read and study, revisit the, and actually retain what I learn. I'm open to alternatives to Notion.</description>
+      <description>Intent score 71/100 · SaaS &amp; Business Ops · competitors: Notion · 29.8h old. My notion workspace is getting huge, filled with book notes and course materials , but noticing concepts. I want a system that helps me link ideas across what I read and study, revisit the, and actually retain what I learn. I'm open to alternatives to Notion.</description>
     </item>
     <item>
-      <title>[71] Any alternatives to MakeMKV?</title>
+      <title>[70] Any alternatives to MakeMKV?</title>
       <link>https://www.reddit.com/r/selfhosted/comments/1ylu503/any_alternatives_to_makemkv/</link>
       <guid isPermaLink="false">d9020efe234d</guid>
       <pubDate>Tue, 15 Dec 2026 23:08:13 +0000</pubDate>
       <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 71/100 · DevTools &amp; Infrastructure · competitors: none · 10.5h old. It looks like I will be running into some trouble with my media server soon, as there is no options for me to buy the MakeMKV registration key.</description>
+      <description>Intent score 70/100 · DevTools &amp; Infrastructure · competitors: none · 26.8h old. It looks like I will be running into some trouble with my media server soon, as there is no options for me to buy the MakeMKV registration key.</description>
     </item>
     <item>
-      <title>[66] How to accept payments without revealing home address UK?</title>
-      <link>https://www.reddit.com/r/SaaS/comments/1ylm12f/how_to_accept_payments_without_revealing_home/</link>
-      <guid isPermaLink="false">59fc4ba058b0</guid>
-      <pubDate>Tue, 15 Dec 2026 17:30:39 +0000</pubDate>
+      <title>[68] Looking for a Reddit tool [dont recommend anything above $30/month cant afford it]</title>
+      <link>https://www.reddit.com/r/SaaS/comments/1ymltxe/looking_for_a_reddit_tool_dont_recommend_anything/</link>
+      <guid isPermaLink="false">40565ce97f54</guid>
+      <pubDate>Wed, 16 Dec 2026 21:57:59 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 66/100 · SaaS &amp; Business Ops · competitors: Box, Paddle · 16.1h old. Hello! I'm looking to release a few apps and sites with purchases in them. 
-
-I previously had a limited company and used IconOffices to have an app on the AppStore without my personal address, but their service while it technically worked was slow, and the interface and customer…</description>
+      <description>Intent score 68/100 · SaaS &amp; Business Ops · competitors: none · 3.9h old. Does anyone have a tool to find prospects on Reddit? So far, I've been using [redwing.site](http://redwing.site) and [bazzly.ai](http://bazzly.ai), but both doesn't allow me to post in bulk. I'm looking for something that can help with posting at scale. Any recommendations?</description>
     </item>
     <item>
-      <title>[65] Unclear checks from QBKS to NetSuite migration</title>
-      <link>https://www.reddit.com/r/Netsuite/comments/1yjwhzl/unclear_checks_from_qbks_to_netsuite_migration/</link>
-      <guid isPermaLink="false">bde3cdbcc333</guid>
-      <pubDate>Sun, 13 Dec 2026 14:43:30 +0000</pubDate>
-      <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 65/100 · SaaS &amp; Business Ops · competitors: QuickBooks · 66.9h old. Hello, I need help!.. so we have unclear checks from migrating from Quickbooks to NetSuite. We only show opening balances so how do we do first bank rec in Netsuite if I dont see each cleared checks?  We no longer have access to NS support so any help will be great!</description>
-    </item>
-    <item>
-      <title>[61] Best AI Integration courses to take for mid-level professionals?</title>
-      <link>https://www.reddit.com/r/marketing/comments/1yl2udi/best_ai_integration_courses_to_take_for_midlevel/</link>
-      <guid isPermaLink="false">febe338f8f4e</guid>
-      <pubDate>Tue, 15 Dec 2026 00:32:20 +0000</pubDate>
+      <title>[60] Ask HN: What does the internet without ads look like?</title>
+      <link>https://news.ycombinator.com/item?id=50927120</link>
+      <guid isPermaLink="false">2f8fe09dc140</guid>
+      <pubDate>Wed, 16 Dec 2026 22:18:56 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 61/100 · Sales, Marketing &amp; CRM · competitors: Claude, HubSpot · 33.0h old. LinkedIn offerings are disappointing.  I work in Google Ads, Claude, HubSpot, etc. Not seeing much that seems to be free / low cost. Any courses anyone here would recommend?</description>
+      <description>Intent score 60/100 · Sales, Marketing &amp; CRM · competitors: none · 3.6h old. Obviously we have had a lot of discussion about alternatives to advertising-supported internet but I don’t think we have seen any definitive answer to how it might actually look.</description>
     </item>
     <item>
-      <title>[60] How are you retraining VMware admins for a different hypervisor?</title>
-      <link>https://www.reddit.com/r/ITManagers/comments/1yklvm2/how_are_you_retraining_vmware_admins_for_a/</link>
-      <guid isPermaLink="false">f64c38c0f5e7</guid>
-      <pubDate>Mon, 14 Dec 2026 12:35:03 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 60/100 · DevTools &amp; Infrastructure · competitors: none · 45.0h old. One thing I'd be careful about when moving away from VMware is how much of the team's knowledge is specific to vSphere.  
-An admin can spend ten years working with VMware and still need some time to get comfortable troubleshooting networking or storage on a Linux based host.</description>
-    </item>
-    <item>
-      <title>[58] Looking for Software for Webdesigner</title>
+      <title>[59] Looking for Software for Webdesigner</title>
       <link>https://www.reddit.com/r/SaaS/comments/1ym137g/looking_for_software_for_webdesigner/</link>
       <guid isPermaLink="false">1a95fae270e9</guid>
       <pubDate>Wed, 16 Dec 2026 04:51:58 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 58/100 · SaaS &amp; Business Ops · competitors: none · 4.7h old. Hey I'm looking for software which helps web designers find leads, close leads, create websites, productivity, and others usefull things. If you built anything specific or for web designers too, please drop your link
+      <description>Intent score 59/100 · SaaS &amp; Business Ops · competitors: none · 21.0h old. Hey I'm looking for software which helps web designers find leads, close leads, create websites, productivity, and others usefull things. If you built anything specific or for web designers too, please drop your link
 
 trying to level up my game😅</description>
     </item>

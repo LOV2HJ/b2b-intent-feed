@@ -1,79 +1,78 @@
 {
   "brand": "IntentWire",
   "version": "1.0.0",
-  "generated_at": "2026-12-16T09:29:21Z",
+  "generated_at": "2026-12-17T01:46:14Z",
   "window_days": 3,
   "min_score": 50,
   "sources": [
     {
       "id": "hn",
       "label": "Hacker News",
-      "candidates": 192,
-      "seconds": 8.3,
+      "candidates": 209,
+      "seconds": 9.4,
       "status": "ok",
       "errors": []
     },
     {
       "id": "reddit",
       "label": "Reddit",
-      "candidates": 2358,
-      "seconds": 352.2,
+      "candidates": 2981,
+      "seconds": 435.8,
       "status": "partial",
       "errors": [
-        "reddit r/startups: request failed",
-        "reddit r/humanresources: request failed",
-        "reddit r/ProductManagement: request failed"
+        "reddit r/bookkeeping: request failed",
+        "reddit r/EmailMarketing: request failed"
       ]
     },
     {
       "id": "lobsters",
       "label": "Lobsters",
-      "candidates": 34,
-      "seconds": 0.3,
+      "candidates": 31,
+      "seconds": 0.2,
       "status": "ok",
       "errors": []
     }
   ],
   "stats": {
-    "raw_candidates": 2584,
-    "intent_candidates": 17,
-    "leads": 17,
+    "raw_candidates": 3221,
+    "intent_candidates": 20,
+    "leads": 20,
     "below_threshold": 7,
     "duplicates_removed": 0,
     "rejected": {
-      "no_intent": 2068,
-      "self_promo": 219,
-      "removed": 81,
-      "job_post": 68,
-      "comment_digression": 36,
-      "no_software_context": 21,
-      "not_an_ask": 20,
-      "content_marketing": 15,
-      "weak_context": 11,
-      "no_context": 8,
-      "link_farm": 8,
-      "spam": 4,
+      "no_intent": 2560,
+      "self_promo": 246,
+      "removed": 123,
+      "job_post": 102,
+      "comment_digression": 38,
+      "no_software_context": 34,
+      "not_an_ask": 32,
+      "weak_context": 17,
+      "content_marketing": 17,
+      "no_context": 10,
+      "link_farm": 9,
+      "spam": 5,
       "too_thin": 1
     },
     "by_niche": {
-      "ai-automation": 1,
-      "devtools-infra": 5,
-      "sales-marketing-crm": 4,
-      "saas-ops": 7
+      "ai-automation": 2,
+      "devtools-infra": 8,
+      "sales-marketing-crm": 7,
+      "saas-ops": 3
     },
     "by_source": {
-      "reddit": 15,
-      "hn": 2
+      "reddit": 17,
+      "hn": 3
     },
-    "score_min": 50,
-    "score_median": 60,
-    "score_max": 81,
-    "avg_score": 62.6
+    "score_min": 55,
+    "score_median": 59,
+    "score_max": 80,
+    "avg_score": 63.5
   },
   "leads": [
     {
       "id": "7c4fdb93f5a0",
-      "intent_score": 81,
+      "intent_score": 80,
       "title": "Migrating from Zoho Mail to Google Workspace – data loss, existing threads, and cold email warmup?",
       "url": "https://www.reddit.com/r/Zoho/comments/1yljc89/migrating_from_zoho_mail_to_google_workspace_data/",
       "source": "reddit",
@@ -81,7 +80,7 @@
       "channel": "Zoho",
       "author": "CuriousEagle8348",
       "created_at": "2026-12-15T15:42:28Z",
-      "age_hours": 17.9,
+      "age_hours": 34.2,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -96,13 +95,72 @@
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 6,
-      "comments": 5,
+      "comments": 6,
       "excerpt": "Hey everyone,\n\nWe’re planning to move our email over from Zoho Mail to Google Workspace using the same domain, and I want to make sure we don’t break anything in the process. For anyone who has done this switch recently, I’d appreciate some guidance on a few things:\n\n1.",
-      "collected_at": "2026-12-16T09:29:21Z"
+      "collected_at": "2026-12-17T01:46:14Z"
+    },
+    {
+      "id": "2b45ccbcf28d",
+      "intent_score": 75,
+      "title": "Remote access tool recommendations for a small business – ScreenConnect or alternatives?",
+      "url": "https://www.reddit.com/r/sysadmin/comments/1ymonpx/remote_access_tool_recommendations_for_a_small/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "sysadmin",
+      "author": "ConclusionLumpy6967",
+      "created_at": "2026-12-17T00:04:31Z",
+      "age_hours": 1.8,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [
+        "GCP",
+        "Google Workspace"
+      ],
+      "intent_phrases": [
+        "recommendations for",
+        "tool recommendations",
+        "any recommendations"
+      ],
+      "budget_signal": null,
+      "team_size_signal": "50 employees",
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 3,
+      "excerpt": "Hi all!\n\nI've recently joined a new company that's missing a few things from an endpoint management and security perspective. I've already deployed Action1 across all user devices, which covers patch management, vulnerability visibility, software deployment and remote script exec…",
+      "collected_at": "2026-12-17T01:46:14Z"
+    },
+    {
+      "id": "850b60e9f607",
+      "intent_score": 73,
+      "title": "Any recommendations for new services?",
+      "url": "https://www.reddit.com/r/OpenAI/comments/1ym8efx/any_recommendations_for_new_services/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "OpenAI",
+      "author": "AquaRing105",
+      "created_at": "2026-12-16T12:25:54Z",
+      "age_hours": 13.5,
+      "niche": "ai-automation",
+      "niche_label": "AI & Automation",
+      "competitors": [
+        "Claude",
+        "Gemini"
+      ],
+      "intent_phrases": [
+        "any recommendations",
+        "recommendations for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 12,
+      "comments": 12,
+      "excerpt": "So just like everyone else I've been hit pretty hard by the change. I mean, I knew it was gonna happen *eventually*, it was too good for chat usage to continue how it was. \n\nI primarily used chat for studying + general research purposes.",
+      "collected_at": "2026-12-17T01:46:14Z"
     },
     {
       "id": "da553e8f0a15",
-      "intent_score": 74,
+      "intent_score": 72,
       "title": "Ask HN: Alternatives to cost-surging DreamHost",
       "url": "https://news.ycombinator.com/item?id=50897756",
       "source": "hn",
@@ -110,7 +168,7 @@
       "channel": "story",
       "author": "AuthorizedCust",
       "created_at": "2026-12-14T21:54:13Z",
-      "age_hours": 35.7,
+      "age_hours": 52.0,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -125,11 +183,11 @@
       "points": 5,
       "comments": 7,
       "excerpt": "I am on DreamHost's \"My Happy Hosting 2 Year Plan\". For my Jan. 2027 renewal, it is $359.76, an eye-popping 25% increase over last time. I mainly use this plan for hosting about about 10 websites. 2 are static HTML, the others are WordPress. None are high traffic.",
-      "collected_at": "2026-12-16T09:29:21Z"
+      "collected_at": "2026-12-17T01:46:14Z"
     },
     {
       "id": "efced5715f89",
-      "intent_score": 74,
+      "intent_score": 72,
       "title": "Ask HN: Alternatives to HashiCorp HCP Terraform",
       "url": "https://news.ycombinator.com/item?id=50894546",
       "source": "hn",
@@ -137,7 +195,7 @@
       "channel": "story",
       "author": "TutleCpt",
       "created_at": "2026-12-14T18:34:51Z",
-      "age_hours": 39.0,
+      "age_hours": 55.3,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [
@@ -153,11 +211,11 @@
       "points": 3,
       "comments": 2,
       "excerpt": "With the drama, and downtime, of Terraform, what are the best alternatives to migrate to? I asked Claude and it recommended Scalr with OpenTufu. What do you recommend?",
-      "collected_at": "2026-12-16T09:29:21Z"
+      "collected_at": "2026-12-17T01:46:14Z"
     },
     {
       "id": "4813b93626c5",
-      "intent_score": 72,
+      "intent_score": 71,
       "title": "What do you use for your self study notes??Notion or something with better linking??",
       "url": "https://www.reddit.com/r/Notion/comments/1ylpxn4/what_do_you_use_for_your_self_study_notesnotion/",
       "source": "reddit",
@@ -165,7 +223,7 @@
       "channel": "Notion",
       "author": "Thin_Interaction9398",
       "created_at": "2026-12-15T20:06:26Z",
-      "age_hours": 13.5,
+      "age_hours": 29.8,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
@@ -178,14 +236,14 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 1,
-      "comments": 10,
+      "points": 3,
+      "comments": 17,
       "excerpt": "My notion workspace is getting huge, filled with book notes and course materials , but noticing concepts. I want a system that helps me link ideas across what I read and study, revisit the, and actually retain what I learn. I'm open to alternatives to Notion.",
-      "collected_at": "2026-12-16T09:29:21Z"
+      "collected_at": "2026-12-17T01:46:14Z"
     },
     {
       "id": "d9020efe234d",
-      "intent_score": 71,
+      "intent_score": 70,
       "title": "Any alternatives to MakeMKV?",
       "url": "https://www.reddit.com/r/selfhosted/comments/1ylu503/any_alternatives_to_makemkv/",
       "source": "reddit",
@@ -193,7 +251,7 @@
       "channel": "selfhosted",
       "author": "Both-Imagination4973",
       "created_at": "2026-12-15T23:08:13Z",
-      "age_hours": 10.5,
+      "age_hours": 26.8,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [],
@@ -204,70 +262,90 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 16,
-      "comments": 32,
+      "points": 31,
+      "comments": 48,
       "excerpt": "It looks like I will be running into some trouble with my media server soon, as there is no options for me to buy the MakeMKV registration key.",
-      "collected_at": "2026-12-16T09:29:21Z"
+      "collected_at": "2026-12-17T01:46:14Z"
     },
     {
-      "id": "59fc4ba058b0",
-      "intent_score": 66,
-      "title": "How to accept payments without revealing home address UK?",
-      "url": "https://www.reddit.com/r/SaaS/comments/1ylm12f/how_to_accept_payments_without_revealing_home/",
+      "id": "40565ce97f54",
+      "intent_score": 68,
+      "title": "Looking for a Reddit tool [dont recommend anything above $30/month cant afford it]",
+      "url": "https://www.reddit.com/r/SaaS/comments/1ymltxe/looking_for_a_reddit_tool_dont_recommend_anything/",
       "source": "reddit",
       "source_label": "Reddit",
       "channel": "SaaS",
-      "author": "christopher-lumbus",
-      "created_at": "2026-12-15T17:30:39Z",
-      "age_hours": 16.1,
+      "author": "identified057",
+      "created_at": "2026-12-16T21:57:59Z",
+      "age_hours": 3.9,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
-      "competitors": [
-        "Box",
-        "Paddle"
-      ],
+      "competitors": [],
       "intent_phrases": [
-        "suggestions for",
-        "any suggestions"
+        "recommend any",
+        "any recommendations"
       ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 4,
-      "comments": 13,
-      "excerpt": "Hello! I'm looking to release a few apps and sites with purchases in them. \n\nI previously had a limited company and used IconOffices to have an app on the AppStore without my personal address, but their service while it technically worked was slow, and the interface and customer…",
-      "collected_at": "2026-12-16T09:29:21Z"
-    },
-    {
-      "id": "bde3cdbcc333",
-      "intent_score": 65,
-      "title": "Unclear checks from QBKS to NetSuite migration",
-      "url": "https://www.reddit.com/r/Netsuite/comments/1yjwhzl/unclear_checks_from_qbks_to_netsuite_migration/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "Netsuite",
-      "author": "Education4575",
-      "created_at": "2026-12-13T14:43:30Z",
-      "age_hours": 66.9,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [
-        "QuickBooks"
-      ],
-      "intent_phrases": [
-        "migrating from"
-      ],
-      "budget_signal": null,
+      "budget_signal": "$30/mo",
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 1,
-      "comments": 4,
-      "excerpt": "Hello, I need help!.. so we have unclear checks from migrating from Quickbooks to NetSuite. We only show opening balances so how do we do first bank rec in Netsuite if I dont see each cleared checks?  We no longer have access to NS support so any help will be great!",
-      "collected_at": "2026-12-16T09:29:21Z"
+      "comments": 3,
+      "excerpt": "Does anyone have a tool to find prospects on Reddit? So far, I've been using [redwing.site](http://redwing.site) and [bazzly.ai](http://bazzly.ai), but both doesn't allow me to post in bulk. I'm looking for something that can help with posting at scale. Any recommendations?",
+      "collected_at": "2026-12-17T01:46:14Z"
+    },
+    {
+      "id": "2f8fe09dc140",
+      "intent_score": 60,
+      "title": "Ask HN: What does the internet without ads look like?",
+      "url": "https://news.ycombinator.com/item?id=50927120",
+      "source": "hn",
+      "source_label": "Hacker News",
+      "channel": "story",
+      "author": "IgorPartola",
+      "created_at": "2026-12-16T22:18:56Z",
+      "age_hours": 3.6,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
+      "intent_phrases": [
+        "alternatives to"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 2,
+      "comments": 0,
+      "excerpt": "Obviously we have had a lot of discussion about alternatives to advertising-supported internet but I don’t think we have seen any definitive answer to how it might actually look.",
+      "collected_at": "2026-12-17T01:46:14Z"
+    },
+    {
+      "id": "1a95fae270e9",
+      "intent_score": 59,
+      "title": "Looking for Software for Webdesigner",
+      "url": "https://www.reddit.com/r/SaaS/comments/1ym137g/looking_for_software_for_webdesigner/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "SaaS",
+      "author": "MaskedDesigner",
+      "created_at": "2026-12-16T04:51:58Z",
+      "age_hours": 21.0,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "looking for software"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 2,
+      "comments": 5,
+      "excerpt": "Hey I'm looking for software which helps web designers find leads, close leads, create websites, productivity, and others usefull things. If you built anything specific or for web designers too, please drop your link\n\ntrying to level up my game😅",
+      "collected_at": "2026-12-17T01:46:14Z"
     },
     {
       "id": "febe338f8f4e",
-      "intent_score": 61,
+      "intent_score": 59,
       "title": "Best AI Integration courses to take for mid-level professionals?",
       "url": "https://www.reddit.com/r/marketing/comments/1yl2udi/best_ai_integration_courses_to_take_for_midlevel/",
       "source": "reddit",
@@ -275,7 +353,7 @@
       "channel": "marketing",
       "author": "Ok-Initiative3542",
       "created_at": "2026-12-15T00:32:20Z",
-      "age_hours": 33.0,
+      "age_hours": 49.4,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [
@@ -289,13 +367,64 @@
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 0,
-      "comments": 25,
+      "comments": 27,
       "excerpt": "LinkedIn offerings are disappointing.  I work in Google Ads, Claude, HubSpot, etc. Not seeing much that seems to be free / low cost. Any courses anyone here would recommend?",
-      "collected_at": "2026-12-16T09:29:21Z"
+      "collected_at": "2026-12-17T01:46:14Z"
+    },
+    {
+      "id": "cfa25b8226a4",
+      "intent_score": 58,
+      "title": "Homeserver backup anxiety.",
+      "url": "https://www.reddit.com/r/selfhosted/comments/1ym11uc/homeserver_backup_anxiety/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "selfhosted",
+      "author": "Suspicious-Visit-122",
+      "created_at": "2026-12-16T04:49:58Z",
+      "age_hours": 21.1,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [],
+      "intent_phrases": [
+        "need a solution"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 8,
+      "comments": 20,
+      "excerpt": "I don't know if it's the correct platform to post this ..anyway\n\nI have a homeserver (r5 3400g , 3 1tb hdd,and 240 sata and 16+4 gig ddr4)\n\nI tried using immich, nextcloud,other selfhosted things to get away from google",
+      "collected_at": "2026-12-17T01:46:14Z"
+    },
+    {
+      "id": "7d5619069997",
+      "intent_score": 58,
+      "title": "Where to Start with SEO-Organic Traffic has been Flat foo Months",
+      "url": "https://www.reddit.com/r/SEO/comments/1yl9rh9/where_to_start_with_seoorganic_traffic_has_been/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "SEO",
+      "author": "just_call_me_n_u",
+      "created_at": "2026-12-15T06:40:23Z",
+      "age_hours": 43.2,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
+      "intent_phrases": [
+        "anyone recommend",
+        "can anyone recommend"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 23,
+      "comments": 57,
+      "excerpt": "Ad costs are increasing and organic traffic is flat for the last 8-10 months. we have data tracking issues between ads, website and CRM, so we can't even see what is working. this is a common situation for many growing companies right now.",
+      "collected_at": "2026-12-17T01:46:14Z"
     },
     {
       "id": "f64c38c0f5e7",
-      "intent_score": 60,
+      "intent_score": 58,
       "title": "How are you retraining VMware admins for a different hypervisor?",
       "url": "https://www.reddit.com/r/ITManagers/comments/1yklvm2/how_are_you_retraining_vmware_admins_for_a/",
       "source": "reddit",
@@ -303,7 +432,7 @@
       "channel": "ITManagers",
       "author": "Remarkable-Soft5673",
       "created_at": "2026-12-14T12:35:03Z",
-      "age_hours": 45.0,
+      "age_hours": 61.3,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [],
@@ -316,32 +445,7 @@
       "points": 6,
       "comments": 2,
       "excerpt": "One thing I'd be careful about when moving away from VMware is how much of the team's knowledge is specific to vSphere.  \nAn admin can spend ten years working with VMware and still need some time to get comfortable troubleshooting networking or storage on a Linux based host.",
-      "collected_at": "2026-12-16T09:29:21Z"
-    },
-    {
-      "id": "1a95fae270e9",
-      "intent_score": 58,
-      "title": "Looking for Software for Webdesigner",
-      "url": "https://www.reddit.com/r/SaaS/comments/1ym137g/looking_for_software_for_webdesigner/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "SaaS",
-      "author": "MaskedDesigner",
-      "created_at": "2026-12-16T04:51:58Z",
-      "age_hours": 4.7,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "looking for software"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 2,
-      "comments": 2,
-      "excerpt": "Hey I'm looking for software which helps web designers find leads, close leads, create websites, productivity, and others usefull things. If you built anything specific or for web designers too, please drop your link\n\ntrying to level up my game😅",
-      "collected_at": "2026-12-16T09:29:21Z"
+      "collected_at": "2026-12-17T01:46:14Z"
     },
     {
       "id": "32ed0cda32fb",
@@ -353,7 +457,7 @@
       "channel": "devops",
       "author": "hamster_drive",
       "created_at": "2026-12-14T08:36:25Z",
-      "age_hours": 49.0,
+      "age_hours": 65.3,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [],
@@ -366,11 +470,125 @@
       "points": 16,
       "comments": 30,
       "excerpt": "Basically, we're looking for a service that allows every commit on our repo to be tied to a person in our IdP.  Ideally it doesn't require developers to manage their own private keys (given the many breaches in that fashion from this year), so it requires the developer to perform…",
-      "collected_at": "2026-12-16T09:29:21Z"
+      "collected_at": "2026-12-17T01:46:14Z"
+    },
+    {
+      "id": "6eda08edd6b3",
+      "intent_score": 57,
+      "title": "Small business owner looking to build a fully automated AI marketing system. Should I invest in Claude, ChatGPT, Grok, n8n or something else?",
+      "url": "https://www.reddit.com/r/automation/comments/1ymhxo5/small_business_owner_looking_to_build_a_fully/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "automation",
+      "author": "NickyD_",
+      "created_at": "2026-12-16T19:14:02Z",
+      "age_hours": 6.7,
+      "niche": "ai-automation",
+      "niche_label": "AI & Automation",
+      "competitors": [
+        "ChatGPT",
+        "Claude",
+        "Zapier",
+        "n8n",
+        "GitHub"
+      ],
+      "intent_phrases": [
+        "would recommend"
+      ],
+      "budget_signal": "willing to pay",
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 5,
+      "comments": 22,
+      "excerpt": "I own a construction company and I'm looking to start seriously integrating AI into my business beyond simply using it as a chatbot.\n\nI've been using ChatGPT for quite some time and have gotten a lot of value out of it.",
+      "collected_at": "2026-12-17T01:46:14Z"
+    },
+    {
+      "id": "ecf9e239eabd",
+      "intent_score": 56,
+      "title": "How would you build authority and quality backlinks for a growing financial website?",
+      "url": "https://www.reddit.com/r/SEO/comments/1yl1dj2/how_would_you_build_authority_and_quality/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "SEO",
+      "author": "DipSonar78",
+      "created_at": "2026-12-14T23:27:59Z",
+      "age_hours": 50.4,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Outreach"
+      ],
+      "intent_phrases": [
+        "which platform"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 3,
+      "comments": 12,
+      "excerpt": "**How would you build authority and quality backlinks for a growing financial website?**\n\nHi everyone,\n\nI'm building DipSonar, an independent financial research website targeting the US market, covering stocks, industries, emerging sectors and investment trends.",
+      "collected_at": "2026-12-17T01:46:14Z"
+    },
+    {
+      "id": "9cd144b79098",
+      "intent_score": 55,
+      "title": "Any one has attempted to build open source alternative to databricks or snowflake?",
+      "url": "https://www.reddit.com/r/dataengineering/comments/1ymqenv/any_one_has_attempted_to_build_open_source/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "dataengineering",
+      "author": "Just_Bonus8112",
+      "created_at": "2026-12-17T01:29:45Z",
+      "age_hours": 0.4,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [
+        "Snowflake",
+        "Databricks"
+      ],
+      "intent_phrases": [
+        "alternative to"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 0,
+      "excerpt": "",
+      "collected_at": "2026-12-17T01:46:14Z"
+    },
+    {
+      "id": "757d6633d6fd",
+      "intent_score": 55,
+      "title": "Salesforce Inspector stopped working for data imports for me",
+      "url": "https://www.reddit.com/r/salesforce/comments/1ymldt8/salesforce_inspector_stopped_working_for_data/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "salesforce",
+      "author": "Bmore_Phunky",
+      "created_at": "2026-12-16T21:38:13Z",
+      "age_hours": 4.3,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Salesforce"
+      ],
+      "intent_phrases": [
+        "any recommendations",
+        "recommendations for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": "this week",
+      "points": 1,
+      "comments": 0,
+      "excerpt": "I’m having issues with Salesforce Inspector Reloaded. For the import page, the drop down for object selection and the field mapping drop downs to find the field in Salesforce aren’t working this week.",
+      "collected_at": "2026-12-17T01:46:14Z"
     },
     {
       "id": "dd52228544b6",
-      "intent_score": 57,
+      "intent_score": 55,
       "title": "Looking for a recommended setup for a small business to secure laptops",
       "url": "https://www.reddit.com/r/sysadmin/comments/1yljg4x/looking_for_a_recommended_setup_for_a_small/",
       "source": "reddit",
@@ -378,7 +596,7 @@
       "channel": "sysadmin",
       "author": "bbq_bacon_beer",
       "created_at": "2026-12-15T15:46:52Z",
-      "age_hours": 17.8,
+      "age_hours": 34.1,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [],
@@ -391,135 +609,7 @@
       "points": 1,
       "comments": 11,
       "excerpt": "I'm not an IT professional, I'm in a small business and this is one of the many hats I now wear (no dedicated IT staff) and with the AI wave of hacking I want to improve our chances that our devices are secure.",
-      "collected_at": "2026-12-16T09:29:21Z"
-    },
-    {
-      "id": "fd473c41f2cf",
-      "intent_score": 57,
-      "title": "Where do you deploy your apps ? Looking for render alternative",
-      "url": "https://www.reddit.com/r/SaaS/comments/1yle752/where_do_you_deploy_your_apps_looking_for_render/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "SaaS",
-      "author": "Affectionate_Bar_438",
-      "created_at": "2026-12-15T11:34:58Z",
-      "age_hours": 22.0,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "any suggestions"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 2,
-      "comments": 10,
-      "excerpt": "Recently i noticed render com charging for \"Outbound Bandwidth\" which is pretty wild that every call from my backend to any external service will costs money...",
-      "collected_at": "2026-12-16T09:29:21Z"
-    },
-    {
-      "id": "b2b73e584ebc",
-      "intent_score": 56,
-      "title": "Cheaper alternatives to Dext/Hubdoc for messy PDF bank statements & reconciliation checks?",
-      "url": "https://www.reddit.com/r/Bookkeeping/comments/1ykorcl/cheaper_alternatives_to_dexthubdoc_for_messy_pdf/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "Bookkeeping",
-      "author": "NoButterfly1331",
-      "created_at": "2026-12-14T14:50:14Z",
-      "age_hours": 42.8,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "alternatives to"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 0,
-      "excerpt": "",
-      "collected_at": "2026-12-16T09:29:21Z"
-    },
-    {
-      "id": "4ed131464028",
-      "intent_score": 54,
-      "title": "Any experience with AI compliance services?",
-      "url": "https://www.reddit.com/r/shopify/comments/1yjyn3m/any_experience_with_ai_compliance_services/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "shopify",
-      "author": "UpperHomework4987",
-      "created_at": "2026-12-13T16:18:58Z",
-      "age_hours": 65.3,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [],
-      "intent_phrases": [
-        "experience with",
-        "would recommend"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 7,
-      "excerpt": "Been getting tired of trying to handle physical product compliance myself as I keep getting listings blocked or it just takes way too long. I tried some consultants but they were super expensive for the results they provided and the time they took.",
-      "collected_at": "2026-12-16T09:29:21Z"
-    },
-    {
-      "id": "969aacc4b373",
-      "intent_score": 51,
-      "title": "Which tools can you not function without?",
-      "url": "https://www.reddit.com/r/productivity/comments/1yk5x7c/which_tools_can_you_not_function_without/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "productivity",
-      "author": "matthewporuben",
-      "created_at": "2026-12-13T21:35:59Z",
-      "age_hours": 60.0,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [],
-      "intent_phrases": [
-        "which tool"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 1,
-      "comments": 0,
-      "excerpt": "Hey, I'm curious what kind of tools are you using guys. Is todo a necessary evil or you have different system? Opened tabs on chrome are valid inbox in my book. Please write just stuff without which you are not functional.",
-      "collected_at": "2026-12-16T09:29:21Z"
-    },
-    {
-      "id": "c3f81a5efa62",
-      "intent_score": 50,
-      "title": "What the...? Did anyone else with a Pro subscription have the most amazing experience with the Astra 6.3... then it just... started acting like o4?",
-      "url": "https://www.reddit.com/r/OpenAI/comments/1ylrowb/what_the_did_anyone_else_with_a_pro_subscription/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "OpenAI",
-      "author": "Ikeablows",
-      "created_at": "2026-12-15T21:20:52Z",
-      "age_hours": 12.2,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
-      "competitors": [
-        "OpenAI"
-      ],
-      "intent_phrases": [
-        "experience with"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 0,
-      "comments": 2,
-      "excerpt": "Seriously, this is user error with context issues/limits. I utilize a few different solutions to managing token efficiency, context, memory - mostly by researchers and OpenAI folks.  \n\nBut as of maybe 10PM EST last night - the entire interaction has changed drastically.",
-      "collected_at": "2026-12-16T09:29:21Z"
+      "collected_at": "2026-12-17T01:46:14Z"
     }
   ]
 }
