@@ -1,27 +1,27 @@
 {
   "brand": "IntentWire",
-  "generated_at": "2026-12-18T00:28:56Z",
+  "generated_at": "2026-12-19T00:23:54Z",
   "window_days": 3,
-  "total_leads": 23,
+  "total_leads": 16,
   "sample_size": 10,
   "license": "Free sample. Attribution required. Full feed: https://apify.com/jinsu84/b2b-intent-feed",
   "stats": {
     "by_niche": {
       "ai-automation": 3,
-      "devtools-infra": 7,
-      "sales-marketing-crm": 6,
-      "saas-ops": 7
+      "devtools-infra": 5,
+      "sales-marketing-crm": 3,
+      "saas-ops": 5
     },
     "by_source": {
-      "reddit": 20,
+      "reddit": 13,
       "hn": 3
     },
-    "avg_score": 62.0
+    "avg_score": 60.0
   },
   "leads": [
     {
       "id": "6e2143e45d95",
-      "intent_score": 88,
+      "intent_score": 86,
       "title": "I’m building an affordable AI-first alternative to Intercom and Zendesk. What would make you switch?",
       "url": "https://www.reddit.com/r/SaaS/comments/1ymz9qw/im_building_an_affordable_aifirst_alternative_to/",
       "source": "reddit",
@@ -29,7 +29,7 @@
       "channel": "SaaS",
       "author": "RevolutionaryTop4400",
       "created_at": "2026-12-17T10:10:42Z",
-      "age_hours": 14.4,
+      "age_hours": 38.3,
       "niche": "ai-automation",
       "niche_label": "AI & Automation",
       "competitors": [
@@ -46,11 +46,11 @@
       "points": 3,
       "comments": 12,
       "excerpt": "Hey everyone,  \nI’m an indie founder building Riplyer, an AI customer support platform.  \nI’ve been thinking about how smaller SaaS companies can afford modern customer support tools as their teams grow.",
-      "collected_at": "2026-12-18T00:28:56Z"
+      "collected_at": "2026-12-19T00:23:54Z"
     },
     {
       "id": "2b45ccbcf28d",
-      "intent_score": 78,
+      "intent_score": 76,
       "title": "Remote access tool recommendations for a small business – ScreenConnect or alternatives?",
       "url": "https://www.reddit.com/r/sysadmin/comments/1ymonpx/remote_access_tool_recommendations_for_a_small/",
       "source": "reddit",
@@ -58,7 +58,7 @@
       "channel": "sysadmin",
       "author": "ConclusionLumpy6967",
       "created_at": "2026-12-17T00:04:31Z",
-      "age_hours": 24.5,
+      "age_hours": 48.4,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [
@@ -76,94 +76,11 @@
       "points": 7,
       "comments": 62,
       "excerpt": "Hi all!\n\nI've recently joined a new company that's missing a few things from an endpoint management and security perspective. I've already deployed Action1 across all user devices, which covers patch management, vulnerability visibility, software deployment and remote script exec…",
-      "collected_at": "2026-12-18T00:28:56Z"
-    },
-    {
-      "id": "7c4fdb93f5a0",
-      "intent_score": 78,
-      "title": "Migrating from Zoho Mail to Google Workspace – data loss, existing threads, and cold email warmup?",
-      "url": "https://www.reddit.com/r/Zoho/comments/1yljc89/migrating_from_zoho_mail_to_google_workspace_data/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "Zoho",
-      "author": "CuriousEagle8348",
-      "created_at": "2026-12-15T15:42:28Z",
-      "age_hours": 56.9,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [
-        "Outreach",
-        "Google Workspace"
-      ],
-      "intent_phrases": [
-        "migrating from",
-        "should we use"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 7,
-      "comments": 7,
-      "excerpt": "Hey everyone,\n\nWe’re planning to move our email over from Zoho Mail to Google Workspace using the same domain, and I want to make sure we don’t break anything in the process. For anyone who has done this switch recently, I’d appreciate some guidance on a few things:\n\n1.",
-      "collected_at": "2026-12-18T00:28:56Z"
-    },
-    {
-      "id": "4813b93626c5",
-      "intent_score": 69,
-      "title": "What do you use for your self study notes??Notion or something with better linking??",
-      "url": "https://www.reddit.com/r/Notion/comments/1ylpxn4/what_do_you_use_for_your_self_study_notesnotion/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "Notion",
-      "author": "Thin_Interaction9398",
-      "created_at": "2026-12-15T20:06:26Z",
-      "age_hours": 52.5,
-      "niche": "saas-ops",
-      "niche_label": "SaaS & Business Ops",
-      "competitors": [
-        "Notion"
-      ],
-      "intent_phrases": [
-        "what do you use for",
-        "alternatives to"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 4,
-      "comments": 20,
-      "excerpt": "My notion workspace is getting huge, filled with book notes and course materials , but noticing concepts. I want a system that helps me link ideas across what I read and study, revisit the, and actually retain what I learn. I'm open to alternatives to Notion.",
-      "collected_at": "2026-12-18T00:28:56Z"
-    },
-    {
-      "id": "d9020efe234d",
-      "intent_score": 68,
-      "title": "Any alternatives to MakeMKV?",
-      "url": "https://www.reddit.com/r/selfhosted/comments/1ylu503/any_alternatives_to_makemkv/",
-      "source": "reddit",
-      "source_label": "Reddit",
-      "channel": "selfhosted",
-      "author": "Both-Imagination4973",
-      "created_at": "2026-12-15T23:08:13Z",
-      "age_hours": 49.4,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [],
-      "intent_phrases": [
-        "alternatives to",
-        "alternative to"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 32,
-      "comments": 52,
-      "excerpt": "It looks like I will be running into some trouble with my media server soon, as there is no options for me to buy the MakeMKV registration key.",
-      "collected_at": "2026-12-18T00:28:56Z"
+      "collected_at": "2026-12-19T00:23:54Z"
     },
     {
       "id": "40565ce97f54",
-      "intent_score": 67,
+      "intent_score": 65,
       "title": "Looking for a Reddit tool [dont recommend anything above $30/month cant afford it]",
       "url": "https://www.reddit.com/r/SaaS/comments/1ymltxe/looking_for_a_reddit_tool_dont_recommend_anything/",
       "source": "reddit",
@@ -171,7 +88,7 @@
       "channel": "SaaS",
       "author": "identified057",
       "created_at": "2026-12-16T21:57:59Z",
-      "age_hours": 26.6,
+      "age_hours": 50.5,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
@@ -185,11 +102,11 @@
       "points": 0,
       "comments": 8,
       "excerpt": "Does anyone have a tool to find prospects on Reddit? So far, I've been using [redwing.site](http://redwing.site) and [bazzly.ai](http://bazzly.ai), but both doesn't allow me to post in bulk. I'm looking for something that can help with posting at scale. Any recommendations?",
-      "collected_at": "2026-12-18T00:28:56Z"
+      "collected_at": "2026-12-19T00:23:54Z"
     },
     {
       "id": "e0adc4a971a1",
-      "intent_score": 66,
+      "intent_score": 64,
       "title": "Ask HN: The Google lockout horror show continues. What's the answer?",
       "url": "https://news.ycombinator.com/item?id=50941756",
       "source": "hn",
@@ -197,7 +114,7 @@
       "channel": "story",
       "author": "asim",
       "created_at": "2026-12-17T20:06:40Z",
-      "age_hours": 4.4,
+      "age_hours": 28.4,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
@@ -209,14 +126,14 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 3,
-      "comments": 8,
+      "points": 9,
+      "comments": 10,
       "excerpt": "We're constantly hearing what people getting locked out of their Google account. People who have had one for over 10 years or more. Your Google login is needed for everything and it manages all of your devices and all of your email.",
-      "collected_at": "2026-12-18T00:28:56Z"
+      "collected_at": "2026-12-19T00:23:54Z"
     },
     {
       "id": "b37ef8f9c097",
-      "intent_score": 66,
+      "intent_score": 64,
       "title": "How do software startups get their first 100 users?",
       "url": "https://www.reddit.com/r/SaaS/comments/1yn2bis/how_do_software_startups_get_their_first_100_users/",
       "source": "reddit",
@@ -224,7 +141,7 @@
       "channel": "SaaS",
       "author": "bytecrafter25",
       "created_at": "2026-12-17T13:10:45Z",
-      "age_hours": 11.4,
+      "age_hours": 35.3,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [],
@@ -238,11 +155,11 @@
       "points": 5,
       "comments": 21,
       "excerpt": "Hey everyone!\n\nSuppose you've developed a software product, web application, or SaaS platform and are ready to launch it.\n\nHow do you find your first users and make your product reach the right audience without a big marketing budget?",
-      "collected_at": "2026-12-18T00:28:56Z"
+      "collected_at": "2026-12-19T00:23:54Z"
     },
     {
       "id": "ed4699dedb94",
-      "intent_score": 62,
+      "intent_score": 60,
       "title": "Claude vs ChatGPT vs Gemini: Which one is actually worth paying for right now?",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1yn28ls/claude_vs_chatgpt_vs_gemini_which_one_is_actually/",
       "source": "reddit",
@@ -250,7 +167,7 @@
       "channel": "ClaudeAI",
       "author": "raoulkratos2002",
       "created_at": "2026-12-17T13:06:36Z",
-      "age_hours": 11.5,
+      "age_hours": 35.4,
       "niche": "ai-automation",
       "niche_label": "AI & Automation",
       "competitors": [
@@ -267,11 +184,11 @@
       "points": 4,
       "comments": 27,
       "excerpt": "Hey guys,  \nI’m trying to figure out which AI subscription is actually worth paying for these days between Claude, ChatGPT and Gemini.\n\nMy main use cases are:  \nCoding and software development.  \nBuilding and fixing ComfyUI workflows.",
-      "collected_at": "2026-12-18T00:28:56Z"
+      "collected_at": "2026-12-19T00:23:54Z"
     },
     {
       "id": "9ab0a1818029",
-      "intent_score": 62,
+      "intent_score": 60,
       "title": "Building an all-in-one home server ecosystem – suggestions for content acquisition and future improvements?",
       "url": "https://www.reddit.com/r/selfhosted/comments/1yn226k/building_an_allinone_home_server_ecosystem/",
       "source": "reddit",
@@ -279,7 +196,7 @@
       "channel": "selfhosted",
       "author": "Impressive-Spot-4513",
       "created_at": "2026-12-17T12:58:03Z",
-      "age_hours": 11.6,
+      "age_hours": 35.5,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [
@@ -294,7 +211,83 @@
       "points": 3,
       "comments": 14,
       "excerpt": "I’ve recently started building a self-hosted home ecosystem for entertainment, productivity, automation and personal AI.  \n**Hardware:**\n\n* Intel Core i5-14400\n* 32GB DDR4 RAM\n* 1TB NVMe SSD + 4TB HDD\n* Intel integrated graphics (dedicated GPU planned later)",
-      "collected_at": "2026-12-18T00:28:56Z"
+      "collected_at": "2026-12-19T00:23:54Z"
+    },
+    {
+      "id": "aae27285b506",
+      "intent_score": 57,
+      "title": "Any suggestions for tips or apps to help with time limits/brain rot on social media",
+      "url": "https://www.reddit.com/r/productivity/comments/1yn66lm/any_suggestions_for_tips_or_apps_to_help_with/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "productivity",
+      "author": "samhangster",
+      "created_at": "2026-12-17T16:02:03Z",
+      "age_hours": 32.4,
+      "niche": "saas-ops",
+      "niche_label": "SaaS & Business Ops",
+      "competitors": [],
+      "intent_phrases": [
+        "suggestions for",
+        "any suggestions"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 1,
+      "comments": 0,
+      "excerpt": "I find myself using social meida on my computer even if I put my phone away, and I need my computer to work. I will block those bad websites but sometimes I need to actually use a video tube or reddit to do some research. What do you guys suggest?",
+      "collected_at": "2026-12-19T00:23:54Z"
+    },
+    {
+      "id": "deb6abc6193d",
+      "intent_score": 56,
+      "title": "With 47-day certs on the way, is anyone still paying for SSL, or is it Let's Encrypt everywhere now?",
+      "url": "https://www.reddit.com/r/sysadmin/comments/1ymz7e2/with_47day_certs_on_the_way_is_anyone_still/",
+      "source": "reddit",
+      "source_label": "Reddit",
+      "channel": "sysadmin",
+      "author": "Flashy_Assignment944",
+      "created_at": "2026-12-17T10:06:36Z",
+      "age_hours": 38.4,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [],
+      "intent_phrases": [
+        "what are you using for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 213,
+      "comments": 155,
+      "excerpt": "Max cert lifetime drops to 100 days in March 2027 and 47 days by 2029. Manual renewal is basically dead at that point, so it comes down to automation either way.\n\nFor those running a mix of servers or client sites:\n\n* Are you 100% Let's Encrypt / free ACME now?",
+      "collected_at": "2026-12-19T00:23:54Z"
+    },
+    {
+      "id": "2f8fe09dc140",
+      "intent_score": 56,
+      "title": "Ask HN: What does the internet without ads look like?",
+      "url": "https://news.ycombinator.com/item?id=50927120",
+      "source": "hn",
+      "source_label": "Hacker News",
+      "channel": "story",
+      "author": "IgorPartola",
+      "created_at": "2026-12-16T22:18:56Z",
+      "age_hours": 50.2,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
+      "intent_phrases": [
+        "alternatives to"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 2,
+      "comments": 0,
+      "excerpt": "Obviously we have had a lot of discussion about alternatives to advertising-supported internet but I don’t think we have seen any definitive answer to how it might actually look.",
+      "collected_at": "2026-12-19T00:23:54Z"
     }
   ]
 }
