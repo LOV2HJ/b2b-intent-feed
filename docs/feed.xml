@@ -3,112 +3,106 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 11 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 10 of 24 leads.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:50:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:25:28 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[84] I’m building an affordable AI-first alternative to Intercom and Zendesk. What would make you switch?</title>
+      <title>[82] I’m building an affordable AI-first alternative to Intercom and Zendesk. What would make you switch?</title>
       <link>https://www.reddit.com/r/SaaS/comments/1ymz9qw/im_building_an_affordable_aifirst_alternative_to/</link>
       <guid isPermaLink="false">6e2143e45d95</guid>
       <pubDate>Thu, 17 Dec 2026 10:10:42 +0000</pubDate>
       <category>AI &amp; Automation</category>
-      <description>Intent score 84/100 · AI &amp; Automation · competitors: Copilot, Intercom, Zendesk · 61.7h old. Hey everyone,  
+      <description>Intent score 82/100 · AI &amp; Automation · competitors: Copilot, Intercom, Zendesk · 86.3h old. Hey everyone,  
 I’m an indie founder building Riplyer, an AI customer support platform.  
 I’ve been thinking about how smaller SaaS companies can afford modern customer support tools as their teams grow.</description>
     </item>
     <item>
-      <title>[76] Remote access tool recommendations for a small business – ScreenConnect or alternatives?</title>
+      <title>[76] Migrating from Zoho Mail to Google Workspace – data loss, existing threads, and cold email warmup?</title>
+      <link>https://www.reddit.com/r/Zoho/comments/1yljc89/migrating_from_zoho_mail_to_google_workspace_data/</link>
+      <guid isPermaLink="false">7c4fdb93f5a0</guid>
+      <pubDate>Tue, 15 Dec 2026 15:42:28 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 76/100 · Sales, Marketing &amp; CRM · competitors: Outreach, Google Workspace · 128.8h old. Hey everyone,
+
+We’re planning to move our email over from Zoho Mail to Google Workspace using the same domain, and I want to make sure we don’t break anything in the process. For anyone who has done this switch recently, I’d appreciate some guidance on a few things:
+
+1.</description>
+    </item>
+    <item>
+      <title>[74] Remote access tool recommendations for a small business – ScreenConnect or alternatives?</title>
       <link>https://www.reddit.com/r/sysadmin/comments/1ymonpx/remote_access_tool_recommendations_for_a_small/</link>
       <guid isPermaLink="false">2b45ccbcf28d</guid>
       <pubDate>Thu, 17 Dec 2026 00:04:31 +0000</pubDate>
       <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 76/100 · DevTools &amp; Infrastructure · competitors: GCP, Google Workspace · 71.8h old. Hi all!
+      <description>Intent score 74/100 · DevTools &amp; Infrastructure · competitors: GCP, Google Workspace · 96.4h old. Hi all!
 
 I've recently joined a new company that's missing a few things from an endpoint management and security perspective. I've already deployed Action1 across all user devices, which covers patch management, vulnerability visibility, software deployment and remote script exec…</description>
     </item>
     <item>
-      <title>[62] Ask HN: The Google lockout horror show continues. What's the answer?</title>
+      <title>[67] What do you use for your self study notes??Notion or something with better linking??</title>
+      <link>https://www.reddit.com/r/Notion/comments/1ylpxn4/what_do_you_use_for_your_self_study_notesnotion/</link>
+      <guid isPermaLink="false">4813b93626c5</guid>
+      <pubDate>Tue, 15 Dec 2026 20:06:26 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 67/100 · SaaS &amp; Business Ops · competitors: Notion · 124.4h old. My notion workspace is getting huge, filled with book notes and course materials , but noticing concepts. I want a system that helps me link ideas across what I read and study, revisit the, and actually retain what I learn. I'm open to alternatives to Notion.</description>
+    </item>
+    <item>
+      <title>[66] Any alternatives to MakeMKV?</title>
+      <link>https://www.reddit.com/r/selfhosted/comments/1ylu503/any_alternatives_to_makemkv/</link>
+      <guid isPermaLink="false">d9020efe234d</guid>
+      <pubDate>Tue, 15 Dec 2026 23:08:13 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 66/100 · DevTools &amp; Infrastructure · competitors: none · 121.3h old. It looks like I will be running into some trouble with my media server soon, as there is no options for me to buy the MakeMKV registration key.</description>
+    </item>
+    <item>
+      <title>[63] Looking for a Reddit tool [dont recommend anything above $30/month cant afford it]</title>
+      <link>https://www.reddit.com/r/SaaS/comments/1ymltxe/looking_for_a_reddit_tool_dont_recommend_anything/</link>
+      <guid isPermaLink="false">40565ce97f54</guid>
+      <pubDate>Wed, 16 Dec 2026 21:57:59 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 63/100 · SaaS &amp; Business Ops · competitors: none · 98.5h old. Does anyone have a tool to find prospects on Reddit? So far, I've been using [redwing.site](http://redwing.site) and [bazzly.ai](http://bazzly.ai), but both doesn't allow me to post in bulk. I'm looking for something that can help with posting at scale. Any recommendations?</description>
+    </item>
+    <item>
+      <title>[60] Ask HN: The Google lockout horror show continues. What's the answer?</title>
       <link>https://news.ycombinator.com/item?id=50941756</link>
       <guid isPermaLink="false">e0adc4a971a1</guid>
       <pubDate>Thu, 17 Dec 2026 20:06:40 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 62/100 · SaaS &amp; Business Ops · competitors: Google Workspace · 51.8h old. We're constantly hearing what people getting locked out of their Google account. People who have had one for over 10 years or more. Your Google login is needed for everything and it manages all of your devices and all of your email.</description>
+      <description>Intent score 60/100 · SaaS &amp; Business Ops · competitors: Google Workspace · 76.4h old. We're constantly hearing what people getting locked out of their Google account. People who have had one for over 10 years or more. Your Google login is needed for everything and it manages all of your devices and all of your email.</description>
     </item>
     <item>
-      <title>[62] How do software startups get their first 100 users?</title>
+      <title>[60] How do software startups get their first 100 users?</title>
       <link>https://www.reddit.com/r/SaaS/comments/1yn2bis/how_do_software_startups_get_their_first_100_users/</link>
       <guid isPermaLink="false">b37ef8f9c097</guid>
       <pubDate>Thu, 17 Dec 2026 13:10:45 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 62/100 · SaaS &amp; Business Ops · competitors: none · 58.7h old. Hey everyone!
+      <description>Intent score 60/100 · SaaS &amp; Business Ops · competitors: none · 83.3h old. Hey everyone!
 
 Suppose you've developed a software product, web application, or SaaS platform and are ready to launch it.
 
 How do you find your first users and make your product reach the right audience without a big marketing budget?</description>
     </item>
     <item>
-      <title>[58] Claude vs ChatGPT vs Gemini: Which one is actually worth paying for right now?</title>
+      <title>[57] Best AI Integration courses to take for mid-level professionals?</title>
+      <link>https://www.reddit.com/r/marketing/comments/1yl2udi/best_ai_integration_courses_to_take_for_midlevel/</link>
+      <guid isPermaLink="false">febe338f8f4e</guid>
+      <pubDate>Tue, 15 Dec 2026 00:32:20 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 57/100 · Sales, Marketing &amp; CRM · competitors: Claude, HubSpot · 143.9h old. LinkedIn offerings are disappointing.  I work in Google Ads, Claude, HubSpot, etc. Not seeing much that seems to be free / low cost. Any courses anyone here would recommend?</description>
+    </item>
+    <item>
+      <title>[56] Claude vs ChatGPT vs Gemini: Which one is actually worth paying for right now?</title>
       <link>https://www.reddit.com/r/ClaudeAI/comments/1yn28ls/claude_vs_chatgpt_vs_gemini_which_one_is_actually/</link>
       <guid isPermaLink="false">ed4699dedb94</guid>
       <pubDate>Thu, 17 Dec 2026 13:06:36 +0000</pubDate>
       <category>AI &amp; Automation</category>
-      <description>Intent score 58/100 · AI &amp; Automation · competitors: ChatGPT, Claude, Gemini · 58.8h old. Hey guys,  
+      <description>Intent score 56/100 · AI &amp; Automation · competitors: ChatGPT, Claude, Gemini · 83.4h old. Hey guys,  
 I’m trying to figure out which AI subscription is actually worth paying for these days between Claude, ChatGPT and Gemini.
 
 My main use cases are:  
 Coding and software development.  
 Building and fixing ComfyUI workflows.</description>
-    </item>
-    <item>
-      <title>[58] Building an all-in-one home server ecosystem – suggestions for content acquisition and future improvements?</title>
-      <link>https://www.reddit.com/r/selfhosted/comments/1yn226k/building_an_allinone_home_server_ecosystem/</link>
-      <guid isPermaLink="false">9ab0a1818029</guid>
-      <pubDate>Thu, 17 Dec 2026 12:58:03 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 58/100 · DevTools &amp; Infrastructure · competitors: Docker · 58.9h old. I’ve recently started building a self-hosted home ecosystem for entertainment, productivity, automation and personal AI.  
-**Hardware:**
-
-* Intel Core i5-14400
-* 32GB DDR4 RAM
-* 1TB NVMe SSD + 4TB HDD
-* Intel integrated graphics (dedicated GPU planned later)</description>
-    </item>
-    <item>
-      <title>[56] Ask HN: What is your experience with Software Factories?</title>
-      <link>https://news.ycombinator.com/item?id=50968837</link>
-      <guid isPermaLink="false">d4b00880d2c3</guid>
-      <pubDate>Sat, 19 Dec 2026 19:12:34 +0000</pubDate>
-      <category>AI &amp; Automation</category>
-      <description>Intent score 56/100 · AI &amp; Automation · competitors: Claude, GitHub · 4.7h old. Hi HN, If your team is using software factory, can you share your experience with using it? Are you just creating tickets, and they are getting picked up by agents?</description>
-    </item>
-    <item>
-      <title>[55] Any suggestions for tips or apps to help with time limits/brain rot on social media</title>
-      <link>https://www.reddit.com/r/productivity/comments/1yn66lm/any_suggestions_for_tips_or_apps_to_help_with/</link>
-      <guid isPermaLink="false">aae27285b506</guid>
-      <pubDate>Thu, 17 Dec 2026 16:02:03 +0000</pubDate>
-      <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 55/100 · SaaS &amp; Business Ops · competitors: none · 55.9h old. I find myself using social meida on my computer even if I put my phone away, and I need my computer to work. I will block those bad websites but sometimes I need to actually use a video tube or reddit to do some research. What do you guys suggest?</description>
-    </item>
-    <item>
-      <title>[54] With 47-day certs on the way, is anyone still paying for SSL, or is it Let's Encrypt everywhere now?</title>
-      <link>https://www.reddit.com/r/sysadmin/comments/1ymz7e2/with_47day_certs_on_the_way_is_anyone_still/</link>
-      <guid isPermaLink="false">deb6abc6193d</guid>
-      <pubDate>Thu, 17 Dec 2026 10:06:36 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 54/100 · DevTools &amp; Infrastructure · competitors: none · 61.8h old. Max cert lifetime drops to 100 days in March 2027 and 47 days by 2029. Manual renewal is basically dead at that point, so it comes down to automation either way.
-
-For those running a mix of servers or client sites:
-
-* Are you 100% Let's Encrypt / free ACME now?</description>
-    </item>
-    <item>
-      <title>[52] Any one has attempted to build open source alternative to databricks or snowflake?</title>
-      <link>https://www.reddit.com/r/dataengineering/comments/1ymqenv/any_one_has_attempted_to_build_open_source/</link>
-      <guid isPermaLink="false">9cd144b79098</guid>
-      <pubDate>Thu, 17 Dec 2026 01:29:45 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 52/100 · DevTools &amp; Infrastructure · competitors: Snowflake, Databricks · 70.4h old. Any one has attempted to build open source alternative to databricks or snowflake?</description>
     </item>
   </channel>
 </rss>
