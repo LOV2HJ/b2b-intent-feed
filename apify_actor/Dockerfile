@@ -1,4 +1,4 @@
-# Apify base image ships Python 3.12 with the SDK; the collector itself is stdlib-only.
+# Apify base image ships Python 3.12 with the SDK; the collector needs only requests (stdlib + requests).
 FROM apify/actor-python:3.12
 
 COPY requirements.txt ./

@@ -25,6 +25,7 @@ def lead_dict(i: int, score: int = 60, niche: str = "saas-ops") -> dict:
         "comments": 5,
         "excerpt": "We are a 12 person agency looking for an alternative to HubSpot.",
         "collected_at": "2026-12-06T00:00:00Z",
+        "quality_tier": "standard",
     }
 
 

@@ -12,7 +12,7 @@ from b2b_feed.export import LEAD_SCHEMA, build_sample, write_all
 REQUIRED = ["id", "intent_score", "title", "url", "source", "source_label", "channel", "author",
             "created_at", "age_hours", "niche", "niche_label", "competitors", "intent_phrases",
             "budget_signal", "team_size_signal", "urgency_signal", "points", "comments",
-            "excerpt", "collected_at"]
+            "excerpt", "collected_at", "quality_tier"]
 
 
 def test_write_all_produces_every_artifact(fake_result, tmp_path):

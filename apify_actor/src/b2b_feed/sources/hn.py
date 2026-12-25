@@ -1,11 +1,10 @@
 """Hacker News collector (Algolia search API, public, no key)."""
 from __future__ import annotations
 
-import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 from .. import config
-from ..http import HttpError, budget_left, get_json
+from ..guard import GuardedHttp, HttpRequestError, UA_INTENTWIRE
 from ..model import Candidate
 from ..textutil import clean_html
 
@@ -41,59 +40,53 @@ def _candidate(hit: dict, kind: str) -> Candidate:
     )
 
 
-def _search(query: str, tags: str, since: int, pages: int = 1) -> list[dict]:
-    hits: list[dict] = []
-    for page in range(pages):
-        params = {
-            "query": query,
-            "tags": tags,
-            "numericFilters": f"created_at_i>{since}",
-            "hitsPerPage": 100,
-            "page": page,
-        }
-        data = get_json(API + "?" + urllib.parse.urlencode(params))
-        batch = data.get("hits", [])
-        hits.extend(batch)
-        if len(batch) < 100:
-            break
-    return hits
-
-
-def fetch(days: int = config.DEFAULT_WINDOW_DAYS, errors: list | None = None) -> list[Candidate]:
+def fetch(http: GuardedHttp, days: int = config.DEFAULT_WINDOW_DAYS) -> list[Candidate]:
     since = int((datetime.now(timezone.utc) - timedelta(days=days)).timestamp())
     out: list[Candidate] = []
+    fetch.last_out = out  # partial results survive a budget abort
     seen: set[str] = set()
 
     def add(hit: dict, kind: str) -> None:
         c = _candidate(hit, kind)
-        if c.source_id in seen:
-            return
-        seen.add(c.source_id)
-        out.append(c)
+        if c.source_id not in seen:
+            seen.add(c.source_id)
+            out.append(c)
 
-    for kind, queries, tags, pages in [
-        ("story", config.HN_STORY_QUERIES, "story", 1),
-        ("story", config.HN_STORY_QUERIES, "story,ask_hn", 1),
-        ("comment", config.HN_COMMENT_QUERIES, "comment", 2),
-    ]:
-        for q in queries:
-            if budget_left() <= 3:
-                if errors is not None:
-                    errors.append("hn: time budget reached, remaining queries skipped")
-                return out
+    def search(query: str, tags: str, pages: int = 1) -> None:
+        for page in range(pages):
+            r = http.get(API, params={"query": query, "tags": tags,
+                                      "numericFilters": f"created_at_i>{since}",
+                                      "hitsPerPage": 100, "page": page}, ua=UA_INTENTWIRE)
             try:
-                for hit in _search(q, tags, since, pages):
-                    add(hit, kind)
-            except HttpError as e:
-                if errors is not None:
-                    errors.append(f"hn query {q!r} ({tags}): {e}")
+                batch = r.json().get("hits", [])
+            except ValueError:
+                return
+            for hit in batch:
+                add(hit, "comment" if tags == "comment" else "story")
+            if len(batch) < 100:
+                break
 
-    # every Ask HN of the window, filtered locally — richest question source
+    comment_queries = list(dict.fromkeys(config.HN_COMMENT_QUERIES + config.HN_EXTRA_COMMENT_QUERIES))
+    story_queries = list(dict.fromkeys(config.HN_STORY_QUERIES + config.HN_EXTRA_STORY_QUERIES))
+
+    for q in comment_queries:
+        try:
+            search(q, "comment", 1)
+        except HttpRequestError:
+            continue  # one failed query must not stop the sweep
+    for q in story_queries:
+        try:
+            search(q, "story", 1)
+        except HttpRequestError:
+            continue
+    for q in config.HN_STORY_QUERIES[:4]:
+        try:
+            search(q, "story,ask_hn", 1)
+        except HttpRequestError:
+            continue
     try:
-        for hit in _search("", "story,ask_hn", since, pages=2):
-            add(hit, "story")
-    except HttpError as e:
-        if errors is not None:
-            errors.append(f"hn ask_hn sweep: {e}")
+        search("", "story,ask_hn", 2)  # every Ask HN of the window
+    except HttpRequestError:
+        pass
 
     return out

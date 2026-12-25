@@ -27,7 +27,7 @@ Lobsters ────┘                                                    docs
 ## 2. Quick start
 
 ```bash
-python3 -m pytest -q                       # 49 tests
+python3 -m pytest -q                       # 79 tests
 python collector.py --diagnose             # per-source yield, writes nothing
 python collector.py --days 7               # full publish into data/ + docs/
 python scripts/check_health.py             # post-run guard (also run in CI)
@@ -42,6 +42,7 @@ Optional environment variables:
 | `INTENTWIRE_APIFY_URL` | same | landing page "Open on Apify" |
 | `INTENTWIRE_PRICE_BASIC` / `_PRO` | `19` / `29` | pricing cards |
 | `INTENTWIRE_CACHE_TTL` | `0` (off) | on-disk response cache while tuning |
+| `REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET` | unset (`reddit_oauth` skipped) | optional Reddit official OAuth source (free, 100 QPM) |
 
 In CI these come from **repository variables** (`Settings → Secrets and variables → Actions → Variables`), so the buy link can change without touching code.
 
@@ -58,9 +59,12 @@ b2b-intent-feed/
 │   ├── filters.py               intent + spam/promo/job gates (precision core)
 │   ├── scoring.py               score, competitors, niche, commercial signals
 │   ├── dedupe.py                cross-post collapsing
-│   ├── pipeline.py              fetch → filter → score → dedupe → rank
+│   ├── pipeline.py              guard → fetch → filter → score → dedupe → rank (+degraded)
+│   ├── guard.py                 per-source budget cap, redirect abort, circuit breaker, soft 429
+│   ├── social.py                strict Bluesky gate before scoring
 │   ├── export.py                JSON/CSV/RSS/llms.txt/landing renderer
-│   ├── sources/                 hn.py · reddit.py · stackexchange.py · lobsters.py
+│   ├── sources/                 hn.py · lobsters.py · discourse.py · bluesky.py ·
+│   │                            reddit.py (Arctic mirror) · reddit_oauth.py · stackexchange.py
 │   └── templates/landing.html   landing page template (no JS build step)
 ├── data/latest_leads.json       full feed + stats + per-source status
 ├── data/latest_leads.csv        Excel/Sheets friendly
@@ -76,12 +80,16 @@ b2b-intent-feed/
 
 ## 4. Sources: what was tested and what was adopted
 
-Every endpoint was probed live from this environment on 2026-12-06 before being used.
+Every endpoint was probed live from this environment on 2026-12-06 before being used;
+re-probed on 2026-12-26 (v2, 20th round) when the Reddit mirror went down.
 
 | Source | Endpoint | Result | Decision |
 | --- | --- | --- | --- |
-| Hacker News | `hn.algolia.com/api/v1/search_by_date` | HTTP 200, keyless | **adopted** (stories, Ask HN, comments) |
-| Reddit | `arctic-shift.photon-reddit.com/api/posts/search` | HTTP 200, keyless mirror | **adopted** (48 subreddits) |
+| Hacker News | `hn.algolia.com/api/v1/search_by_date` | HTTP 200, keyless | **adopted** (extended story/comment queries + Ask HN sweep) |
+| Reddit | `arctic-shift.photon-reddit.com/api/posts/search` | HTTP 200 on 12-06; 500 / 301 self-redirect loop since 12-17 | **adopted behind a 1-request preflight** (marks `unavailable` when down) |
+| Reddit (OAuth, official) | `oauth.reddit.com/r/<sub>/new` | free 100 QPM with a script app | **optional**: runs only when `REDDIT_CLIENT_ID`/`REDDIT_CLIENT_SECRET` are set, else `skipped` |
+| Discourse | 12 community hosts `/search.json` | HTTP 200; anonymous search HTTP 429 after 4-5 queries per host | **adopted** (a 429 stops that host only) |
+| Bluesky | `api.bsky.app/xrpc/app.bsky.feed.searchPosts` | HTTP 200, 100 posts/request | **adopted behind the strict social gate** (`b2b_feed/social.py`); `public.api.bsky.app` is 403 |
 | Reddit (native) | `reddit.com/...json`, `api.reddit.com`, `*.rss` | HTTP 403 "Blocked" / 429 | rejected — datacenter traffic blocked |
 | Reddit (pullpush) | `api.pullpush.io` | HTTP 403 | rejected |
 | Lobsters | `lobste.rs/newest.json`, `hottest.json` | HTTP 200 | **adopted** (devtools stories) |
@@ -90,7 +98,7 @@ Every endpoint was probed live from this environment on 2026-12-06 before being 
 | X / Twitter | `x.com`, `api.twitter.com` | login wall, no public read | rejected — never scrape behind a login |
 | Product Hunt / StackShare / IndieHackers | HTML/RSS | launch feeds = self-promo, 429 on StackShare | rejected |
 
-Per-source status, candidate counts and errors are recorded every run in `data/latest_leads.json → sources[]`.
+Per-source status, candidate counts, requests, seconds and notes are recorded every run in `data/latest_leads.json → sources[]`. When a source is `unavailable`/`error` or fewer than `DEGRADED_MIN_LEADS` (8) leads are found, the run is still published with `degraded: true` and `degraded_reasons` (e.g. `source_unavailable:reddit_arctic`, `leads_below_8`); `check_health.py` relaxes MIN_LEADS to a warning for degraded runs and the landing page shows a "Partial source outage" banner.
 
 ## 5. Output schema
 
@@ -122,7 +130,7 @@ Per-source status, candidate counts and errors are recorded every run in `data/l
 }
 ```
 
-`data/latest_leads.json` wraps these in `{brand, version, generated_at, window_days, min_score, sources[], stats, leads[]}` where `stats` carries raw candidate counts, every rejection reason, niche/source distribution and score min/median/max — that is the audit trail for "did today's run actually work".
+`data/latest_leads.json` wraps these in `{brand, version, generated_at, window_days, min_score, marginal_score, elapsed_seconds, degraded, degraded_reasons, sources[], stats, leads[]}` where `stats` carries raw candidate counts, every rejection reason, niche/source distribution and score min/median/max — that is the audit trail for "did today's run actually work". Each lead also carries `quality_tier` (`standard` when score >= `min_score`, `marginal` for boundary leads 44..min_score-1).
 
 ## 6. Daily automation
 
@@ -132,7 +140,7 @@ Per-source status, candidate counts and errors are recorded every run in `data/l
 - **21:15 UTC Sunday** → 7-day full sweep
 - `workflow_dispatch` with a `days` input
 - runs `pytest` → `collector.py` → `check_health.py` → `build_actor.py --check` → commit `data/` + `docs/` → push with 5 retries (GitHub 502s are common) → job summary with the top 5 leads
-- no secrets, no servers, GitHub-hosted minutes only
+- no paid APIs, no servers, GitHub-hosted minutes only. Optional free Reddit OAuth: register a 'script' app at reddit.com/prefs/apps, add repository secrets `REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET`, and pass them to the collect step's `env:` (`reddit_oauth` is reported `skipped` until then).
 
 ### Setup status (2026-12-06)
 
@@ -154,12 +162,12 @@ Per-source status, candidate counts and errors are recorded every run in `data/l
 | **Apify Actor** | **live: <https://apify.com/jinsu84/b2b-intent-feed>** — source is the `apify_actor/` folder of this repo, linked as the Actor's Git source (branch `main`, folder `apify_actor`); publishing a commit = click **Build** in the console | primary |
 | **Direct subscription** | point `INTENTWIRE_BUY_URL` at the Apify listing; buyers self-serve | `$19-29/mo` |
 
-The Actor ships `.actor/actor.json` (dataset views, default run options), `.actor/input_schema.json` (days, minScore, niches, sources, maxItems, maxAgeHours), `.actor/output_schema.json` (required by the Store: `leads` + `stats`), `Dockerfile` (`apify/actor-python:3.12`) and a Store-ready `README.md`. The collector core is stdlib-only, so the Actor has exactly one dependency (`apify>=4.3`, which brings crawlee 1.x).
+The Actor ships `.actor/actor.json` (dataset views, default run options), `.actor/input_schema.json` (days, minScore, niches, sources, maxItems, maxAgeHours), `.actor/output_schema.json` (required by the Store: `leads` + `stats`), `Dockerfile` (`apify/actor-python:3.12`) and a Store-ready `README.md`. The collector core depends only on `requests`; the Actor adds `apify>=4.3` (crawlee 1.x).
 
 ### Actor runtime notes
 
-- Sources are fetched **in parallel** (`config.MAX_FETCH_WORKERS = 4`), so a slow host cannot starve the others.
-- A **shared time budget** caps collection: `INTENTWIRE_BUDGET_SECONDS` (default `config.BUDGET_SECONDS = 600`), or, on the Apify platform, the remaining run timeout minus 45 s — whichever is smaller. When the budget runs out the Actor stops fetching and still pushes what it has, so a run never ends with an empty dataset.
+- Sources are fetched **in parallel** (`config.MAX_FETCH_WORKERS = 4`), each behind its own budget cap (hn 60 s, lobsters 20 s, discourse 45 s, bluesky 45 s, reddit_arctic 60 s, reddit_oauth 90 s), so a dead or slow host cannot starve the others. A redirect loop aborts the source on the first response; three consecutive failures open its circuit breaker; partial candidates survive an abort.
+- A **global budget** caps the whole pass: `INTENTWIRE_BUDGET_SECONDS` (default `config.BUDGET_SECONDS = 600`), or, on the Apify platform, the remaining run timeout minus 45 s.
 - A 3-day window on the Apify platform takes ~4 min and costs ~$0.014 of platform usage (1 GB memory).
 
 ## 8. Quality & limits

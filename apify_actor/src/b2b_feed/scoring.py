@@ -64,7 +64,8 @@ _DISPLAY.update({
     "typeform": "Typeform", "surveyMonkey": "SurveyMonkey", "jotform": "Jotform", "tally": "Tally",
     "google workspace": "Google Workspace", "microsoft 365": "Microsoft 365",
     "tidio": "Tidio", "drift": "Drift", "gorgias": "Gorgias", "workato": "Workato",
-    "integromat": "Integromat", "make": "Make", "indeed": "Indeed",
+    "integromat": "Integromat", "make": "Make", "indeed": "Indeed", "dreamhost": "DreamHost",
+    "vultr": "Vultr", "linode": "Linode", "hetzner": "Hetzner",
 })
 
 _COMPETITOR_PATTERNS: list[tuple[str, str, re.Pattern]] = []

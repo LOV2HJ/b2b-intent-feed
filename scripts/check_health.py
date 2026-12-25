@@ -2,7 +2,8 @@
 """Post-run guard: the published feed must be fresh, complete and well-formed.
 
 Exits non-zero (failing the GitHub Action before it commits) when:
-  * fewer than MIN_LEADS leads were published
+  * fewer than MIN_LEADS leads were published — unless the run is flagged ``degraded``
+    (a source unavailable or the degraded window), in which case it is a warning
   * a lead breaks the documented schema
   * the sample / RSS / landing page disagree with the data
   * the run is older than MAX_AGE_HOURS (stale cache or frozen source)
@@ -27,7 +28,7 @@ ALL_FIELDS = [
     "id", "intent_score", "title", "url", "source", "source_label", "channel", "author",
     "created_at", "age_hours", "niche", "niche_label", "competitors", "intent_phrases",
     "budget_signal", "team_size_signal", "urgency_signal", "points", "comments",
-    "excerpt", "collected_at",
+    "excerpt", "collected_at", "quality_tier",
 ]
 
 errors: list[str] = []
@@ -47,9 +48,17 @@ def main(data_dir: str = "data", docs_dir: str = "docs") -> int:
     payload = json.loads(data_path.read_text())
     leads = payload.get("leads", [])
     stats = payload.get("stats", {})
+    degraded = bool(payload.get("degraded"))
+    reasons = payload.get("degraded_reasons") or []
 
     if len(leads) < MIN_LEADS:
-        fail(f"only {len(leads)} leads published (minimum {MIN_LEADS})")
+        if degraded:
+            warnings.append(f"degraded run: only {len(leads)} leads published "
+                            f"(minimum {MIN_LEADS} relaxed; reasons={reasons})")
+        else:
+            fail(f"only {len(leads)} leads published (minimum {MIN_LEADS})")
+    if degraded and not reasons:
+        fail("degraded=true but degraded_reasons is empty")
     if stats.get("leads") != len(leads):
         fail(f"stats.leads={stats.get('leads')} does not match {len(leads)} lead objects")
 
@@ -115,20 +124,26 @@ def main(data_dir: str = "data", docs_dir: str = "docs") -> int:
             fail("landing page does not show the current lead count")
 
     for src in payload.get("sources", []):
-        if src["status"] == "error":
-            warnings.append(f"source {src['id']} failed: {src['errors']}")
+        if src["status"] in ("error", "unavailable"):
+            warnings.append(f"source {src['id']} {src['status']}: "
+                            f"{src.get('notes') or src.get('errors')}")
         elif src["status"] == "partial":
-            warnings.append(f"source {src['id']} partial: {src['errors']}")
+            warnings.append(f"source {src['id']} partial: "
+                            f"{src.get('notes') or src.get('errors')}")
+        elif src["status"] == "skipped":
+            warnings.append(f"source {src['id']} skipped: "
+                            f"{src.get('notes') or src.get('errors')}")
 
     print(f"leads={len(leads)} avg_score={stats.get('avg_score')} "
-          f"raw={stats.get('raw_candidates')} niches={stats.get('by_niche')}")
+          f"raw={stats.get('raw_candidates')} niches={stats.get('by_niche')} "
+          f"degraded={degraded}{(' ' + str(reasons)) if degraded else ''}")
     for w in warnings:
         print(f"WARN: {w}")
     if errors:
         for e in errors:
             print(f"FAIL: {e}")
         return 1
-    print("OK: feed is healthy")
+    print("OK: feed is healthy" + (" (degraded)" if degraded else ""))
     return 0
 
 

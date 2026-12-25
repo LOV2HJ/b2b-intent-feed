@@ -2,7 +2,7 @@
 
 BRAND = "IntentWire"
 TAGLINE = "B2B buying-intent signals, refreshed every day."
-VERSION = "1.0.0"
+VERSION = "2.0.0"
 
 # --------------------------------------------------------------------------------------
 # Time windows
@@ -12,6 +12,8 @@ MAX_LEADS = 250          # cap kept in data/latest_leads.json
 SAMPLE_SIZE = 10         # free public sample
 MAX_FETCH_WORKERS = 4    # sources fetched in parallel (one host per worker)
 BUDGET_SECONDS = 600     # shared fetch budget; keeps a slow host from eating the run
+MARGINAL_SCORE = 44      # boundary leads (44..MIN_SCORE-1) are kept with quality_tier="marginal"
+DEGRADED_MIN_LEADS = 8   # below this (or when a source is unavailable) the run is marked degraded
 
 # --------------------------------------------------------------------------------------
 # Intent phrases, weighted in three tiers. (tier_score, phrases)
@@ -303,6 +305,8 @@ COMPETITORS = {
     "dify": "ai-automation", "voiceflow": "ai-automation", "botpress": "ai-automation",
     "intercom fin": "ai-automation", "indeed": "saas-ops",
     # DevTools & infra
+    "dreamhost": "devtools-infra", "vultr": "devtools-infra", "linode": "devtools-infra",
+    "hetzner": "devtools-infra",
     "github": "devtools-infra", "gitlab": "devtools-infra", "bitbucket": "devtools-infra",
     "jira": "devtools-infra", "linear": "devtools-infra", "datadog": "devtools-infra",
     "new relic": "devtools-infra", "sentry": "devtools-infra", "grafana": "devtools-infra",
@@ -455,15 +459,54 @@ HN_COMMENT_QUERIES = [
     '"looking for software"',
 ]
 
+# Extended Hacker News queries (v2, 2026-12-26): the 14 base comment queries plus these
+# low-cost sweeps widened the candidate pool without adding noise.
+HN_EXTRA_COMMENT_QUERIES = [
+    "looking for a platform", "looking for a solution", "recommend a crm", "recommend an app",
+    "what are you using for", "what does everyone use", "best platform for", "help us choose",
+    "vendor recommendations", "need a solution", "need a tool", "pros and cons of",
+]
+
+HN_EXTRA_STORY_QUERIES = [
+    "alternatives to", "recommendations", "looking for", "best software", "best tool",
+    "self-hosted alternative", "switching from", "Ask HN tools", "Ask HN software", "Ask HN stack",
+    "Ask HN SaaS", "Ask HN CRM",
+]
+
+# Bluesky public search (api.bsky.app, keyless). Volume is high and noisy, so candidates
+# pass a strict social gate before scoring (question + software/competitor noun, no promo).
+BSKY_SEARCH = "https://api.bsky.app/xrpc/app.bsky.feed.searchPosts"
+BSKY_QUERIES = [
+    "alternative to", "any recommendations", "anyone recommend", "can anyone recommend",
+    "recommendations for", "looking for a tool", "looking for software", "looking for a platform",
+    "switching from", "migrating from", "we are evaluating", "what do you use for",
+    "what are you using for", "best software for", "best tool for", "willing to pay",
+    "in the market for", "any suggestions", "which tool", "which platform",
+]
+
+# Discourse communities (/search.json, keyless). Anonymous search allows only a few queries
+# per host before HTTP 429, so a 429 stops that host and moves on to the next one.
+DISCOURSE_HOSTS = [
+    "community.n8n.io", "forum.cursor.com", "community.openai.com", "discuss.huggingface.co",
+    "community.asana.com", "community.retool.com", "community.softr.io", "community.shopify.dev",
+    "community.grafana.com", "discuss.python.org", "community.coda.io", "forum.obsidian.md",
+]
+DISCOURSE_QUERIES = ["alternative to", "recommend", "recommendations", "looking for", "switching from"]
+
+# One-request preflight for the Arctic Shift Reddit mirror (no redirect following):
+# a 301 self-loop or 500 marks the source unavailable instead of burning the whole budget.
+ARCTIC_PREFLIGHT_URL = "https://arctic-shift.photon-reddit.com/api/posts/search"
+ARCTIC_PREFLIGHT_PARAMS = {"subreddit": "SaaS", "limit": 1, "sort": "desc"}
+
 STACKEXCHANGE_SITES = ["softwareengineering", "stackoverflow", "serverfault", "salesforce"]
 STACKEXCHANGE_QUERIES = ['"alternative to"', '"recommend a tool"', '"looking for a tool"']
 
 LOBSTERS_FEEDS = ["https://lobste.rs/newest.json", "https://lobste.rs/hottest.json"]
 
-# Sources used when --sources is not given.
+# Sources used when --sources is not given (registry order).
 # stackexchange is implemented and keyless but its newest indexed question in this
 # environment is 2025-10 (zero in-window items), so it stays opt-in.
-ALL_SOURCES = ["hn", "reddit", "lobsters"]
+ALL_SOURCES = ["hn", "lobsters", "discourse", "bluesky", "reddit_arctic", "reddit_oauth"]
 
 # Minimum intent score kept in the published feed
 MIN_SCORE = 50

@@ -86,11 +86,23 @@ def _bars_html(stats: dict) -> str:
 
 
 def _sources_html(result: dict) -> str:
+    icons = {"ok": "✅", "partial": "⚠️", "skipped": "⏭️"}
     parts = []
     for s in result.get("sources", []):
-        state = "✅" if s["status"] == "ok" else ("⚠️" if s["status"] == "partial" else "❌")
+        state = icons.get(s["status"], "❌")
         parts.append(f"{state} {escape(s['label'])} ({s['candidates']})")
     return " · ".join(parts)
+
+
+def _degraded_banner(result: dict) -> str:
+    if not result.get("degraded"):
+        return ""
+    reasons = ", ".join(result.get("degraded_reasons") or []) or "partial source outage"
+    return (
+        '<div class="live" style="border-color:#5a4520;color:var(--warn);margin-bottom:14px">'
+        f'⚠️ Partial source outage — this run was degraded ({escape(reasons)}). '
+        "Leads shown are complete for the sources that responded.</div>"
+    )
 
 
 def write_landing(path: str, result: dict, sample: list[dict]) -> None:
@@ -116,6 +128,7 @@ def write_landing(path: str, result: dict, sample: list[dict]) -> None:
         "{{PRICE_BASIC}}": PRICE_BASIC,
         "{{PRICE_PRO}}": PRICE_PRO,
         "{{TAGLINE}}": config.TAGLINE,
+        "{{DEGRADED_BANNER}}": _degraded_banner(result),
     }
     for k, v in replace.items():
         html = html.replace(k, v)
@@ -212,7 +225,11 @@ points, comments, excerpt, collected_at.
 - Public posts only; no emails, phone numbers or private messages are stored.
 - Ranking is deterministic: trigger phrases + question clarity + named competitor + commercial signals + engagement + freshness, minus spam/freebie penalties.
 - Filter with `intent_score >= 70` and `age_hours <= 48` for hot leads.
+- Each lead has `quality_tier`: `standard` (score >= {result['min_score']}) or `marginal` (boundary lead).
 """
+    if result.get("degraded"):
+        text += (f"\n> Note: this build was degraded ({', '.join(result.get('degraded_reasons') or [])}). "
+                 "Some sources were unavailable; see `data/latest_leads.json` → `sources`.\n")
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
@@ -228,7 +245,8 @@ LEAD_SCHEMA = {
         "intent_score": {"type": "integer", "minimum": 0, "maximum": 100},
         "title": {"type": "string"},
         "url": {"type": "string", "format": "uri"},
-        "source": {"type": "string", "enum": ["hn", "reddit", "stackexchange", "lobsters"]},
+        "source": {"type": "string", "enum": ["hn", "reddit", "stackexchange", "lobsters",
+                                                "discourse", "bluesky"]},
         "source_label": {"type": "string"},
         "channel": {"type": ["string", "null"]},
         "author": {"type": "string"},
@@ -245,6 +263,7 @@ LEAD_SCHEMA = {
         "comments": {"type": ["integer", "null"]},
         "excerpt": {"type": "string"},
         "collected_at": {"type": "string"},
+        "quality_tier": {"type": "string", "enum": ["standard", "marginal"]},
     },
 }
 

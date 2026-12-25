@@ -32,11 +32,11 @@
     "sources": {
       "title": "Sources",
       "type": "array",
-      "description": "Leave empty for every source.",
+      "description": "Leave empty for every source. 'reddit' is an alias for the Arctic Shift mirror (reddit_arctic).",
       "editor": "select",
       "items": {
         "type": "string",
-        "enum": ["hn", "reddit", "lobsters", "stackexchange"]
+        "enum": ["hn", "reddit", "lobsters", "discourse", "bluesky", "reddit_oauth", "stackexchange"]
       }
     },
     "maxItems": {

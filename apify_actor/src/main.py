@@ -70,9 +70,11 @@ async def main() -> None:
         stats = dict(result["stats"])
         stats["returned"] = len(leads)
         stats["generated_at"] = result["generated_at"]
+        stats["degraded"] = result.get("degraded", False)
+        stats["degraded_reasons"] = result.get("degraded_reasons", [])
         stats["sources_status"] = [
             {"id": s["id"], "status": s["status"], "candidates": s["candidates"],
-             "seconds": s["seconds"], "errors": s["errors"]}
+             "seconds": s["seconds"], "errors": s.get("errors", s.get("notes", []))}
             for s in result["sources"]
         ]
         await Actor.set_value("STATS", stats)
