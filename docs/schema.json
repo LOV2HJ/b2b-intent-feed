@@ -33,7 +33,9 @@
         "hn",
         "reddit",
         "stackexchange",
-        "lobsters"
+        "lobsters",
+        "discourse",
+        "bluesky"
       ]
     },
     "source_label": {
@@ -113,6 +115,13 @@
     },
     "collected_at": {
       "type": "string"
+    },
+    "quality_tier": {
+      "type": "string",
+      "enum": [
+        "standard",
+        "marginal"
+      ]
     }
   }
 }
