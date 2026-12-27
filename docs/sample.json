@@ -1,28 +1,56 @@
 {
   "brand": "IntentWire",
-  "generated_at": "2026-12-26T01:06:08Z",
+  "generated_at": "2026-12-27T00:39:14Z",
   "window_days": 3,
-  "total_leads": 4,
-  "sample_size": 4,
+  "total_leads": 6,
+  "sample_size": 6,
   "license": "Free sample. Attribution required. Full feed: https://apify.com/jinsu84/b2b-intent-feed",
   "stats": {
     "by_niche": {
       "ai-automation": 2,
       "devtools-infra": 1,
-      "sales-marketing-crm": 1,
+      "sales-marketing-crm": 3,
       "saas-ops": 0
     },
     "by_source": {
+      "hn": 3,
       "discourse": 1,
-      "bluesky": 2,
-      "hn": 1
+      "bluesky": 2
     },
-    "avg_score": 53.0
+    "avg_score": 54.3
   },
   "leads": [
     {
+      "id": "26503054944f",
+      "intent_score": 61,
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://news.ycombinator.com/item?id=51056911",
+      "source": "hn",
+      "source_label": "Hacker News",
+      "channel": "comment",
+      "author": "mapontosevenths",
+      "created_at": "2026-12-26T03:12:51Z",
+      "age_hours": 21.5,
+      "niche": "ai-automation",
+      "niche_label": "AI & Automation",
+      "competitors": [
+        "Claude"
+      ],
+      "intent_phrases": [
+        "alternative to"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": null,
+      "comments": null,
+      "excerpt": "Anyone know of a trustworthy alternative to Artificial Analysis? This is obviously hogwash. There is ZERO chance that a model that refuses to do any ML, LLM, Crypto, Compression, or serious math scored this highly.",
+      "collected_at": "2026-12-27T00:39:54Z",
+      "quality_tier": "standard"
+    },
+    {
       "id": "ff4306687bd4",
-      "intent_score": 58,
+      "intent_score": 57,
       "title": "How would you add a random yes/no decision step to an n8n workflow?",
       "url": "https://community.n8n.io/t/how-would-you-add-a-random-yes-no-decision-step-to-an-n8n-workflow/340308/1",
       "source": "discourse",
@@ -30,7 +58,7 @@
       "channel": "community.n8n.io",
       "author": "BilalIlyas",
       "created_at": "2026-12-25T09:28:34Z",
-      "age_hours": 15.6,
+      "age_hours": 39.2,
       "niche": "ai-automation",
       "niche_label": "AI & Automation",
       "competitors": [
@@ -43,43 +71,94 @@
       "team_size_signal": null,
       "urgency_signal": null,
       "points": null,
-      "comments": 4,
+      "comments": 5,
       "excerpt": "...ecision manually, but it has no API, so I want to reproduce the same idea properly inside n8n rather than relying on an external page. What would you recommend as the cleanest approach?",
-      "collected_at": "2026-12-26T01:06:48Z",
+      "collected_at": "2026-12-27T00:39:54Z",
       "quality_tier": "standard"
     },
     {
-      "id": "57d2543a8df3",
-      "intent_score": 58,
-      "title": "I have been trying it out with making prompts and tinkering with other things. But coding too? Not that I know what to do with it, It's good to know.",
-      "url": "https://bsky.app/profile/olyseabee.bsky.social/post/3n5hf6d2zr22w",
+      "id": "e938668acd9b",
+      "intent_score": 56,
+      "title": "halp! anyone recommend any free photo library / organizing software?",
+      "url": "https://bsky.app/profile/nsfw.tro.one/post/3n5ksetmugs2r",
       "source": "bluesky",
       "source_label": "Bluesky",
       "channel": "post",
-      "author": "olyseabee.bsky.social",
-      "created_at": "2026-12-25T00:55:42Z",
-      "age_hours": 24.2,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
-      "competitors": [
-        "ChatGPT",
-        "Gemini"
-      ],
+      "author": "nsfw.tro.one",
+      "created_at": "2026-12-26T09:29:59Z",
+      "age_hours": 15.2,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
       "intent_phrases": [
-        "which platform"
+        "anyone recommend",
+        "recommend any"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 1,
-      "comments": 2,
-      "excerpt": "I have been trying it out with making prompts and tinkering with other things. But coding too? Not that I know what to do with it, It's good to know.\n\nAlso, which platform do you use?",
-      "collected_at": "2026-12-26T01:06:48Z",
+      "points": 0,
+      "comments": 1,
+      "excerpt": "halp! anyone recommend any free photo library / organizing software?\n\ntried Digikam and it just, er doesn't open (and various unsolved reports of same when I searched) soooo..",
+      "collected_at": "2026-12-27T00:39:54Z",
+      "quality_tier": "standard"
+    },
+    {
+      "id": "2652bd95a6fd",
+      "intent_score": 53,
+      "title": "For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.",
+      "url": "https://bsky.app/profile/thedansome.bsky.social/post/3n5lcgojwjk2e",
+      "source": "bluesky",
+      "source_label": "Bluesky",
+      "channel": "post",
+      "author": "thedansome.bsky.social",
+      "created_at": "2026-12-26T14:17:21Z",
+      "age_hours": 10.4,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
+      "intent_phrases": [
+        "best software for"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 46,
+      "comments": 3,
+      "excerpt": "For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.\n\nThank you!",
+      "collected_at": "2026-12-27T00:39:54Z",
+      "quality_tier": "standard"
+    },
+    {
+      "id": "edadab40c925",
+      "intent_score": 52,
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://news.ycombinator.com/item?id=51059588",
+      "source": "hn",
+      "source_label": "Hacker News",
+      "channel": "comment",
+      "author": "zvr",
+      "created_at": "2026-12-26T10:35:07Z",
+      "age_hours": 14.1,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
+      "intent_phrases": [
+        "anyone recommend",
+        "can anyone recommend"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": null,
+      "comments": null,
+      "excerpt": "Can anyone recommend a MUA that can handle a number of local, nested maildirs? I have been archiving old email using mutt for few decades, and I am looking for something to be able to simply read these. Only showing and searching; it will never need to send a message.",
+      "collected_at": "2026-12-27T00:39:54Z",
       "quality_tier": "standard"
     },
     {
       "id": "f577ddd4c823",
-      "intent_score": 49,
+      "intent_score": 47,
       "title": "Warn HN: Vultr server down for 3 days, support unreachable",
       "url": "https://news.ycombinator.com/item?id=51033625",
       "source": "hn",
@@ -87,7 +166,7 @@
       "channel": "comment",
       "author": "elp",
       "created_at": "2026-12-24T05:26:58Z",
-      "age_hours": 43.7,
+      "age_hours": 67.2,
       "niche": "devtools-infra",
       "niche_label": "DevTools & Infrastructure",
       "competitors": [
@@ -103,34 +182,7 @@
       "points": null,
       "comments": null,
       "excerpt": "What other reasonably priced bring your own ip/asn multi county hosting companies can anyone recommend? We were about to start using then add part of a small dns anycast setup.",
-      "collected_at": "2026-12-26T01:06:48Z",
-      "quality_tier": "marginal"
-    },
-    {
-      "id": "e563697da065",
-      "intent_score": 47,
-      "title": "Can anyone recommend good free software for designing posters, leaflets, and presentations?",
-      "url": "https://bsky.app/profile/lupestripe.bsky.social/post/3n5djjcmdhs2v",
-      "source": "bluesky",
-      "source_label": "Bluesky",
-      "channel": "post",
-      "author": "lupestripe.bsky.social",
-      "created_at": "2026-12-23T12:02:47Z",
-      "age_hours": 61.1,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [],
-      "intent_phrases": [
-        "anyone recommend",
-        "can anyone recommend"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 4,
-      "comments": 6,
-      "excerpt": "Can anyone recommend good free software for designing posters, leaflets, and presentations?",
-      "collected_at": "2026-12-26T01:06:48Z",
+      "collected_at": "2026-12-27T00:39:54Z",
       "quality_tier": "marginal"
     }
   ]
