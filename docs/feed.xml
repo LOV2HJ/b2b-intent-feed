@@ -3,9 +3,9 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 4 of 4 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 7 of 7 leads.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:58:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:00:15 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[59] Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index</title>
@@ -24,6 +24,16 @@
       <description>Intent score 55/100 · AI &amp; Automation · competitors: n8n · 63.5h old. ...ecision manually, but it has no API, so I want to reproduce the same idea properly inside n8n rather than relying on an external page. What would you recommend as the cleanest approach?</description>
     </item>
     <item>
+      <title>[52] Hey Blueskynauts, can anyone recommend a decent database program? I want something I can install on my computer, not online/cloud-based. Mac, not PC. Easy to use.</title>
+      <link>https://bsky.app/profile/thebarbarienne.bsky.social/post/3n57yaumotc2b</link>
+      <guid isPermaLink="false">831e0a72add0</guid>
+      <pubDate>Tue, 22 Dec 2026 02:15:51 +0000</pubDate>
+      <category>SaaS &amp; Business Ops</category>
+      <description>Intent score 52/100 · SaaS &amp; Business Ops · competitors: none · 142.8h old. Hey Blueskynauts, can anyone recommend a decent database program? I want something I can install on my computer, not online/cloud-based. Mac, not PC. Easy to use.
+
+I'm currently working with a spreadsheet, but a true DB would be better.</description>
+    </item>
+    <item>
       <title>[51] For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.</title>
       <link>https://bsky.app/profile/thedansome.bsky.social/post/3n5lcgojwjk2e</link>
       <guid isPermaLink="false">2652bd95a6fd</guid>
@@ -40,6 +50,22 @@ Thank you!</description>
       <pubDate>Sat, 26 Dec 2026 10:35:07 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
       <description>Intent score 50/100 · Sales, Marketing &amp; CRM · competitors: none · 38.4h old. Can anyone recommend a MUA that can handle a number of local, nested maildirs? I have been archiving old email using mutt for few decades, and I am looking for something to be able to simply read these. Only showing and searching; it will never need to send a message.</description>
+    </item>
+    <item>
+      <title>[45] Warn HN: Vultr server down for 3 days, support unreachable</title>
+      <link>https://news.ycombinator.com/item?id=51033625</link>
+      <guid isPermaLink="false">f577ddd4c823</guid>
+      <pubDate>Thu, 24 Dec 2026 05:26:58 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 45/100 · DevTools &amp; Infrastructure · competitors: Vultr · 91.6h old. What other reasonably priced bring your own ip/asn multi county hosting companies can anyone recommend? We were about to start using then add part of a small dns anycast setup.</description>
+    </item>
+    <item>
+      <title>[45] Can anyone recommend good free software for designing posters, leaflets, and presentations?</title>
+      <link>https://bsky.app/profile/lupestripe.bsky.social/post/3n5djjcmdhs2v</link>
+      <guid isPermaLink="false">e563697da065</guid>
+      <pubDate>Wed, 23 Dec 2026 12:02:47 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 45/100 · Sales, Marketing &amp; CRM · competitors: none · 109.0h old. Can anyone recommend good free software for designing posters, leaflets, and presentations?</description>
     </item>
   </channel>
 </rss>
