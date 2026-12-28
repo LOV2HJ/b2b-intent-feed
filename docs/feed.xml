@@ -3,61 +3,43 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 6 of 6 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 4 of 4 leads.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:39:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:58:05 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[61] Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index</title>
+      <title>[59] Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index</title>
       <link>https://news.ycombinator.com/item?id=51056911</link>
       <guid isPermaLink="false">26503054944f</guid>
       <pubDate>Sat, 26 Dec 2026 03:12:51 +0000</pubDate>
       <category>AI &amp; Automation</category>
-      <description>Intent score 61/100 · AI &amp; Automation · competitors: Claude · 21.5h old. Anyone know of a trustworthy alternative to Artificial Analysis? This is obviously hogwash. There is ZERO chance that a model that refuses to do any ML, LLM, Crypto, Compression, or serious math scored this highly.</description>
+      <description>Intent score 59/100 · AI &amp; Automation · competitors: Claude · 45.8h old. Anyone know of a trustworthy alternative to Artificial Analysis? This is obviously hogwash. There is ZERO chance that a model that refuses to do any ML, LLM, Crypto, Compression, or serious math scored this highly.</description>
     </item>
     <item>
-      <title>[57] How would you add a random yes/no decision step to an n8n workflow?</title>
+      <title>[55] How would you add a random yes/no decision step to an n8n workflow?</title>
       <link>https://community.n8n.io/t/how-would-you-add-a-random-yes-no-decision-step-to-an-n8n-workflow/340308/1</link>
       <guid isPermaLink="false">ff4306687bd4</guid>
       <pubDate>Fri, 25 Dec 2026 09:28:34 +0000</pubDate>
       <category>AI &amp; Automation</category>
-      <description>Intent score 57/100 · AI &amp; Automation · competitors: n8n · 39.2h old. ...ecision manually, but it has no API, so I want to reproduce the same idea properly inside n8n rather than relying on an external page. What would you recommend as the cleanest approach?</description>
+      <description>Intent score 55/100 · AI &amp; Automation · competitors: n8n · 63.5h old. ...ecision manually, but it has no API, so I want to reproduce the same idea properly inside n8n rather than relying on an external page. What would you recommend as the cleanest approach?</description>
     </item>
     <item>
-      <title>[56] halp! anyone recommend any free photo library / organizing software?</title>
-      <link>https://bsky.app/profile/nsfw.tro.one/post/3n5ksetmugs2r</link>
-      <guid isPermaLink="false">e938668acd9b</guid>
-      <pubDate>Sat, 26 Dec 2026 09:29:59 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 56/100 · Sales, Marketing &amp; CRM · competitors: none · 15.2h old. halp! anyone recommend any free photo library / organizing software?
-
-tried Digikam and it just, er doesn't open (and various unsolved reports of same when I searched) soooo..</description>
-    </item>
-    <item>
-      <title>[53] For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.</title>
+      <title>[51] For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.</title>
       <link>https://bsky.app/profile/thedansome.bsky.social/post/3n5lcgojwjk2e</link>
       <guid isPermaLink="false">2652bd95a6fd</guid>
       <pubDate>Sat, 26 Dec 2026 14:17:21 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 53/100 · Sales, Marketing &amp; CRM · competitors: none · 10.4h old. For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.
+      <description>Intent score 51/100 · Sales, Marketing &amp; CRM · competitors: none · 34.7h old. For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.
 
 Thank you!</description>
     </item>
     <item>
-      <title>[52] Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows</title>
+      <title>[50] Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows</title>
       <link>https://news.ycombinator.com/item?id=51059588</link>
       <guid isPermaLink="false">edadab40c925</guid>
       <pubDate>Sat, 26 Dec 2026 10:35:07 +0000</pubDate>
       <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 52/100 · Sales, Marketing &amp; CRM · competitors: none · 14.1h old. Can anyone recommend a MUA that can handle a number of local, nested maildirs? I have been archiving old email using mutt for few decades, and I am looking for something to be able to simply read these. Only showing and searching; it will never need to send a message.</description>
-    </item>
-    <item>
-      <title>[47] Warn HN: Vultr server down for 3 days, support unreachable</title>
-      <link>https://news.ycombinator.com/item?id=51033625</link>
-      <guid isPermaLink="false">f577ddd4c823</guid>
-      <pubDate>Thu, 24 Dec 2026 05:26:58 +0000</pubDate>
-      <category>DevTools &amp; Infrastructure</category>
-      <description>Intent score 47/100 · DevTools &amp; Infrastructure · competitors: Vultr · 67.2h old. What other reasonably priced bring your own ip/asn multi county hosting companies can anyone recommend? We were about to start using then add part of a small dns anycast setup.</description>
+      <description>Intent score 50/100 · Sales, Marketing &amp; CRM · competitors: none · 38.4h old. Can anyone recommend a MUA that can handle a number of local, nested maildirs? I have been archiving old email using mutt for few decades, and I am looking for something to be able to simply read these. Only showing and searching; it will never need to send a message.</description>
     </item>
   </channel>
 </rss>
