@@ -6,7 +6,7 @@ name: daily-intent-feed
 on:
   schedule:
     - cron: "10 21 * * *"   # 06:10 KST — daily 3-day freshness window
-    - cron: "15 21 * * 0"   # Sunday 06:15 KST — full 7-day sweep
+    - cron: "15 21 * * 6"   # Sunday 06:15 KST — full 7-day sweep
   workflow_dispatch:
     inputs:
       days:
@@ -46,7 +46,7 @@ jobs:
           INTENTWIRE_PRICE_BASIC: ${{ vars.INTENTWIRE_PRICE_BASIC }}
           INTENTWIRE_PRICE_PRO: ${{ vars.INTENTWIRE_PRICE_PRO }}
         run: |
-          if [ "${{ github.event.schedule }}" = "15 21 * * 0" ]; then DAYS=7;
+          if [ "${{ github.event.schedule }}" = "15 21 * * 6" ]; then DAYS=7;
           elif [ -n "${{ inputs.days }}" ]; then DAYS="${{ inputs.days }}";
           else DAYS=3; fi
           echo "collecting with a ${DAYS}-day window"
@@ -74,7 +74,8 @@ jobs:
               echo "pushed on attempt ${attempt}"
               exit 0
             fi
-            echo "push failed (attempt ${attempt}), retrying in 30s"
+            echo "push failed (attempt ${attempt}), rebasing and retrying in 30s"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || git rebase --abort
             sleep 30
           done
           echo "push failed after 5 attempts"
