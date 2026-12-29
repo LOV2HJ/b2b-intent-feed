@@ -1,12 +1,12 @@
 {
   "brand": "IntentWire",
   "version": "2.0.0",
-  "generated_at": "2026-12-28T01:00:15Z",
-  "window_days": 7,
+  "generated_at": "2026-12-29T03:39:00Z",
+  "window_days": 3,
   "min_score": 50,
   "marginal_score": 44,
   "budget_seconds": 600.0,
-  "elapsed_seconds": 60.3,
+  "elapsed_seconds": 60.2,
   "degraded": true,
   "degraded_reasons": [
     "source_unavailable:reddit_arctic",
@@ -17,27 +17,23 @@
       "id": "hn",
       "label": "Hacker News",
       "status": "partial",
-      "candidates": 96,
-      "requests": 6,
-      "seconds": 60.01,
+      "candidates": 675,
+      "requests": 43,
+      "seconds": 59.36,
       "notes": [
-        "source budget exhausted",
-        "ReadTimeout: HTTPSConnectionPool(host='hn.algolia.com', port=443): Read timed out. (read timeout=15.0)",
-        "ReadTimeout: HTTPSConnectionPool(host='hn.algolia.com', port=443): Read timed out. (read timeout=7.023756177999999)"
+        "source budget exhausted"
       ],
       "errors": [
-        "source budget exhausted",
-        "ReadTimeout: HTTPSConnectionPool(host='hn.algolia.com', port=443): Read timed out. (read timeout=15.0)",
-        "ReadTimeout: HTTPSConnectionPool(host='hn.algolia.com', port=443): Read timed out. (read timeout=7.023756177999999)"
+        "source budget exhausted"
       ]
     },
     {
       "id": "lobsters",
       "label": "Lobsters",
       "status": "ok",
-      "candidates": 27,
+      "candidates": 29,
       "requests": 2,
-      "seconds": 0.53,
+      "seconds": 0.22,
       "notes": [],
       "errors": []
     },
@@ -45,9 +41,9 @@
       "id": "discourse",
       "label": "Discourse communities",
       "status": "ok",
-      "candidates": 333,
+      "candidates": 153,
       "requests": 60,
-      "seconds": 39.09,
+      "seconds": 40.34,
       "notes": [],
       "errors": []
     },
@@ -55,9 +51,9 @@
       "id": "bluesky",
       "label": "Bluesky",
       "status": "ok",
-      "candidates": 1777,
+      "candidates": 1518,
       "requests": 20,
-      "seconds": 3.75,
+      "seconds": 3.62,
       "notes": [],
       "errors": []
     },
@@ -67,7 +63,7 @@
       "status": "unavailable",
       "candidates": 0,
       "requests": 1,
-      "seconds": 0.56,
+      "seconds": 0.47,
       "notes": [
         "preflight: redirect (301) from https://arctic-shift.photon-reddit.com/api/posts/search"
       ],
@@ -91,130 +87,76 @@
     }
   ],
   "stats": {
-    "raw_candidates": 2233,
-    "intent_candidates": 5,
-    "leads": 7,
-    "standard": 5,
-    "marginal": 2,
-    "below_threshold": 2,
-    "below_marginal": 2,
+    "raw_candidates": 2375,
+    "intent_candidates": 1,
+    "leads": 4,
+    "standard": 1,
+    "marginal": 3,
+    "below_threshold": 0,
+    "below_marginal": 0,
     "duplicates_removed": 0,
     "rejected": {
-      "social_no_question": 1260,
-      "social_no_software_noun": 449,
-      "no_intent": 338,
-      "comment_digression": 77,
-      "not_an_ask": 44,
-      "self_promo": 20,
-      "social_promo": 15,
-      "no_software_context": 10,
-      "job_post": 6,
-      "spam": 4,
-      "content_marketing": 1
+      "social_no_question": 1086,
+      "no_intent": 678,
+      "social_no_software_noun": 392,
+      "self_promo": 84,
+      "comment_digression": 66,
+      "not_an_ask": 19,
+      "job_post": 17,
+      "social_promo": 10,
+      "no_software_context": 7,
+      "no_context": 4,
+      "spam": 3,
+      "weak_context": 3,
+      "link_farm": 2
     },
     "by_niche": {
-      "ai-automation": 2,
-      "devtools-infra": 1,
+      "ai-automation": 0,
+      "devtools-infra": 0,
       "sales-marketing-crm": 3,
       "saas-ops": 1
     },
     "by_source": {
-      "hn": 3,
-      "discourse": 1,
-      "bluesky": 3
+      "hn": 2,
+      "bluesky": 2
     },
-    "score_min": 45,
-    "score_median": 51,
-    "score_max": 59,
-    "avg_score": 51.0
+    "score_min": 48,
+    "score_median": 49,
+    "score_max": 53,
+    "avg_score": 49.5
   },
   "leads": [
     {
-      "id": "26503054944f",
-      "intent_score": 59,
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://news.ycombinator.com/item?id=51056911",
+      "id": "a5bce34d658d",
+      "intent_score": 53,
+      "title": "Ask HN: Self hosted Google workspace email",
+      "url": "https://news.ycombinator.com/item?id=51094500",
       "source": "hn",
       "source_label": "Hacker News",
-      "channel": "comment",
-      "author": "mapontosevenths",
-      "created_at": "2026-12-26T03:12:51Z",
-      "age_hours": 45.8,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
-      "competitors": [
-        "Claude"
-      ],
-      "intent_phrases": [
-        "alternative to"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": null,
-      "comments": null,
-      "excerpt": "Anyone know of a trustworthy alternative to Artificial Analysis? This is obviously hogwash. There is ZERO chance that a model that refuses to do any ML, LLM, Crypto, Compression, or serious math scored this highly.",
-      "collected_at": "2026-12-28T01:01:15Z",
-      "quality_tier": "standard"
-    },
-    {
-      "id": "ff4306687bd4",
-      "intent_score": 55,
-      "title": "How would you add a random yes/no decision step to an n8n workflow?",
-      "url": "https://community.n8n.io/t/how-would-you-add-a-random-yes-no-decision-step-to-an-n8n-workflow/340308/1",
-      "source": "discourse",
-      "source_label": "Discourse",
-      "channel": "community.n8n.io",
-      "author": "BilalIlyas",
-      "created_at": "2026-12-25T09:28:34Z",
-      "age_hours": 63.5,
-      "niche": "ai-automation",
-      "niche_label": "AI & Automation",
-      "competitors": [
-        "n8n"
-      ],
-      "intent_phrases": [
-        "what would you recommend"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": null,
-      "comments": 5,
-      "excerpt": "...ecision manually, but it has no API, so I want to reproduce the same idea properly inside n8n rather than relying on an external page. What would you recommend as the cleanest approach?",
-      "collected_at": "2026-12-28T01:01:15Z",
-      "quality_tier": "standard"
-    },
-    {
-      "id": "831e0a72add0",
-      "intent_score": 52,
-      "title": "Hey Blueskynauts, can anyone recommend a decent database program? I want something I can install on my computer, not online/cloud-based. Mac, not PC. Easy to use.",
-      "url": "https://bsky.app/profile/thebarbarienne.bsky.social/post/3n57yaumotc2b",
-      "source": "bluesky",
-      "source_label": "Bluesky",
-      "channel": "post",
-      "author": "thebarbarienne.bsky.social",
-      "created_at": "2026-12-22T02:15:51Z",
-      "age_hours": 142.8,
+      "channel": "story",
+      "author": "nodesocket",
+      "created_at": "2026-12-28T21:20:44Z",
+      "age_hours": 6.3,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
-      "competitors": [],
+      "competitors": [
+        "Google Workspace"
+      ],
       "intent_phrases": [
-        "anyone recommend",
-        "can anyone recommend"
+        "any recommendations"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 2,
-      "comments": 4,
-      "excerpt": "Hey Blueskynauts, can anyone recommend a decent database program? I want something I can install on my computer, not online/cloud-based. Mac, not PC. Easy to use.\n\nI'm currently working with a spreadsheet, but a true DB would be better.",
-      "collected_at": "2026-12-28T01:01:15Z",
+      "points": 3,
+      "comments": 0,
+      "excerpt": "I have 6 custom domains that I receive email on and paying Google Workspace for 4 annual single user plans. I have extra EC2 capacity and want to attempt self hosting inbound/outbound mail for my custom domains. Prefer containerized deploy.",
+      "collected_at": "2026-12-29T03:40:00Z",
       "quality_tier": "standard"
     },
     {
       "id": "2652bd95a6fd",
-      "intent_score": 51,
+      "intent_score": 49,
       "title": "For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.",
       "url": "https://bsky.app/profile/thedansome.bsky.social/post/3n5lcgojwjk2e",
       "source": "bluesky",
@@ -222,7 +164,7 @@
       "channel": "post",
       "author": "thedansome.bsky.social",
       "created_at": "2026-12-26T14:17:21Z",
-      "age_hours": 34.7,
+      "age_hours": 61.4,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [],
@@ -232,15 +174,42 @@
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
-      "points": 49,
+      "points": 50,
       "comments": 3,
       "excerpt": "For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.\n\nThank you!",
-      "collected_at": "2026-12-28T01:01:15Z",
-      "quality_tier": "standard"
+      "collected_at": "2026-12-29T03:40:00Z",
+      "quality_tier": "marginal"
+    },
+    {
+      "id": "638129cb0923",
+      "intent_score": 48,
+      "title": "Any suggestions for self- hosting webserials/webnovels? Since they serialize in much the same way.",
+      "url": "https://bsky.app/profile/spice-bomb.myatproto.social/post/3n5rl6p2in22d",
+      "source": "bluesky",
+      "source_label": "Bluesky",
+      "channel": "post",
+      "author": "spice-bomb.myatproto.social",
+      "created_at": "2026-12-29T02:09:55Z",
+      "age_hours": 1.5,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
+      "intent_phrases": [
+        "suggestions for",
+        "any suggestions"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 0,
+      "comments": 0,
+      "excerpt": "Any suggestions for self- hosting webserials/webnovels? Since they serialize in much the same way.",
+      "collected_at": "2026-12-29T03:40:00Z",
+      "quality_tier": "marginal"
     },
     {
       "id": "edadab40c925",
-      "intent_score": 50,
+      "intent_score": 48,
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "url": "https://news.ycombinator.com/item?id=51059588",
       "source": "hn",
@@ -248,7 +217,7 @@
       "channel": "comment",
       "author": "zvr",
       "created_at": "2026-12-26T10:35:07Z",
-      "age_hours": 38.4,
+      "age_hours": 65.1,
       "niche": "sales-marketing-crm",
       "niche_label": "Sales, Marketing & CRM",
       "competitors": [],
@@ -262,63 +231,7 @@
       "points": null,
       "comments": null,
       "excerpt": "Can anyone recommend a MUA that can handle a number of local, nested maildirs? I have been archiving old email using mutt for few decades, and I am looking for something to be able to simply read these. Only showing and searching; it will never need to send a message.",
-      "collected_at": "2026-12-28T01:01:15Z",
-      "quality_tier": "standard"
-    },
-    {
-      "id": "f577ddd4c823",
-      "intent_score": 45,
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "url": "https://news.ycombinator.com/item?id=51033625",
-      "source": "hn",
-      "source_label": "Hacker News",
-      "channel": "comment",
-      "author": "elp",
-      "created_at": "2026-12-24T05:26:58Z",
-      "age_hours": 91.6,
-      "niche": "devtools-infra",
-      "niche_label": "DevTools & Infrastructure",
-      "competitors": [
-        "Vultr"
-      ],
-      "intent_phrases": [
-        "anyone recommend",
-        "can anyone recommend"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": null,
-      "comments": null,
-      "excerpt": "What other reasonably priced bring your own ip/asn multi county hosting companies can anyone recommend? We were about to start using then add part of a small dns anycast setup.",
-      "collected_at": "2026-12-28T01:01:15Z",
-      "quality_tier": "marginal"
-    },
-    {
-      "id": "e563697da065",
-      "intent_score": 45,
-      "title": "Can anyone recommend good free software for designing posters, leaflets, and presentations?",
-      "url": "https://bsky.app/profile/lupestripe.bsky.social/post/3n5djjcmdhs2v",
-      "source": "bluesky",
-      "source_label": "Bluesky",
-      "channel": "post",
-      "author": "lupestripe.bsky.social",
-      "created_at": "2026-12-23T12:02:47Z",
-      "age_hours": 109.0,
-      "niche": "sales-marketing-crm",
-      "niche_label": "Sales, Marketing & CRM",
-      "competitors": [],
-      "intent_phrases": [
-        "anyone recommend",
-        "can anyone recommend"
-      ],
-      "budget_signal": null,
-      "team_size_signal": null,
-      "urgency_signal": null,
-      "points": 4,
-      "comments": 6,
-      "excerpt": "Can anyone recommend good free software for designing posters, leaflets, and presentations?",
-      "collected_at": "2026-12-28T01:01:15Z",
+      "collected_at": "2026-12-29T03:40:00Z",
       "quality_tier": "marginal"
     }
   ]
