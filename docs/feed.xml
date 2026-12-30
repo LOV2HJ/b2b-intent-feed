@@ -3,43 +3,27 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 4 of 4 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 2 of 2 leads.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:51:33 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[53] Ask HN: Self hosted Google workspace email</title>
+      <title>[54] Seems like YouTube Music has replaced their search function with a Gemini button, so that subscription is cancelled</title>
+      <link>https://bsky.app/profile/alexdusza.bsky.social/post/3n5tsockigc2d</link>
+      <guid isPermaLink="false">f892d1044975</guid>
+      <pubDate>Tue, 29 Dec 2026 23:29:14 +0000</pubDate>
+      <category>AI &amp; Automation</category>
+      <description>Intent score 54/100 · AI &amp; Automation · competitors: Gemini · 2.4h old. Seems like YouTube Music has replaced their search function with a Gemini button, so that subscription is cancelled
+
+Any suggestions for ai-less music streaming apps? Not Spotify. Amazon music has been alright in the past but I've preferred YouTube Music</description>
+    </item>
+    <item>
+      <title>[52] Ask HN: Self hosted Google workspace email</title>
       <link>https://news.ycombinator.com/item?id=51094500</link>
       <guid isPermaLink="false">a5bce34d658d</guid>
       <pubDate>Mon, 28 Dec 2026 21:20:44 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 53/100 · SaaS &amp; Business Ops · competitors: Google Workspace · 6.3h old. I have 6 custom domains that I receive email on and paying Google Workspace for 4 annual single user plans. I have extra EC2 capacity and want to attempt self hosting inbound/outbound mail for my custom domains. Prefer containerized deploy.</description>
-    </item>
-    <item>
-      <title>[49] For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.</title>
-      <link>https://bsky.app/profile/thedansome.bsky.social/post/3n5lcgojwjk2e</link>
-      <guid isPermaLink="false">2652bd95a6fd</guid>
-      <pubDate>Sat, 26 Dec 2026 14:17:21 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 49/100 · Sales, Marketing &amp; CRM · competitors: none · 61.4h old. For those who animate, what’s the best software for puppet warp animation? Something that can scale and rotate things well.
-
-Thank you!</description>
-    </item>
-    <item>
-      <title>[48] Any suggestions for self- hosting webserials/webnovels? Since they serialize in much the same way.</title>
-      <link>https://bsky.app/profile/spice-bomb.myatproto.social/post/3n5rl6p2in22d</link>
-      <guid isPermaLink="false">638129cb0923</guid>
-      <pubDate>Tue, 29 Dec 2026 02:09:55 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 48/100 · Sales, Marketing &amp; CRM · competitors: none · 1.5h old. Any suggestions for self- hosting webserials/webnovels? Since they serialize in much the same way.</description>
-    </item>
-    <item>
-      <title>[48] Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows</title>
-      <link>https://news.ycombinator.com/item?id=51059588</link>
-      <guid isPermaLink="false">edadab40c925</guid>
-      <pubDate>Sat, 26 Dec 2026 10:35:07 +0000</pubDate>
-      <category>Sales, Marketing &amp; CRM</category>
-      <description>Intent score 48/100 · Sales, Marketing &amp; CRM · competitors: none · 65.1h old. Can anyone recommend a MUA that can handle a number of local, nested maildirs? I have been archiving old email using mutt for few decades, and I am looking for something to be able to simply read these. Only showing and searching; it will never need to send a message.</description>
+      <description>Intent score 52/100 · SaaS &amp; Business Ops · competitors: Google Workspace · 28.5h old. I have 6 custom domains that I receive email on and paying Google Workspace for 4 annual single user plans. I have extra EC2 capacity and want to attempt self hosting inbound/outbound mail for my custom domains. Prefer containerized deploy.</description>
     </item>
   </channel>
 </rss>
