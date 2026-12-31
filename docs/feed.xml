@@ -3,27 +3,77 @@
   <channel>
     <title>IntentWire — free sample</title>
     <link>https://lov2hj.github.io/b2b-intent-feed/</link>
-    <description>Daily scored B2B buying-intent posts. Free sample of 2 of 2 leads.</description>
+    <description>Daily scored B2B buying-intent posts. Free sample of 8 of 8 leads.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:51:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:41:00 +0000</lastBuildDate>
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[54] Seems like YouTube Music has replaced their search function with a Gemini button, so that subscription is cancelled</title>
-      <link>https://bsky.app/profile/alexdusza.bsky.social/post/3n5tsockigc2d</link>
-      <guid isPermaLink="false">f892d1044975</guid>
-      <pubDate>Tue, 29 Dec 2026 23:29:14 +0000</pubDate>
+      <title>[73] Ask HN: Alternatives to Cursor / Grok Build</title>
+      <link>https://news.ycombinator.com/item?id=51114601</link>
+      <guid isPermaLink="false">cd6a6eff1603</guid>
+      <pubDate>Wed, 30 Dec 2026 04:59:59 +0000</pubDate>
       <category>AI &amp; Automation</category>
-      <description>Intent score 54/100 · AI &amp; Automation · competitors: Gemini · 2.4h old. Seems like YouTube Music has replaced their search function with a Gemini button, so that subscription is cancelled
-
-Any suggestions for ai-less music streaming apps? Not Spotify. Amazon music has been alright in the past but I've preferred YouTube Music</description>
+      <description>Intent score 73/100 · AI &amp; Automation · competitors: Cursor · 20.7h old. With Cursor (aka Grok Build) focusing more on agentic coding, I want an IDE that is an AI first IDE. What alternatives have you found? Don't tell me that I shouldn't be reading the code.</description>
     </item>
     <item>
-      <title>[52] Ask HN: Self hosted Google workspace email</title>
+      <title>[62] Switching back to Instant no longer works — existing conversations keep consuming limits and become unusable</title>
+      <link>https://community.openai.com/t/switching-back-to-instant-no-longer-works-existing-conversations-keep-consuming-limits-and-become-unusable/1450120/6</link>
+      <guid isPermaLink="false">f19c17527362</guid>
+      <pubDate>Wed, 30 Dec 2026 06:22:17 +0000</pubDate>
+      <category>AI &amp; Automation</category>
+      <description>Intent score 62/100 · AI &amp; Automation · competitors: ChatGPT · 19.3h old. Possible workaround: High → Medium → Instant I'm experiencing the same issue on ChatGPT Plus using Chrome on Windows. After switching from Medium or High back to Instant, my five-hour usage allowance sometimes continues to decrease despite Instant being selected.</description>
+    </item>
+    <item>
+      <title>[55] Which tool in your workplace asks people to change a process that already works?</title>
+      <link>https://bsky.app/profile/humansysalmanac.bsky.social/post/3n5vxgsl6go2o</link>
+      <guid isPermaLink="false">ff485491300e</guid>
+      <pubDate>Wed, 30 Dec 2026 19:59:48 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 55/100 · Sales, Marketing &amp; CRM · competitors: none · 5.7h old. Which tool in your workplace asks people to change a process that already works?
+
+Stop Adapting to Software — The Human Systems Almanac
+https://publish.haydenhive.us/story/3?utm_source=bluesky&amp;utm_medium=social&amp;utm_campaign=almanac-editorial
+AI-assisted editorial.</description>
+    </item>
+    <item>
+      <title>[54] How to Handle CAPTCHAs When Automating Website Contact Forms in n8n?</title>
+      <link>https://community.n8n.io/t/how-to-handle-captchas-when-automating-website-contact-forms-in-n8n/343479/1</link>
+      <guid isPermaLink="false">f41d4690154b</guid>
+      <pubDate>Wed, 30 Dec 2026 21:55:42 +0000</pubDate>
+      <category>AI &amp; Automation</category>
+      <description>Intent score 54/100 · AI &amp; Automation · competitors: n8n · 3.8h old. ...ould Browserless or any other browser automation service help in handling this issue? I'd appreciate any suggestions, practical examples, or workflow recommendations from anyone who has implemented something similar. Thanks!</description>
+    </item>
+    <item>
+      <title>[54] Paid Shopify plan + optional separate plan for other ad channels, is this OK under 1.2.1?</title>
+      <link>https://community.shopify.dev/t/paid-shopify-plan-optional-separate-plan-for-other-ad-channels-is-this-ok-under-1-2-1/41058/2</link>
+      <guid isPermaLink="false">3b0132cd28d1</guid>
+      <pubDate>Wed, 30 Dec 2026 21:08:41 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 54/100 · Sales, Marketing &amp; CRM · competitors: Shopify · 4.5h old. ...m glad you mentioned that App Review makes the final decision. This is based on experience where I've seen similar apps fail app review. What I would recommend is that you build your app in a way that if a merchant, which is a new customer, installs your app from the Shopify A…</description>
+    </item>
+    <item>
+      <title>[54] Pre-review question: can an unlisted app start install and connection from our ERP?</title>
+      <link>https://community.shopify.dev/t/pre-review-question-can-an-unlisted-app-start-install-and-connection-from-our-erp/41025/3</link>
+      <guid isPermaLink="false">de399c15d02f</guid>
+      <pubDate>Wed, 30 Dec 2026 20:30:38 +0000</pubDate>
+      <category>Sales, Marketing &amp; CRM</category>
+      <description>Intent score 54/100 · Sales, Marketing &amp; CRM · competitors: Shopify · 5.2h old. ...or not, have to meet the same requirements since the visibility is something you can toggle on and off at any time without additional review.</description>
+    </item>
+    <item>
+      <title>[51] Does this update to a published app need a new review?</title>
+      <link>https://community.shopify.dev/t/does-this-update-to-a-published-app-need-a-new-review/40947/2</link>
+      <guid isPermaLink="false">4b6893f6425e</guid>
+      <pubDate>Wed, 30 Dec 2026 17:34:45 +0000</pubDate>
+      <category>DevTools &amp; Infrastructure</category>
+      <description>Intent score 51/100 · DevTools &amp; Infrastructure · competitors: none · 8.1h old. ...Your app does need to remain compliant. And yes, when you make changes to your listing and your pricing plans, they do go live at once. What I would recommend is to add these as optional scopes to your app configuration file and deploy that to make sure you don't have any erro…</description>
+    </item>
+    <item>
+      <title>[50] Ask HN: Self hosted Google workspace email</title>
       <link>https://news.ycombinator.com/item?id=51094500</link>
       <guid isPermaLink="false">a5bce34d658d</guid>
       <pubDate>Mon, 28 Dec 2026 21:20:44 +0000</pubDate>
       <category>SaaS &amp; Business Ops</category>
-      <description>Intent score 52/100 · SaaS &amp; Business Ops · competitors: Google Workspace · 28.5h old. I have 6 custom domains that I receive email on and paying Google Workspace for 4 annual single user plans. I have extra EC2 capacity and want to attempt self hosting inbound/outbound mail for my custom domains. Prefer containerized deploy.</description>
+      <description>Intent score 50/100 · SaaS &amp; Business Ops · competitors: Google Workspace · 52.3h old. I have 6 custom domains that I receive email on and paying Google Workspace for 4 annual single user plans. I have extra EC2 capacity and want to attempt self hosting inbound/outbound mail for my custom domains. Prefer containerized deploy.</description>
     </item>
   </channel>
 </rss>

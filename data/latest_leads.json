@@ -1,25 +1,24 @@
 {
   "brand": "IntentWire",
   "version": "2.0.0",
-  "generated_at": "2026-12-30T01:51:33Z",
+  "generated_at": "2026-12-31T01:41:00Z",
   "window_days": 3,
   "min_score": 50,
   "marginal_score": 44,
   "budget_seconds": 600.0,
-  "elapsed_seconds": 36.8,
+  "elapsed_seconds": 37.4,
   "degraded": true,
   "degraded_reasons": [
-    "source_unavailable:reddit_arctic",
-    "leads_below_8"
+    "source_unavailable:reddit_arctic"
   ],
   "sources": [
     {
       "id": "hn",
       "label": "Hacker News",
       "status": "ok",
-      "candidates": 869,
+      "candidates": 764,
       "requests": 50,
-      "seconds": 14.58,
+      "seconds": 17.11,
       "notes": [],
       "errors": []
     },
@@ -27,9 +26,9 @@
       "id": "lobsters",
       "label": "Lobsters",
       "status": "ok",
-      "candidates": 36,
+      "candidates": 35,
       "requests": 2,
-      "seconds": 0.52,
+      "seconds": 0.27,
       "notes": [],
       "errors": []
     },
@@ -37,23 +36,19 @@
       "id": "discourse",
       "label": "Discourse communities",
       "status": "ok",
-      "candidates": 88,
-      "requests": 56,
-      "seconds": 35.9,
-      "notes": [
-        "HTTP 429 from https://community.openai.com/search.json"
-      ],
-      "errors": [
-        "HTTP 429 from https://community.openai.com/search.json"
-      ]
+      "candidates": 204,
+      "requests": 60,
+      "seconds": 36.6,
+      "notes": [],
+      "errors": []
     },
     {
       "id": "bluesky",
       "label": "Bluesky",
       "status": "ok",
-      "candidates": 1574,
+      "candidates": 1641,
       "requests": 20,
-      "seconds": 5.89,
+      "seconds": 3.58,
       "notes": [],
       "errors": []
     },
@@ -63,12 +58,12 @@
       "status": "unavailable",
       "candidates": 0,
       "requests": 1,
-      "seconds": 0.53,
+      "seconds": 0.58,
       "notes": [
-        "preflight: redirect (301) from https://arctic-shift.photon-reddit.com/api/posts/search"
+        "preflight: HTTP 500 from https://arctic-shift.photon-reddit.com/api/posts/search"
       ],
       "errors": [
-        "preflight: redirect (301) from https://arctic-shift.photon-reddit.com/api/posts/search"
+        "preflight: HTTP 500 from https://arctic-shift.photon-reddit.com/api/posts/search"
       ]
     },
     {
@@ -87,78 +82,242 @@
     }
   ],
   "stats": {
-    "raw_candidates": 2567,
-    "intent_candidates": 2,
-    "leads": 2,
-    "standard": 2,
+    "raw_candidates": 2644,
+    "intent_candidates": 8,
+    "leads": 8,
+    "standard": 8,
     "marginal": 0,
     "below_threshold": 0,
     "below_marginal": 0,
     "duplicates_removed": 0,
     "rejected": {
-      "social_no_question": 1149,
-      "no_intent": 752,
-      "social_no_software_noun": 372,
-      "self_promo": 148,
-      "comment_digression": 59,
-      "job_post": 22,
-      "content_marketing": 16,
-      "not_an_ask": 13,
-      "social_promo": 13,
-      "no_software_context": 7,
+      "social_no_question": 1187,
+      "no_intent": 770,
+      "social_no_software_noun": 408,
+      "self_promo": 118,
+      "comment_digression": 61,
+      "job_post": 30,
+      "not_an_ask": 26,
+      "no_software_context": 11,
+      "social_promo": 11,
       "link_farm": 5,
-      "weak_context": 4,
-      "spam": 3,
-      "no_context": 2
+      "spam": 4,
+      "no_context": 2,
+      "weak_context": 2,
+      "content_marketing": 1
     },
     "by_niche": {
-      "ai-automation": 1,
-      "devtools-infra": 0,
-      "sales-marketing-crm": 0,
+      "ai-automation": 3,
+      "devtools-infra": 1,
+      "sales-marketing-crm": 3,
       "saas-ops": 1
     },
     "by_source": {
-      "bluesky": 1,
-      "hn": 1
+      "hn": 2,
+      "discourse": 5,
+      "bluesky": 1
     },
-    "score_min": 52,
+    "score_min": 50,
     "score_median": 54,
-    "score_max": 54,
-    "avg_score": 53.0
+    "score_max": 73,
+    "avg_score": 56.6
   },
   "leads": [
     {
-      "id": "f892d1044975",
-      "intent_score": 54,
-      "title": "Seems like YouTube Music has replaced their search function with a Gemini button, so that subscription is cancelled",
-      "url": "https://bsky.app/profile/alexdusza.bsky.social/post/3n5tsockigc2d",
-      "source": "bluesky",
-      "source_label": "Bluesky",
-      "channel": "post",
-      "author": "alexdusza.bsky.social",
-      "created_at": "2026-12-29T23:29:14Z",
-      "age_hours": 2.4,
+      "id": "cd6a6eff1603",
+      "intent_score": 73,
+      "title": "Ask HN: Alternatives to Cursor / Grok Build",
+      "url": "https://news.ycombinator.com/item?id=51114601",
+      "source": "hn",
+      "source_label": "Hacker News",
+      "channel": "story",
+      "author": "orsenthil",
+      "created_at": "2026-12-30T04:59:59Z",
+      "age_hours": 20.7,
       "niche": "ai-automation",
       "niche_label": "AI & Automation",
       "competitors": [
-        "Gemini"
+        "Cursor"
       ],
       "intent_phrases": [
-        "suggestions for",
-        "any suggestions"
+        "alternatives to"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": 2,
+      "comments": 0,
+      "excerpt": "With Cursor (aka Grok Build) focusing more on agentic coding, I want an IDE that is an AI first IDE. What alternatives have you found? Don't tell me that I shouldn't be reading the code.",
+      "collected_at": "2026-12-31T01:41:36Z",
+      "quality_tier": "standard"
+    },
+    {
+      "id": "f19c17527362",
+      "intent_score": 62,
+      "title": "Switching back to Instant no longer works — existing conversations keep consuming limits and become unusable",
+      "url": "https://community.openai.com/t/switching-back-to-instant-no-longer-works-existing-conversations-keep-consuming-limits-and-become-unusable/1450120/6",
+      "source": "discourse",
+      "source_label": "Discourse",
+      "channel": "community.openai.com",
+      "author": "Tom_JP",
+      "created_at": "2026-12-30T06:22:17Z",
+      "age_hours": 19.3,
+      "niche": "ai-automation",
+      "niche_label": "AI & Automation",
+      "competitors": [
+        "ChatGPT"
+      ],
+      "intent_phrases": [
+        "switching from"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": null,
+      "comments": 7,
+      "excerpt": "Possible workaround: High → Medium → Instant I'm experiencing the same issue on ChatGPT Plus using Chrome on Windows. After switching from Medium or High back to Instant, my five-hour usage allowance sometimes continues to decrease despite Instant being selected.",
+      "collected_at": "2026-12-31T01:41:36Z",
+      "quality_tier": "standard"
+    },
+    {
+      "id": "ff485491300e",
+      "intent_score": 55,
+      "title": "Which tool in your workplace asks people to change a process that already works?",
+      "url": "https://bsky.app/profile/humansysalmanac.bsky.social/post/3n5vxgsl6go2o",
+      "source": "bluesky",
+      "source_label": "Bluesky",
+      "channel": "post",
+      "author": "humansysalmanac.bsky.social",
+      "created_at": "2026-12-30T19:59:48Z",
+      "age_hours": 5.7,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [],
+      "intent_phrases": [
+        "which tool"
       ],
       "budget_signal": null,
       "team_size_signal": null,
       "urgency_signal": null,
       "points": 0,
+      "comments": 0,
+      "excerpt": "Which tool in your workplace asks people to change a process that already works?\n\nStop Adapting to Software — The Human Systems Almanac\nhttps://publish.haydenhive.us/story/3?utm_source=bluesky&utm_medium=social&utm_campaign=almanac-editorial\nAI-assisted editorial.",
+      "collected_at": "2026-12-31T01:41:36Z",
+      "quality_tier": "standard"
+    },
+    {
+      "id": "f41d4690154b",
+      "intent_score": 54,
+      "title": "How to Handle CAPTCHAs When Automating Website Contact Forms in n8n?",
+      "url": "https://community.n8n.io/t/how-to-handle-captchas-when-automating-website-contact-forms-in-n8n/343479/1",
+      "source": "discourse",
+      "source_label": "Discourse",
+      "channel": "community.n8n.io",
+      "author": "Syed_Ali1",
+      "created_at": "2026-12-30T21:55:42Z",
+      "age_hours": 3.8,
+      "niche": "ai-automation",
+      "niche_label": "AI & Automation",
+      "competitors": [
+        "n8n"
+      ],
+      "intent_phrases": [
+        "any suggestions"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": null,
+      "comments": 3,
+      "excerpt": "...ould Browserless or any other browser automation service help in handling this issue? I'd appreciate any suggestions, practical examples, or workflow recommendations from anyone who has implemented something similar. Thanks!",
+      "collected_at": "2026-12-31T01:41:36Z",
+      "quality_tier": "standard"
+    },
+    {
+      "id": "3b0132cd28d1",
+      "intent_score": 54,
+      "title": "Paid Shopify plan + optional separate plan for other ad channels, is this OK under 1.2.1?",
+      "url": "https://community.shopify.dev/t/paid-shopify-plan-optional-separate-plan-for-other-ad-channels-is-this-ok-under-1-2-1/41058/2",
+      "source": "discourse",
+      "source_label": "Discourse",
+      "channel": "community.shopify.dev",
+      "author": "KyleG-Shopify",
+      "created_at": "2026-12-30T21:08:41Z",
+      "age_hours": 4.5,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Shopify"
+      ],
+      "intent_phrases": [
+        "would recommend"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": null,
       "comments": 2,
-      "excerpt": "Seems like YouTube Music has replaced their search function with a Gemini button, so that subscription is cancelled\n\nAny suggestions for ai-less music streaming apps? Not Spotify. Amazon music has been alright in the past but I've preferred YouTube Music",
-      "collected_at": "2026-12-30T01:52:09Z",
+      "excerpt": "...m glad you mentioned that App Review makes the final decision. This is based on experience where I've seen similar apps fail app review. What I would recommend is that you build your app in a way that if a merchant, which is a new customer, installs your app from the Shopify A…",
+      "collected_at": "2026-12-31T01:41:36Z",
+      "quality_tier": "standard"
+    },
+    {
+      "id": "de399c15d02f",
+      "intent_score": 54,
+      "title": "Pre-review question: can an unlisted app start install and connection from our ERP?",
+      "url": "https://community.shopify.dev/t/pre-review-question-can-an-unlisted-app-start-install-and-connection-from-our-erp/41025/3",
+      "source": "discourse",
+      "source_label": "Discourse",
+      "channel": "community.shopify.dev",
+      "author": "KyleG-Shopify",
+      "created_at": "2026-12-30T20:30:38Z",
+      "age_hours": 5.2,
+      "niche": "sales-marketing-crm",
+      "niche_label": "Sales, Marketing & CRM",
+      "competitors": [
+        "Shopify"
+      ],
+      "intent_phrases": [
+        "would recommend"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": null,
+      "comments": 3,
+      "excerpt": "...or not, have to meet the same requirements since the visibility is something you can toggle on and off at any time without additional review.",
+      "collected_at": "2026-12-31T01:41:36Z",
+      "quality_tier": "standard"
+    },
+    {
+      "id": "4b6893f6425e",
+      "intent_score": 51,
+      "title": "Does this update to a published app need a new review?",
+      "url": "https://community.shopify.dev/t/does-this-update-to-a-published-app-need-a-new-review/40947/2",
+      "source": "discourse",
+      "source_label": "Discourse",
+      "channel": "community.shopify.dev",
+      "author": "KyleG-Shopify",
+      "created_at": "2026-12-30T17:34:45Z",
+      "age_hours": 8.1,
+      "niche": "devtools-infra",
+      "niche_label": "DevTools & Infrastructure",
+      "competitors": [],
+      "intent_phrases": [
+        "would recommend"
+      ],
+      "budget_signal": null,
+      "team_size_signal": null,
+      "urgency_signal": null,
+      "points": null,
+      "comments": 2,
+      "excerpt": "...Your app does need to remain compliant. And yes, when you make changes to your listing and your pricing plans, they do go live at once. What I would recommend is to add these as optional scopes to your app configuration file and deploy that to make sure you don't have any erro…",
+      "collected_at": "2026-12-31T01:41:36Z",
       "quality_tier": "standard"
     },
     {
       "id": "a5bce34d658d",
-      "intent_score": 52,
+      "intent_score": 50,
       "title": "Ask HN: Self hosted Google workspace email",
       "url": "https://news.ycombinator.com/item?id=51094500",
       "source": "hn",
@@ -166,7 +325,7 @@
       "channel": "story",
       "author": "nodesocket",
       "created_at": "2026-12-28T21:20:44Z",
-      "age_hours": 28.5,
+      "age_hours": 52.3,
       "niche": "saas-ops",
       "niche_label": "SaaS & Business Ops",
       "competitors": [
@@ -181,7 +340,7 @@
       "points": 3,
       "comments": 2,
       "excerpt": "I have 6 custom domains that I receive email on and paying Google Workspace for 4 annual single user plans. I have extra EC2 capacity and want to attempt self hosting inbound/outbound mail for my custom domains. Prefer containerized deploy.",
-      "collected_at": "2026-12-30T01:52:09Z",
+      "collected_at": "2026-12-31T01:41:36Z",
       "quality_tier": "standard"
     }
   ]

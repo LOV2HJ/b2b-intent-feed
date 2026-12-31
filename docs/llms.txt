@@ -1,9 +1,9 @@
 # IntentWire — B2B buying-intent feed
 
-> Daily feed of public posts where companies ask for tools, compare vendors or plan to switch, collected from Hacker News, Reddit and Stack Exchange, scored 0-100 for purchase intent and tagged into four B2B niches. Last build: 2026-12-30T01:51:33Z · 2 leads from 2,567 scanned posts.
+> Daily feed of public posts where companies ask for tools, compare vendors or plan to switch, collected from Hacker News, Reddit and Stack Exchange, scored 0-100 for purchase intent and tagged into four B2B niches. Last build: 2026-12-31T01:41:00Z · 8 leads from 2,644 scanned posts.
 
 ## Free sample
-- [sample.json](sample.json): newest 2 leads, full schema
+- [sample.json](sample.json): newest 8 leads, full schema
 - [feed.xml](feed.xml): RSS 2.0 of the same sample
 - [schema.json](schema.json): JSON Schema for one lead object
 - [legal.html](legal.html): terms, privacy, removal
@@ -26,4 +26,4 @@ AI & Automation, DevTools & Infrastructure, Sales, Marketing & CRM, SaaS & Busin
 - Filter with `intent_score >= 70` and `age_hours <= 48` for hot leads.
 - Each lead has `quality_tier`: `standard` (score >= 50) or `marginal` (boundary lead).
 
-> Note: this build was degraded (source_unavailable:reddit_arctic, leads_below_8). Some sources were unavailable; see `data/latest_leads.json` → `sources`.
+> Note: this build was degraded (source_unavailable:reddit_arctic). Some sources were unavailable; see `data/latest_leads.json` → `sources`.
